@@ -2,53 +2,67 @@
 
 A personal, multi-page trading dashboard that watches [Stocktwits' trending
 symbols](https://api.stocktwits.com/api/2/trending/symbols.json) and automatically
-places small **paper** trades on Alpaca based on one explainable, tunable rule —
-"Buzz Momentum."
+places **paper** trades on Alpaca based on one explainable, tunable rule set:
+"Buzz Momentum v2."
 
-This is a single-user dashboard wired to one personal Alpaca account — there is no
-login, no multi-tenant support, and it is **not** intended to run against a
+This is a single-user dashboard wired to one personal Alpaca account. Viewing is
+public; anything that changes state (manual trades, pause/resume, settings,
+watchlist) requires the `ADMIN_KEY`. It is **not** intended to run against a
 live/real-money account.
 
 > ⚠️ **Paper trading only.** The base URL is hard-pinned to
 > `https://paper-api.alpaca.markets`. Do not point this at a live Alpaca account.
 
-## The strategy
+## The strategy (v2, since 2026-12-14)
+
+Trending on Stocktwits only gets a stock onto the shortlist. It must pass every
+check below before the bot buys.
 
 | | |
 |---|---|
-| **Candidates** | Symbols newly appearing on Stocktwits' trending list (ranked by chatter volume) that aren't already held |
-| **Entry filter** | Must be up at least a configurable % on the day (default 2%), priced $5+, with 500k+ daily volume — buzz alone doesn't qualify |
-| **Ranking** | Among qualifying candidates, open slots go to the **strongest movers first** (highest day-change %), not whichever Stocktwits ranked highest by chatter |
-| **Sizing** | ~$35/position (configurable), max 5 concurrent bot-owned positions (configurable) |
-| **Exit** | Automatic bracket order — take-profit (+10%) and stop-loss (-5%), both configurable — plus a forced close if the symbol drops off the trending list before either target hits |
+| **Entry** | Up 2%–15% on the day (no chasing bigger moves), trading above today's VWAP, on ≥2x its normal volume for this time of day, priced $5+, liquid enough (avg daily $ volume floor) |
+| **Excluded** | Leveraged, inverse and volatility funds (UVXY, NVDL, SOXL…), crypto tickers, anything reporting earnings within 2 days, the first 15 and last 30 minutes of the session |
+| **Ranking** | Qualifying candidates are taken in order of relative volume (unusual volume is the strongest sign the buzz is real money) |
+| **Sizing** | Risk-based: shares = (0.5% of equity) ÷ (distance to stop), capped at 10% of equity per position. Up to 6 positions, at most 2 per sector (Finnhub industry) |
+| **Stop** | 1.5x the stock's average true range (ATR-14), clamped to 3%–12%. Placed as a GTC order attached at entry, so it rests at the broker overnight |
+| **Profit** | At +1R (gain equal to the amount risked) sell half and replace the stop with a trailing stop that trails by 1R, which starts at breakeven |
+| **Time / momentum exits** | Close if no +1R after 3 trading days; close the trailing half after 10; close early if it drops off trending *and* falls below VWAP |
+| **Market safety** | No new buys if SPY is below its 20-day average, SPY is down ≥1.5% on the day, VIXY is ≥15% above its 20-day average, or the account is down ≥1.5% on the day |
 
 Every number above is a runtime setting (`/settings` in the app, backed by
-`state/strategy-config.json`), not a hardcoded constant.
+`state/strategy-config.json`). The pure decision logic lives in
+`api/_lib/strategy.js`.
+
+**v1 (Sept 3 – Dec 12, 2026)** was $35 per trade with a fixed +10%/−5% bracket and a
+sell whenever a symbol left the trending list. Result: 242 closed trades, 34% win
+rate, −$53.51 (−$0.22 per trade). Those trades stay in the log tagged `v1` and are reported separately
+from v2 on the dashboard.
 
 ## How it works
 
-- A **GitHub Actions workflow** (`.github/workflows/trade-cycle.yml`) triggers
-  `/api/cron/trade-cycle` every 15 minutes during US market hours, Mon–Fri. Vercel's
-  free Hobby plan caps scheduled cron at once per day, which doesn't fit an
-  "automatic" strategy at all — GitHub Actions has no such limit.
-- Every cycle: logs a daily equity snapshot, reconciles any position that closed on
-  its own since the last run (bracket fill, etc.), self-heals any bot-owned position
-  missing a protective exit order, sells anything that dropped off trending, then
-  buys new qualifying candidates up to the position cap.
-- Every order the bot places is tagged with a `buzz-` prefixed `client_order_id`, so
-  only positions this bot opened are ever auto-managed — a pre-existing or
-  manually-placed position in the same account is left alone (see the `DELL`
-  position in a fresh account, if present).
-- **Fractional-share positions can't carry a bracket/OCO order on Alpaca** — only a
-  simple order. Positions bought via a dollar amount (all pre-hardening legacy buys)
-  are fractional, so they get a stop-loss-only order instead of the full pair.
-- Closing a position that has a resting protective order requires **canceling that
-  order first** — `DELETE /v2/positions/{symbol}` does not release shares held by a
-  stop/OCO order on its own.
-- Every buy/sell is logged with a plain-language reason to `state/trade-log.json`,
-  along with which buy a given sell closes (`matchedBuyId`) — without that, the
-  reconciliation logic can re-log the same real trade a second time on a later run.
-- No separate database: `state/*.json` files in this repo, read/written live via the
+- **Scheduling.** An external scheduler (cron-job.org) POSTs to
+  `/api/cron/trade-cycle` every 5 minutes on weekdays with `Authorization: Bearer
+  $CRON_SECRET`. The GitHub Actions workflow is kept as a backup only: from Sept to Dec
+  2026 GitHub fired it about once a day at random hours instead of every 15 minutes.
+- **Market-hours guard.** Each cycle asks Alpaca's clock first and does nothing while
+  the market is closed, so a late or stray trigger can't place an order.
+- **Every cycle:** equity snapshot → reconcile positions that closed at the broker
+  (stop / trailing stop fills, logged at the real fill price) → manage open positions
+  (partial exit, time stop, momentum exit, re-attach any missing stop) → market-wide
+  gates → screen trending candidates → buy.
+- **Dry run.** `POST /api/cron/trade-cycle?dryRun=1` with the `x-admin-key` header
+  runs the full evaluation without placing orders and returns every decision with a
+  plain-language reason ("volume only 1.2x normal", "would buy 208 sh, stop $27.60").
+- **Market data** uses Alpaca's IEX feed (what this account is entitled to, about 2%
+  of US volume). Volume rules are ratios against the same feed, so they stay accurate.
+- **Ownership.** Orders are tagged with a `buzz-` `client_order_id`, and the trade log
+  records each open buy, so only positions this bot opened are managed. Manual
+  positions in the same account are left alone.
+- **Trade log.** Every event in `state/trade-log.json` records its strategy version,
+  the buy it closes (`matchedBuyId`), and for v2 buys the stop, risk per share, ATR,
+  relative volume and sector. Partial exits are `partial: true` sells; win rate and
+  "avg result per trade" group a buy with all of its sells.
+- No separate database: `state/*.json` files in this repo, read/written via the
   GitHub Contents API, so every state change is also a small timestamped commit.
 
 ## The product
@@ -110,36 +124,41 @@ Verify behavior against the live deployment instead of relying on a local pull.
 
 ## Deployment
 
-- Vercel hosts the app and serverless functions (`vercel.json` has a SPA rewrite,
-  no cron entry — scheduling moved to GitHub Actions, see above).
-- The GitHub Actions workflow triggers the trade cycle; set `CRON_SECRET` as a
-  repo secret (`gh secret set CRON_SECRET`) matching the Vercel env var of the
-  same name.
+- Vercel hosts the app and serverless functions. `vercel.json` has the SPA rewrite and
+  gives the trade cycle up to 60 seconds.
+- Vercel env vars: `ALPACA_API_KEY_ID`, `ALPACA_API_SECRET_KEY`, `CRON_SECRET`,
+  `ADMIN_KEY`, `GITHUB_TOKEN`, `GITHUB_REPO`, `FINNHUB_API_KEY`, optional `NTFY_TOPIC`
+  and `ALPACA_DATA_FEED` (defaults to `iex`).
+- Primary trigger: a cron-job.org job, every 5 minutes Mon–Fri 9:00–16:30 ET,
+  `POST https://auto-buzz-trader.vercel.app/api/cron/trade-cycle` with header
+  `Authorization: Bearer <CRON_SECRET>`.
+- Backup trigger: the GitHub Actions workflow, with `CRON_SECRET` set as a repo secret.
 
 ## Known limitations
 
-- **One open logging gap:** one historical trade (BTDR, ~$25) closed on the live
-  account but its exit was never recorded in the trade log — the money is
-  accounted for (reflected in account equity/cash), only that one entry's reason
-  and P/L are missing. Not yet root-caused.
-- A duplicate-logging bug affected the first 7 closed trades (each was recorded
-  twice); fixed at the source and the historical duplicates were removed —
-  `state/trade-log.json` now reflects one entry per real trade.
-- No correlation/diversification check — the 5-position cap doesn't prevent all
-  5 slots from landing in the same sector on a given day.
-- Runs only during regular US market hours; a stock trending after-hours won't be
-  acted on until the next market-hours cycle.
+- **Unproven.** v2 starts with no track record. Judge it on "avg result per trade" and
+  the S&P comparison after a few weeks of paper trading, not on any single day.
+- **Event days.** There is no Fed-meeting / CPI calendar (Finnhub's macro calendar is
+  paid). The SPY and VIXY checks catch the market's reaction, not the event itself.
+- **Slippage.** Stops are stop-market orders. A gap or fast move can fill below the
+  stop price.
+- **IEX data.** Prices, VWAP and ATR come from the IEX feed. They track the full market
+  closely for liquid stocks but can be noisier on thin ones (hence the liquidity floor).
+- One historical v1 trade (BTDR, ~$25) closed on the account without its exit being
+  logged; the money is reflected in equity.
+- Runs only during regular US market hours.
 
 ## Safety notes
 
-- Credentials never touch the client bundle — every Alpaca/Finnhub call happens
-  inside a serverless function.
-- The cron endpoint verifies a bearer secret, so it can't be triggered by anyone
-  else.
-- The pause toggle (`state/trading-status.json`) takes effect immediately, no
-  redeploy needed, and is checked first thing in every trade cycle.
-- A manual trade option exists on every stock's page for acting outside the
-  automated strategy, capped at $200.
-- A visible, permanent risk disclosure lives in the app itself (Dashboard) —
-  unattended execution, "trending" is attention not proof of quality, stop-losses
-  can still slip, and this is unproven paper money with no real track record yet.
+- Credentials never touch the client bundle; every Alpaca/Finnhub call happens inside
+  a serverless function.
+- Write endpoints (`/api/trade`, `/api/trading-status`, `/api/config`,
+  `/api/watchlist`) require the `x-admin-key` header matching `ADMIN_KEY`, and refuse
+  all writes if it isn't configured. The dashboard asks for the key once per browser.
+- The trade-cycle endpoint requires `CRON_SECRET` (dry runs also accept the admin key).
+- The pause toggle (`state/trading-status.json`) takes effect immediately and is
+  checked first thing in every live cycle.
+- Every position carries a resting GTC stop at the broker, so it stays protected
+  between runs and overnight.
+- A manual trade option exists on every stock's page, capped at $200.
+- A permanent risk disclosure lives in the app itself (Dashboard).

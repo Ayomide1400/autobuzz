@@ -1,9 +1,13 @@
 import { getBars } from './_lib/alpaca.js'
-import { getTradeLog } from './_lib/tradeLog.js'
+import { getTradeLog, forStrategy } from './_lib/tradeLog.js'
+import { STRATEGY_VERSION } from './_lib/strategy.js'
 
 export default async function handler(req, res) {
   try {
-    const events = await getTradeLog()
+    // Benchmark the current rules only, once they have trades.
+    const all = await getTradeLog()
+    const current = forStrategy(all, STRATEGY_VERSION)
+    const events = current.some((e) => e.kind === 'buy') ? current : all
     const buys = events.filter((e) => e.kind === 'buy').sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))
     const sells = events
       .filter((e) => e.kind === 'sell')

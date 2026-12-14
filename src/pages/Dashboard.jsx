@@ -10,21 +10,26 @@ export default function Dashboard() {
   const [positions, setPositions] = useState([])
   const [trending, setTrending] = useState([])
   const [summary, setSummary] = useState(null)
+  const [legacy, setLegacy] = useState(null)
   const [benchmark, setBenchmark] = useState(null)
+  const [config, setConfig] = useState(null)
 
   const refresh = useCallback(async () => {
-    const [accountData, positionsData, trendingData, tradeLogData, benchmarkData] = await Promise.all([
+    const [accountData, positionsData, trendingData, tradeLogData, benchmarkData, configData] = await Promise.all([
       fetchJson('/api/account').catch(() => null),
       fetchJson('/api/positions').catch(() => ({ positions: [] })),
       fetchJson('/api/trending').catch(() => ({ symbols: [] })),
       fetchJson('/api/trade-log').catch(() => ({ summary: null })),
       fetchJson('/api/benchmark').catch(() => null),
+      fetchJson('/api/config').catch(() => null),
     ])
     setAccount(accountData)
     setPositions(positionsData.positions || [])
     setTrending(trendingData.symbols || [])
     setSummary(tradeLogData.summary)
+    setLegacy(tradeLogData.legacySummary || null)
     setBenchmark(benchmarkData)
+    setConfig(configData)
   }, [])
 
   useEffect(() => {
@@ -62,7 +67,9 @@ export default function Dashboard() {
         </div>
         <div className="stat-card">
           <div className="stat-label">Bot Positions</div>
-          <div className="stat-value">{botPositions.length} / 5</div>
+          <div className="stat-value">
+            {botPositions.length} / {config?.maxOpenPositions ?? '—'}
+          </div>
           {externalPositions.length > 0 && (
             <div className="stat-footnote">+{externalPositions.length} not managed by this bot</div>
           )}
@@ -70,38 +77,54 @@ export default function Dashboard() {
       </div>
 
       <div className="strategy-card">
-        <div className="strategy-card-title">Strategy: Buzz Momentum</div>
-        <dl className="strategy-rules">
-          <div>
-            <dt>Candidates</dt>
-            <dd>
-              Symbols newly appearing on Stocktwits' trending list (ranked by how much people are talking
-              about them, not by performance) that aren't already held.
-            </dd>
-          </div>
-          <div>
-            <dt>Entry filter</dt>
-            <dd>Must be up at least 2% on the day, priced $5+, with 500k+ daily volume — buzz alone doesn't qualify.</dd>
-          </div>
-          <div>
-            <dt>Position sizing</dt>
-            <dd>
-              ~$35 per position, up to 5 concurrent positions — filled by the strongest qualifying movers
-              first, not just whichever's most talked about.
-            </dd>
-          </div>
-          <div>
-            <dt>Exit</dt>
-            <dd>
-              Automatic take-profit or stop-loss on every entry. Any position still open when its symbol drops
-              off the trending list is closed regardless.
-            </dd>
-          </div>
-          <div>
-            <dt>Filters</dt>
-            <dd>Skips anything under $5/share or 500k daily volume.</dd>
-          </div>
-        </dl>
+        <div className="strategy-card-title">Strategy: Buzz Momentum v2</div>
+        {config && (
+          <dl className="strategy-rules">
+            <div>
+              <dt>Candidates</dt>
+              <dd>
+                Stocks on Stocktwits' trending list. Buzz only puts a stock on the shortlist; it has to pass every
+                check below before the bot buys.
+              </dd>
+            </div>
+            <div>
+              <dt>Entry</dt>
+              <dd>
+                Up {fmtPct(config.minDayChangePct)} to {fmtPct(config.maxDayChangePct)} today, trading above
+                today's average price (VWAP), on at least {config.minRelVolume}x its normal volume, priced $
+                {config.minPrice}+. No leveraged or volatility funds, nothing reporting earnings within{' '}
+                {config.earningsBlackoutDays} days, and no buys in the first {config.skipFirstMinutes} or last{' '}
+                {config.skipLastMinutes} minutes.
+              </dd>
+            </div>
+            <div>
+              <dt>Sizing</dt>
+              <dd>
+                Sized so a stop-out loses about {fmtPct(config.riskPerTradePct)} of the account
+                {account ? ` (≈${fmtMoney(Number(account.equity) * config.riskPerTradePct)})` : ''}, never more than{' '}
+                {fmtPct(config.maxPositionPct)} in one stock. Up to {config.maxOpenPositions} positions, at most{' '}
+                {config.maxPerSector} per sector.
+              </dd>
+            </div>
+            <div>
+              <dt>Exit</dt>
+              <dd>
+                Stop-loss set from the stock's normal daily range ({config.atrStopMultiple}x, between{' '}
+                {fmtPct(config.minStopPct)} and {fmtPct(config.maxStopPct)}). At +{config.partialAtR}R it sells half
+                and trails a stop behind the rest. Exits early if it goes nowhere for {config.maxHoldDays} days, or
+                drops off trending and falls below VWAP.
+              </dd>
+            </div>
+            <div>
+              <dt>Market safety</dt>
+              <dd>
+                No new buys when the S&amp;P 500 is below its {config.regimeSmaDays}-day average or down{' '}
+                {fmtPct(config.regimeMaxSpyDrop)}+ on the day, when fear (VIXY) spikes, or after the account loses{' '}
+                {fmtPct(config.dailyLossLimitPct)} in a day. Only trades while the market is open.
+              </dd>
+            </div>
+          </dl>
+        )}
         <p className="strategy-tune">
           <Link to="/settings">Every number here is adjustable in Settings</Link> — nothing is hardcoded.
           Want to act yourself instead of waiting on the strategy? Open any stock's page (via search or the
@@ -113,12 +136,12 @@ export default function Dashboard() {
         <summary>Before you'd trust this with real money — read this</summary>
         <ul>
           <li>
-            <strong>This trades without anyone watching.</strong> The stop-loss and take-profit exist
-            specifically to be the missing safety net for that.
+            <strong>This trades without anyone watching.</strong> Every position has a stop-loss resting at
+            the broker (good overnight too), so it's protected even between bot runs.
           </li>
           <li>
-            <strong>"Trending" is attention, not quality.</strong> The 2% momentum filter rules out obviously
-            weak entries, but it doesn't turn buzz into a proven edge — professional use of sentiment data
+            <strong>"Trending" is attention, not quality.</strong> The momentum, volume and market checks rule
+            out obviously weak entries, but they don't turn buzz into a proven edge — professional use of sentiment data
             treats it as a confirming signal alongside other conditions, not a standalone reason to buy.
           </li>
           <li>
@@ -203,6 +226,9 @@ export default function Dashboard() {
       <div className="panel panel-full">
         <div className="panel-title">
           <h2>Performance vs. just buying the S&amp;P 500</h2>
+          <span className="count">
+            {summary?.since ? `v2 rules, since ${new Date(summary.since).toLocaleDateString()}` : 'v2 rules: no trades yet'}
+          </span>
         </div>
         <div className="performance-body">
           <div className="performance-stats">
@@ -232,6 +258,17 @@ export default function Dashboard() {
                 </div>
               </div>
             )}
+            <div className="stat-card">
+              <div className="stat-label">Avg result per trade</div>
+              <div
+                className={`stat-value ${(summary?.expectancy ?? 0) >= 0 ? 'pl-positive' : 'pl-negative'}`}
+              >
+                {summary?.expectancy === null || summary?.expectancy === undefined
+                  ? '—'
+                  : fmtSignedMoney(summary.expectancy)}
+              </div>
+              <div className="stat-footnote">Positive = the rules have an edge</div>
+            </div>
             <div className="stat-card">
               <div className="stat-label">Sharpe ratio</div>
               <div className="stat-value">
@@ -265,6 +302,13 @@ export default function Dashboard() {
                 </>
               )}
             </div>
+            {legacy?.closedCount > 0 && (
+              <p className="legacy-note">
+                Old v1 rules (Sept–Dec 2026, $35 positions): {legacy.closedCount} trades,{' '}
+                {fmtPct(legacy.winRate)} win rate, {fmtSignedMoney(legacy.totalRealizedPl)} total. Kept for the
+                record, not counted above.
+              </p>
+            )}
           </div>
           <div className="chart-wrap">
             {chartLines ? (

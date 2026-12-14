@@ -21,3 +21,19 @@ export async function getEarningsCalendar(from, to) {
   const data = await finnhubFetch(`/calendar/earnings?from=${from}&to=${to}`)
   return data.earningsCalendar || []
 }
+
+// Free tier. Used for the sector cap: finnhubIndustry is a broad sector
+// label ("Semiconductors", "Banking", ...). Null if unknown.
+export async function getSector(symbol) {
+  const data = await finnhubFetch(`/stock/profile2?symbol=${encodeURIComponent(symbol)}`)
+  return data?.finnhubIndustry || null
+}
+
+// True if the company reports earnings between `from` and `to` (inclusive,
+// YYYY-MM-DD). Earnings gaps blow straight through stop-losses.
+export async function hasEarningsBetween(symbol, from, to) {
+  const data = await finnhubFetch(
+    `/calendar/earnings?from=${from}&to=${to}&symbol=${encodeURIComponent(symbol)}`,
+  )
+  return (data.earningsCalendar || []).length > 0
+}

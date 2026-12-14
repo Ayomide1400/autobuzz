@@ -21,3 +21,12 @@ export function requireAdmin(req, res) {
   }
   return true
 }
+
+// Non-responding variant, for endpoints that accept either secret.
+export function isAdmin(req) {
+  const expected = process.env.ADMIN_KEY
+  if (!expected) return false
+  const a = Buffer.from(String(req.headers['x-admin-key'] || ''))
+  const b = Buffer.from(expected)
+  return a.length === b.length && timingSafeEqual(a, b)
+}

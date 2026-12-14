@@ -1,5 +1,8 @@
 const BASE_URL = process.env.ALPACA_BASE_URL || 'https://paper-api.alpaca.markets'
 const DATA_BASE_URL = 'https://data.alpaca.markets'
+// This account's data entitlement is the IEX feed (~2% of US volume). Use it
+// explicitly everywhere so volume comparisons are like-for-like.
+const DATA_FEED = process.env.ALPACA_DATA_FEED || 'iex'
 
 export const ORDER_TAG_PREFIX = 'buzz-'
 export const NOTIONAL_PER_TRADE = 35
@@ -68,7 +71,7 @@ export async function getSnapshots(symbols) {
   if (symbols.length === 0) return {}
   const res = await alpacaFetch(
     DATA_BASE_URL,
-    `/v2/stocks/snapshots?symbols=${encodeURIComponent(symbols.join(','))}`,
+    `/v2/stocks/snapshots?symbols=${encodeURIComponent(symbols.join(','))}&feed=${DATA_FEED}`,
   )
   return res.snapshots || res || {}
 }
@@ -79,15 +82,16 @@ export function snapshotStats(snapshot) {
   const volume = snapshot.dailyBar?.v ?? null
   const prevClose = snapshot.prevDailyBar?.c ?? null
   const todayOpen = snapshot.dailyBar?.o ?? null
+  const vwap = snapshot.dailyBar?.vw ?? null
   const changePct = price && prevClose ? (price - prevClose) / prevClose : null
   const changeSinceOpenPct = price && todayOpen ? (price - todayOpen) / todayOpen : null
-  return { price, volume, changePct, changeSinceOpenPct, todayOpen }
+  return { price, volume, changePct, changeSinceOpenPct, todayOpen, vwap, prevClose }
 }
 
 export async function getBars(symbol, { timeframe = '1Day', start, end, limit = 200 } = {}) {
   // Paper/free accounts only have entitlement to the IEX feed — the
   // default (SIP) feed 403s on recent data without an extra subscription.
-  const params = new URLSearchParams({ symbols: symbol, timeframe, limit: String(limit), feed: 'iex' })
+  const params = new URLSearchParams({ symbols: symbol, timeframe, limit: String(limit), feed: DATA_FEED })
   if (start) params.set('start', start)
   if (end) params.set('end', end)
   const res = await alpacaFetch(DATA_BASE_URL, `/v2/stocks/bars?${params.toString()}`)
@@ -214,6 +218,123 @@ export function placeProtectiveOco(
       order_class: 'oco',
       take_profit: { limit_price: takeProfit },
       stop_loss: { stop_price: stopLoss },
+      client_order_id: orderTag(symbol),
+    }),
+  })
+}
+
+// ---------------------------------------------------------------------------
+// Strategy v2 order helpers
+// ---------------------------------------------------------------------------
+
+export function getAsset(symbol) {
+  return alpacaFetch(BASE_URL, `/v2/assets/${encodeURIComponent(symbol)}`)
+}
+
+export async function getTradingDay(date) {
+  const days = await alpacaFetch(BASE_URL, `/v2/calendar?start=${date}&end=${date}`)
+  return days?.[0] || null
+}
+
+export function getOrder(id) {
+  return alpacaFetch(BASE_URL, `/v2/orders/${id}`)
+}
+
+// Market orders on paper fill almost instantly; poll briefly so the log
+// records the real fill price instead of a pre-trade estimate.
+export async function waitForFill(orderId, { tries = 8, delayMs = 400 } = {}) {
+  let order = null
+  for (let i = 0; i < tries; i++) {
+    order = await getOrder(orderId)
+    if (order.status === 'filled') return order
+    if (['canceled', 'expired', 'rejected'].includes(order.status)) return order
+    await new Promise((r) => setTimeout(r, delayMs))
+  }
+  return order
+}
+
+// Cancelling releases shares held by resting exit orders, but the release
+// isn't instant. Wait until nothing is open before selling.
+export async function cancelOpenOrdersAndWait(symbol, { tries = 8, delayMs = 400 } = {}) {
+  await cancelOpenOrders(symbol)
+  for (let i = 0; i < tries; i++) {
+    const open = await alpacaFetch(BASE_URL, `/v2/orders?status=open&symbols=${encodeURIComponent(symbol)}`)
+    if (open.length === 0) return
+    await new Promise((r) => setTimeout(r, delayMs))
+  }
+}
+
+export async function getOpenOrders(symbol) {
+  return alpacaFetch(BASE_URL, `/v2/orders?status=open&symbols=${encodeURIComponent(symbol)}`)
+}
+
+// Entry: market buy whose protective stop is attached by Alpaca the moment
+// the buy fills (one-triggers-other). GTC so the stop survives overnight,
+// unlike the old 'day' bracket legs that silently expired every evening.
+export async function placeEntryWithStop(symbol, qty, stopPrice) {
+  const body = (tif) =>
+    JSON.stringify({
+      symbol,
+      qty: String(qty),
+      side: 'buy',
+      type: 'market',
+      time_in_force: tif,
+      order_class: 'oto',
+      stop_loss: { stop_price: Number(stopPrice.toFixed(2)) },
+      client_order_id: orderTag(symbol),
+    })
+  try {
+    return await alpacaFetch(BASE_URL, '/v2/orders', { method: 'POST', body: body('gtc') })
+  } catch (err) {
+    // If GTC isn't accepted for this order, fall back to DAY. The stop leg
+    // then expires at the close, and the next run's self-heal replaces it
+    // with a GTC stop.
+    if (!/time_in_force|tif/i.test(err.message)) throw err
+    return alpacaFetch(BASE_URL, '/v2/orders', { method: 'POST', body: body('day') })
+  }
+}
+
+export function placeStop(symbol, qty, stopPrice) {
+  return alpacaFetch(BASE_URL, '/v2/orders', {
+    method: 'POST',
+    body: JSON.stringify({
+      symbol,
+      qty: String(qty),
+      side: 'sell',
+      type: 'stop',
+      stop_price: Number(stopPrice.toFixed(2)),
+      time_in_force: 'gtc',
+      client_order_id: orderTag(symbol),
+    }),
+  })
+}
+
+// Alpaca tracks the high-water mark itself, so the trail keeps working
+// between bot runs.
+export function placeTrailingStop(symbol, qty, trailPrice) {
+  return alpacaFetch(BASE_URL, '/v2/orders', {
+    method: 'POST',
+    body: JSON.stringify({
+      symbol,
+      qty: String(qty),
+      side: 'sell',
+      type: 'trailing_stop',
+      trail_price: String(Number(trailPrice.toFixed(2))),
+      time_in_force: 'gtc',
+      client_order_id: orderTag(symbol),
+    }),
+  })
+}
+
+export function sellMarket(symbol, qty) {
+  return alpacaFetch(BASE_URL, '/v2/orders', {
+    method: 'POST',
+    body: JSON.stringify({
+      symbol,
+      qty: String(qty),
+      side: 'sell',
+      type: 'market',
+      time_in_force: 'day',
       client_order_id: orderTag(symbol),
     }),
   })

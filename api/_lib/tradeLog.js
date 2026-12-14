@@ -18,11 +18,13 @@ export async function appendTradeEvents(newEvents) {
   )
 }
 
-// The most recent still-open buy per symbol — a buy counts as "open" until
-// a later sell event references it via matchedBuyId. This strategy only
-// ever holds one lot per symbol, so "most recent" is unambiguous.
+// The most recent still-open buy per symbol: a buy counts as "open" until
+// a later full (non-partial) sell references it via matchedBuyId. Only one
+// lot per symbol is ever held, so "most recent" is unambiguous.
 export function getOpenBuys(events) {
-  const matchedBuyIds = new Set(events.filter((e) => e.kind === 'sell').map((e) => e.matchedBuyId))
+  const matchedBuyIds = new Set(
+    events.filter((e) => e.kind === 'sell' && !e.partial).map((e) => e.matchedBuyId),
+  )
   const openBuysBySymbol = {}
   for (const e of events) {
     if (e.kind !== 'buy' || matchedBuyIds.has(e.id)) continue
@@ -33,10 +35,39 @@ export function getOpenBuys(events) {
   return openBuysBySymbol
 }
 
+// Shares already sold from a buy via partial exits.
+export function partialQtySold(events, buyId) {
+  return events
+    .filter((e) => e.kind === 'sell' && e.partial && e.matchedBuyId === buyId)
+    .reduce((sum, e) => sum + Number(e.qty || 0), 0)
+}
+
+export function forStrategy(events, version) {
+  return events.filter((e) => (e.strategy || 'v1') === version)
+}
+
+// One "trade" = a buy plus every sell that closed part or all of it. Win
+// rate and averages are per trade, so a partial exit isn't double-counted.
+function closedTrades(events) {
+  const byBuy = new Map()
+  for (const e of events) {
+    if (e.kind !== 'sell') continue
+    const key = e.matchedBuyId || e.id
+    const t = byBuy.get(key) || { pl: 0, closed: false, timestamp: e.timestamp }
+    t.pl += Number(e.realizedPl) || 0
+    if (!e.partial) {
+      t.closed = true
+      t.timestamp = e.timestamp
+    }
+    byBuy.set(key, t)
+  }
+  return [...byBuy.values()].filter((t) => t.closed)
+}
+
 export function computeWinLossSizes(events) {
-  const sells = events.filter((e) => e.kind === 'sell')
-  const wins = sells.filter((e) => Number(e.realizedPl) > 0).map((e) => Number(e.realizedPl))
-  const losses = sells.filter((e) => Number(e.realizedPl) < 0).map((e) => Number(e.realizedPl))
+  const trades = closedTrades(events)
+  const wins = trades.filter((t) => t.pl > 0).map((t) => t.pl)
+  const losses = trades.filter((t) => t.pl < 0).map((t) => t.pl)
   return {
     avgWin: wins.length ? wins.reduce((a, b) => a + b, 0) / wins.length : null,
     avgLoss: losses.length ? losses.reduce((a, b) => a + b, 0) / losses.length : null,
@@ -72,22 +103,27 @@ export function computeRiskMetrics(equityHistory) {
 }
 
 export function summarize(events) {
-  const closed = events.filter((e) => e.kind === 'sell')
-  const wins = closed.filter((e) => Number(e.realizedPl) > 0).length
+  const trades = closedTrades(events)
+  const wins = trades.filter((t) => t.pl > 0).length
   let cumulative = 0
-  const series = closed
-    .slice()
+  const series = events
+    .filter((e) => e.kind === 'sell')
     .sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))
     .map((e) => {
       cumulative += Number(e.realizedPl) || 0
       return { timestamp: e.timestamp, symbol: e.symbol, realizedPl: Number(e.realizedPl) || 0, cumulative }
     })
 
+  // Average result per closed trade: the single number that says whether
+  // the rules have an edge (positive) or not (negative).
+  const expectancy = trades.length ? trades.reduce((a, t) => a + t.pl, 0) / trades.length : null
+
   return {
-    closedCount: closed.length,
+    closedCount: trades.length,
     winCount: wins,
-    winRate: closed.length ? wins / closed.length : null,
+    winRate: trades.length ? wins / trades.length : null,
     totalRealizedPl: cumulative,
+    expectancy,
     series,
   }
 }
