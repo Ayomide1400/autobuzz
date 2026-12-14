@@ -1,0 +1,93 @@
+{
+  "at": "2026-12-14T16:34:55.762Z",
+  "trigger": "github-actions",
+  "result": "ran",
+  "gates": [
+    "market check: S&P 500 (SPY 706.18) is below its 20-day average (725.35)"
+  ],
+  "openPositions": 0,
+  "slotsLeft": 6,
+  "evaluated": 30,
+  "qualified": 3,
+  "actions": [],
+  "decisions": [
+    {
+      "symbol": "SKYD",
+      "verdict": "blocked",
+      "reason": "Trending, up 10.4% today, volume 3.3x normal, above VWAP. Would buy 1173 sh ≈ $9,144, stop $7.37 (risk ≈ $500), but: market check: S&P 500 (SPY 706.18) is below its 20-day average (725.35)"
+    },
+    {
+      "symbol": "VKTX",
+      "verdict": "blocked",
+      "reason": "Trending, up 7.6% today, volume 2.7x normal, above VWAP. Would buy 131 sh ≈ $5,375, stop $37.22 (risk ≈ $499), but: market check: S&P 500 (SPY 706.18) is below its 20-day average (725.35)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "blocked",
+      "reason": "Trending, up 10.0% today, volume 2.4x normal, above VWAP. Would buy 531 sh ≈ $5,374, stop $9.18 (risk ≈ $499), but: market check: S&P 500 (SPY 706.18) is below its 20-day average (725.35)"
+    },
+    {
+      "symbol": "NFLX",
+      "verdict": "skip",
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HIMS",
+      "verdict": "skip",
+      "reason": "up only -7.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "USAR",
+      "verdict": "skip",
+      "reason": "up only -16.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RH",
+      "verdict": "skip",
+      "reason": "up only -7.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RKLB",
+      "verdict": "skip",
+      "reason": "up only 1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CRMD",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $5.74)"
+    },
+    {
+      "symbol": "IOVA",
+      "verdict": "skip",
+      "reason": "up only -1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BA",
+      "verdict": "skip",
+      "reason": "up only -4.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LEGN",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVAX",
+      "verdict": "skip",
+      "reason": "up only -3.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KURA",
+      "verdict": "skip",
+      "reason": "up only -10.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BMY",
+      "verdict": "skip",
+      "reason": "up only -8.0% today (needs 2.0%)"
+    }
+  ],
+  "bought": [],
+  "sold": [],
+  "errors": []
+}
