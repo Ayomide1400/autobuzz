@@ -1,6 +1,6 @@
-# Auto Buzz Trader
+# Autobuzz
 
-A personal, multi-page trading dashboard that watches [Stocktwits' trending
+A personal, buzz-driven paper trading dashboard that watches [Stocktwits' trending
 symbols](https://api.stocktwits.com/api/2/trending/symbols.json) and automatically
 places **paper** trades on Alpaca based on one explainable, tunable rule set:
 "Buzz Momentum v2."
@@ -114,7 +114,7 @@ npm run dev
 | `ALPACA_BASE_URL` | Always `https://paper-api.alpaca.markets` |
 | `CRON_SECRET` | Shared secret the GitHub Actions workflow sends as `Authorization: Bearer …`; the trade-cycle endpoint rejects any request without it |
 | `GITHUB_TOKEN` | Token with `repo` scope, used to read/write the `state/*.json` files |
-| `GITHUB_REPO` | `Ayomide1400/auto-buzz-trader` |
+| `GITHUB_REPO` | `Ayomide1400/autobuzz` |
 | `FINNHUB_API_KEY` | Free-tier key for general news + earnings calendar |
 | `NTFY_TOPIC` | Optional — push notifications on every trade via [ntfy.sh](https://ntfy.sh), no signup required |
 

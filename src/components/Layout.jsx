@@ -53,10 +53,15 @@ export default function Layout() {
 
       <header className="header">
         <div className="brand">
-          <div className="brand-mark">AB</div>
+          <div className="brand-mark">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <path d="M3 15 L8.5 9.5 L12 13 L19 5" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M14.5 5 H19 V9.5" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </div>
           <div>
-            <div className="brand-name">Auto Buzz Trader</div>
-            <div className="brand-sub">Stocktwits buzz → Alpaca paper trades</div>
+            <div className="brand-name">autobuzz</div>
+            <div className="brand-sub">buzz-driven paper trading</div>
           </div>
         </div>
 
@@ -103,7 +108,7 @@ export default function Layout() {
       <Outlet />
 
       <div className="footer">
-        Paper trading via Alpaca · Trending data via Stocktwits · Not investment advice
+        autobuzz · Paper trading via Alpaca · Not investment advice
       </div>
     </div>
   )
