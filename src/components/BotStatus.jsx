@@ -25,7 +25,7 @@ export default function BotStatus() {
   const [status, setStatus] = useState(null)
 
   useEffect(() => {
-    const load = () => fetchJson('/api/bot-status').then(setStatus).catch(() => setStatus({ health: 'unknown' }))
+    const load = () => fetchJson('/api/trading-status').then(setStatus).catch(() => setStatus({ health: 'unknown' }))
     load()
     const id = setInterval(load, POLL_MS)
     return () => clearInterval(id)

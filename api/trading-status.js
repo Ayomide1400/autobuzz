@@ -1,11 +1,35 @@
 import { requireAdmin } from './_lib/adminAuth.js'
+import { getMarketClock } from './_lib/alpaca.js'
+import { getHeartbeat } from './_lib/heartbeat.js'
 import { isAutoTradingEnabled, setAutoTradingEnabled } from './_lib/tradingStatus.js'
+
+const STALE_MS = 45 * 60_000
 
 export default async function handler(req, res) {
   try {
     if (req.method === 'GET') {
-      const enabled = await isAutoTradingEnabled()
-      res.status(200).json({ enabled })
+      const [enabled, clock, heartbeat] = await Promise.all([
+        isAutoTradingEnabled(),
+        getMarketClock(),
+        getHeartbeat().catch(() => null),
+      ])
+      const ageMs = heartbeat?.at ? Date.now() - new Date(heartbeat.at).getTime() : null
+
+      let health
+      if (enabled === false) health = 'paused'
+      else if (!clock.is_open) health = 'closed'
+      else if (ageMs !== null && ageMs <= STALE_MS) health = 'running'
+      else health = 'stale'
+
+      res.setHeader('Cache-Control', 's-maxage=30, stale-while-revalidate=30')
+      res.status(200).json({
+        enabled,
+        health,
+        marketOpen: clock.is_open,
+        nextOpen: clock.next_open,
+        nextClose: clock.next_close,
+        heartbeat,
+      })
       return
     }
 
