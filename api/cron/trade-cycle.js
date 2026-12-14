@@ -130,7 +130,9 @@ async function fillPrice(order, fallback) {
 }
 
 export default async function handler(req, res) {
-  const dryRun = req.query?.dryRun === '1' || req.query?.dryRun === 'true'
+  // Read from the raw URL: req.query isn't populated in every runtime.
+  const dryRunParam = req.query?.dryRun ?? new URL(req.url || '/', 'http://localhost').searchParams.get('dryRun')
+  const dryRun = dryRunParam === '1' || dryRunParam === 'true'
   const authorized = dryRun ? hasCronSecret(req) || isAdmin(req) : hasCronSecret(req)
   if (!authorized) {
     res.status(401).json({ error: 'Unauthorized' })

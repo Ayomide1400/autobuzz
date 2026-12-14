@@ -67,7 +67,7 @@ globalThis.fetch = async (url, opt = {}) => {
   throw new Error('unmocked ' + m + ' ' + url)
 }
 const { default: handler } = await import(ROOT + '/api/cron/trade-cycle.js')
-const run = async (headers, query = {}) => { let out; const res = { status(c) { out = { c }; return res }, json(b) { out.b = b; return res } }; await handler({ headers, query }, res); return out }
+const run = async (headers, query = {}) => { let out; const res = { status(c) { out = { c }; return res }, json(b) { out.b = b; return res } }; await handler({ headers, url: '/api/cron/trade-cycle' + (query.dryRun ? '?dryRun=' + query.dryRun : '') }, res); return out }
 
 assert.equal((await run({})).c, 401)
 assert.equal((await run({ 'x-admin-key': 'ak' })).c, 401, 'admin key alone must not run a LIVE cycle')
