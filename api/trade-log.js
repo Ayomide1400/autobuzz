@@ -1,4 +1,4 @@
-import { getTradeLog, summarize, computeWinLossSizes, computeRiskMetrics, forStrategy } from './_lib/tradeLog.js'
+import { getTradeLog, summarize, computeWinLossSizes, computeRiskMetrics, forStrategy, exitBreakdown } from './_lib/tradeLog.js'
 import { getEquityHistory } from './_lib/equityHistory.js'
 import { STRATEGY_VERSION } from './_lib/strategy.js'
 
@@ -22,9 +22,10 @@ export default async function handler(req, res) {
       ...summarize(current),
       ...computeWinLossSizes(current),
       ...computeRiskMetrics(currentEquity),
+      byExit: exitBreakdown(current),
     }
     const legacy = forStrategy(events, 'v1')
-    const legacySummary = { ...summarize(legacy), ...computeWinLossSizes(legacy) }
+    const legacySummary = { ...summarize(legacy), ...computeWinLossSizes(legacy), byExit: exitBreakdown(legacy) }
     delete legacySummary.series
 
     res.status(200).json({ events: sorted, summary, legacySummary })

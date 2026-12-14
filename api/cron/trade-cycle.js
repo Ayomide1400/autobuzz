@@ -25,6 +25,7 @@ import { appendEquitySnapshot } from '../_lib/equityHistory.js'
 import { getSector, hasEarningsBetween } from '../_lib/finnhub.js'
 import { notify } from '../_lib/notify.js'
 import { isAdmin } from '../_lib/adminAuth.js'
+import { recordHeartbeat } from '../_lib/heartbeat.js'
 import {
   STRATEGY_VERSION,
   isTradableSymbol,
@@ -41,9 +42,12 @@ import {
   managePosition,
 } from '../_lib/strategy.js'
 
+// CRON_SECRET: GitHub Actions backup. SCHEDULER_SECRET: the external
+// scheduler (cron-job.org), kept separate so either can be revoked alone.
 function hasCronSecret(req) {
-  const secret = process.env.CRON_SECRET
-  return Boolean(secret) && req.headers.authorization === `Bearer ${secret}`
+  return [process.env.CRON_SECRET, process.env.SCHEDULER_SECRET].some(
+    (secret) => Boolean(secret) && req.headers.authorization === `Bearer ${secret}`,
+  )
 }
 
 function eventId(kind, symbol) {
@@ -145,6 +149,18 @@ export default async function handler(req, res) {
   const bought = []
   const sold = []
 
+  // Record what this run did for the dashboard's bot-status panel. Never
+  // let a heartbeat failure break a trading run.
+  const trigger = /curl/i.test(req.headers['user-agent'] || '') ? 'github-actions' : 'scheduler'
+  const beat = async (entry) => {
+    if (dryRun) return
+    try {
+      await recordHeartbeat({ at: new Date().toISOString(), trigger, ...entry })
+    } catch (err) {
+      errors.push(`heartbeat: ${err.message}`)
+    }
+  }
+
   try {
     const account = await getAccount()
     if (!dryRun) {
@@ -159,10 +175,12 @@ export default async function handler(req, res) {
     // the next open at prices nobody saw. (Dry runs still evaluate, for testing.)
     const clock = await getMarketClock()
     if (!clock.is_open && !dryRun) {
+      await beat({ result: 'market closed', nextOpen: clock.next_open })
       res.status(200).json({ skipped: true, reason: 'market closed', nextOpen: clock.next_open })
       return
     }
     if (!dryRun && !(await isAutoTradingEnabled())) {
+      await beat({ result: 'paused' })
       res.status(200).json({ skipped: true, reason: 'paused' })
       return
     }
@@ -443,6 +461,23 @@ export default async function handler(req, res) {
       }
     }
     if (buyEvents.length) await appendTradeEvents(buyEvents)
+
+    // Keep the stored copy small: interesting decisions first.
+    const rank = { bought: 0, 'would buy': 1, blocked: 2, skip: 3 }
+    const topDecisions = decisions.slice().sort((a, b) => rank[a.verdict] - rank[b.verdict]).slice(0, 15)
+    await beat({
+      result: 'ran',
+      gates,
+      openPositions: openCount,
+      slotsLeft: Math.max(slots, 0),
+      evaluated: decisions.length,
+      qualified: decisions.filter((d) => d.verdict !== 'skip').length,
+      actions,
+      decisions: topDecisions,
+      bought,
+      sold,
+      errors: errors.slice(0, 5),
+    })
 
     res.status(200).json({
       dryRun,

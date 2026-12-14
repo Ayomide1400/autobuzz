@@ -1,0 +1,152 @@
+/* ---- Bot status ---- */
+.bot-status {
+  margin-bottom: 18px;
+  border-left: 4px solid var(--text-muted);
+}
+.bot-status-running { border-left-color: var(--green-500); }
+.bot-status-stale { border-left-color: var(--red-500); }
+.bot-status-closed { border-left-color: var(--blue-300); }
+.bot-status-paused { border-left-color: var(--orange-500); }
+
+.bot-status-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--text-muted);
+}
+.bot-status-running .status-dot {
+  background: var(--green-500);
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+  animation: status-pulse 2s infinite;
+}
+.bot-status-stale .status-dot { background: var(--red-500); }
+.bot-status-closed .status-dot { background: var(--blue-300); }
+.bot-status-paused .status-dot { background: var(--orange-500); }
+
+@keyframes status-pulse {
+  70% { box-shadow: 0 0 0 9px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bot-status-running .status-dot { animation: none; }
+}
+
+.bot-status-title { font-weight: 700; font-size: 16px; }
+.bot-status-sub { font-size: 13px; color: var(--text-muted); }
+
+.bot-status-counts {
+  margin-left: auto;
+  display: flex;
+  gap: 18px;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+.bot-status-counts strong {
+  display: block;
+  font-size: 20px;
+  color: var(--text-primary);
+}
+
+.bot-section-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--orange-400);
+  margin: 14px 0 6px;
+  font-weight: 700;
+}
+.bot-gates ul,
+.bot-actions ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.bot-gates li { color: var(--text-muted); }
+
+.bot-decisions { margin-top: 14px; font-size: 13px; }
+.bot-decisions summary { cursor: pointer; color: var(--blue-300); }
+.bot-decisions .table-wrap { margin-top: 8px; max-height: 320px; overflow-y: auto; }
+
+.verdict {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  background: rgba(147, 197, 253, 0.1);
+  color: var(--text-muted);
+}
+.verdict-bought,
+.verdict-would-buy { background: rgba(34, 197, 94, 0.15); color: var(--green-500); }
+.verdict-blocked { background: rgba(249, 115, 22, 0.15); color: var(--orange-400); }
+
+/* ---- Position progress in R ---- */
+.r-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 5px;
+}
+.r-track {
+  position: relative;
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(239, 68, 68, 0.5), rgba(147, 197, 253, 0.25) 33%, rgba(34, 197, 94, 0.5));
+}
+.r-mark {
+  position: absolute;
+  top: -3px;
+  width: 1px;
+  height: 10px;
+  background: var(--text-muted);
+}
+.r-dot {
+  position: absolute;
+  top: -4px;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  border: 2px solid var(--navy-950);
+}
+.r-dot.up { background: var(--green-500); }
+.r-dot.down { background: var(--red-500); }
+.r-label { font-size: 11px; color: var(--text-muted); }
+
+/* ---- Exit breakdown ---- */
+.exit-breakdown { margin-top: 20px; }
+.exit-breakdown h3 {
+  font-size: 14px;
+  margin: 0 0 8px;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.exit-breakdown .count {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+@media (max-width: 760px) {
+  .bot-status-head { flex-wrap: wrap; }
+  .bot-status-counts { margin-left: 0; }
+  .stats-row { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---- Performance panel: stats in a row, chart full width ---- */
+.performance-body { grid-template-columns: 1fr; align-items: start; }
+.performance-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.performance-stats .chart-legend,
+.performance-stats .legacy-note { grid-column: 1 / -1; }
+.chart-empty { color: var(--text-muted); font-size: 13px; text-align: center; padding: 28px 0; border: 1px dashed var(--border); border-radius: 12px; }
+@media (max-width: 760px) { .performance-stats { grid-template-columns: 1fr 1fr; } }

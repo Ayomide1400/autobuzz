@@ -127,3 +127,32 @@ export function summarize(events) {
     series,
   }
 }
+
+// Plain categories for every exit reason the bot has ever written (v1 + v2).
+export function exitCategory(reason = '') {
+  if (/^Reached \+/i.test(reason)) return 'Took half profit'
+  if (/trailing stop/i.test(reason)) return 'Trailing stop'
+  if (/stop-loss|below the stop/i.test(reason)) return 'Stop-loss'
+  if (/take-profit/i.test(reason)) return 'Take-profit'
+  if (/time stop/i.test(reason)) return 'Time stop'
+  if (/lost momentum|dropped off the trending/i.test(reason)) return 'Momentum faded'
+  if (/old fractional/i.test(reason)) return 'v1 cleanup'
+  return 'Other'
+}
+
+// What each kind of exit has actually earned or cost.
+export function exitBreakdown(events) {
+  const rows = {}
+  for (const e of events) {
+    if (e.kind !== 'sell') continue
+    const cat = exitCategory(e.reason)
+    const r = (rows[cat] ||= { category: cat, count: 0, wins: 0, totalPl: 0 })
+    const pl = Number(e.realizedPl) || 0
+    r.count++
+    r.totalPl += pl
+    if (pl > 0) r.wins++
+  }
+  return Object.values(rows)
+    .map((r) => ({ ...r, avgPl: r.totalPl / r.count, totalPl: Number(r.totalPl.toFixed(2)) }))
+    .sort((a, b) => b.count - a.count)
+}

@@ -89,7 +89,8 @@ const buy = ev.find(e => e.kind === 'buy'); assert.equal(buy.symbol, 'NEWA'); as
 assert.ok(r.b.decisions.some(d => d.symbol === 'NEWB' && /leveraged/.test(d.reason)))
 assert.ok(r.b.decisions.some(d => d.symbol === 'NEWC' && /up only/.test(d.reason)))
 assert.ok(!r.b.decisions.some(d => d.symbol === 'BTC.X'))
-console.log('\nLIVE-cycle simulation: all assertions passed')
+const hb = store['state/heartbeat.json']; assert.equal(hb.result, 'ran'); assert.equal(hb.bought[0], 'NEWA'); assert.ok(hb.decisions.length <= 15 && hb.decisions[0].verdict === 'bought')
+console.log('\nLIVE-cycle simulation: all assertions passed (heartbeat recorded)')
 
 const before = orders.length
 const d = await run({ 'x-admin-key': 'ak' }, { dryRun: '1' })

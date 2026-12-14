@@ -7,6 +7,8 @@ export default async function handler(req, res) {
       equity: account.equity,
       cash: account.cash,
       buyingPower: account.buying_power,
+      lastEquity: account.last_equity,
+      longMarketValue: account.long_market_value,
       portfolioValue: account.portfolio_value,
       status: account.status,
       marketOpen: clock?.is_open ?? null,

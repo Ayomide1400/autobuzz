@@ -7,7 +7,13 @@ export default async function handler(req, res) {
     // Benchmark the current rules only, once they have trades.
     const all = await getTradeLog()
     const current = forStrategy(all, STRATEGY_VERSION)
-    const events = current.some((e) => e.kind === 'buy') ? current : all
+    // Until then, show nothing: comparing v1's dollars against v2's empty
+    // P/L would put two different strategies side by side.
+    if (!current.some((e) => e.kind === 'buy') && all.length) {
+      res.status(200).json({ series: [], totalInvested: 0, note: 'The comparison starts with the first v2 trade.' })
+      return
+    }
+    const events = current
     const buys = events.filter((e) => e.kind === 'buy').sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))
     const sells = events
       .filter((e) => e.kind === 'sell')

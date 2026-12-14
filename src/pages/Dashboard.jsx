@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { fetchJson, fmtMoney, fmtPct, fmtSignedMoney, fmtSignedPct } from '../lib/api'
 import LineChart from '../components/LineChart'
+import BotStatus from '../components/BotStatus'
 
 const POLL_MS = 30000
 
@@ -42,6 +43,10 @@ export default function Dashboard() {
   const botPositions = positions.filter((p) => p.isBotOwned)
   const externalPositions = positions.filter((p) => !p.isBotOwned)
 
+  const invested = Number(account?.longMarketValue ?? 0)
+  const investedPct = account ? invested / Number(account.equity) : 0
+  const todayPl = account ? Number(account.equity) - Number(account.lastEquity) : 0
+
   const chartLines =
     benchmark?.series?.length > 1
       ? [
@@ -52,18 +57,27 @@ export default function Dashboard() {
 
   return (
     <>
+      <BotStatus />
+
       <div className="stats-row">
         <div className="stat-card">
           <div className="stat-label">Equity</div>
           <div className="stat-value">{account ? fmtMoney(account.equity) : '—'}</div>
+          {account?.lastEquity && (
+            <div className={`stat-footnote ${todayPl >= 0 ? 'pl-positive' : 'pl-negative'}`}>
+              {fmtSignedMoney(todayPl)} today ({fmtSignedPct(todayPl / Number(account.lastEquity))})
+            </div>
+          )}
+        </div>
+        <div className="stat-card">
+          <div className="stat-label">Invested</div>
+          <div className="stat-value">{account ? fmtMoney(invested) : '—'}</div>
+          {account && <div className="stat-footnote">{fmtPct(investedPct)} of the account is in stocks</div>}
         </div>
         <div className="stat-card">
           <div className="stat-label">Cash</div>
           <div className="stat-value">{account ? fmtMoney(account.cash) : '—'}</div>
-        </div>
-        <div className="stat-card">
-          <div className="stat-label">Buying Power</div>
-          <div className="stat-value">{account ? fmtMoney(account.buyingPower) : '—'}</div>
+          <div className="stat-footnote">Waiting for a qualifying setup</div>
         </div>
         <div className="stat-card">
           <div className="stat-label">Bot Positions</div>
@@ -208,7 +222,9 @@ export default function Dashboard() {
                     </div>
                     <div className="position-meta">
                       {p.qty} sh @ {fmtMoney(p.avgEntryPrice)}
+                      {p.plan && <> · stop {fmtMoney(p.plan.stopPrice)}</>}
                     </div>
+                    {p.plan && <RProgress plan={p.plan} />}
                   </div>
                   <div style={{ textAlign: 'right' }}>
                     <div className={Number(p.unrealizedPl) >= 0 ? 'pl-positive' : 'pl-negative'}>
@@ -313,12 +329,73 @@ export default function Dashboard() {
           <div className="chart-wrap">
             {chartLines ? (
               <LineChart series={benchmark.series} lines={chartLines} />
+            ) : summary?.series?.length > 1 ? (
+              <LineChart series={summary.series.map((s) => ({ strategyPl: s.cumulative }))} lines={[{ key: 'strategyPl' }]} />
             ) : (
-              <LineChart series={summary?.series?.map((s) => ({ strategyPl: s.cumulative })) ?? []} lines={[{ key: 'strategyPl' }]} />
+              <div className="chart-empty">
+                The chart starts with the first trade under the v2 rules. The bot only buys when every check passes.
+              </div>
             )}
           </div>
         </div>
+        <ExitBreakdown rows={summary?.byExit?.length ? summary.byExit : legacy?.byExit} legacy={!summary?.byExit?.length} />
       </div>
     </>
+  )
+}
+
+// Where the position sits between its stop (-1R) and two times its risk (+2R).
+function RProgress({ plan }) {
+  const r = plan.rMultiple
+  const pos = Math.min(100, Math.max(0, ((r + 1) / 3) * 100))
+  return (
+    <div className="r-progress" title={`${r >= 0 ? '+' : ''}${r.toFixed(2)}R: gain measured in units of the amount risked`}>
+      <div className="r-track">
+        <span className="r-mark r-mark-stop" style={{ left: '0%' }} />
+        <span className="r-mark r-mark-entry" style={{ left: '33.3%' }} />
+        <span className="r-mark r-mark-half" style={{ left: '66.6%' }} />
+        <span className={`r-dot ${r >= 0 ? 'up' : 'down'}`} style={{ left: `${pos}%` }} />
+      </div>
+      <span className="r-label">
+        {r >= 0 ? '+' : ''}
+        {r.toFixed(1)}R{plan.partialTaken ? ' · half sold, trailing' : ''}
+      </span>
+    </div>
+  )
+}
+
+function ExitBreakdown({ rows, legacy }) {
+  if (!rows?.length) return null
+  return (
+    <div className="exit-breakdown">
+      <h3>
+        Results by exit type
+        {legacy && <span className="count"> v1 rules, for reference until v2 has closed trades</span>}
+      </h3>
+      <div className="table-wrap">
+        <table className="activity">
+          <thead>
+            <tr>
+              <th>Exit</th>
+              <th>Times</th>
+              <th>Won</th>
+              <th>Total P/L</th>
+              <th>Avg per exit</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.category}>
+                <td>{r.category}</td>
+                <td>{r.count}</td>
+                <td>{Math.round((r.wins / r.count) * 100)}%</td>
+                <td className={r.totalPl >= 0 ? 'pl-positive' : 'pl-negative'}>{fmtSignedMoney(r.totalPl)}</td>
+                <td className={r.avgPl >= 0 ? 'pl-positive' : 'pl-negative'}>{fmtSignedMoney(r.avgPl)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
   )
 }

@@ -7,6 +7,7 @@ import Market from './pages/Market'
 import History from './pages/History'
 import Settings from './pages/Settings'
 import './App.css'
+import './dashboard.css'
 
 export default function App() {
   return (
