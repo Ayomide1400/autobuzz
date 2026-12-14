@@ -1,3 +1,4 @@
+import { requireAdmin } from './_lib/adminAuth.js'
 import { getWatchlist, addToWatchlist, removeFromWatchlist } from './_lib/watchlist.js'
 import { getSnapshots, snapshotStats } from './_lib/alpaca.js'
 
@@ -17,7 +18,8 @@ export default async function handler(req, res) {
       return
     }
 
-    const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {}
+    if (!requireAdmin(req, res)) return
+    const body =typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {}
     const symbol = String(body.symbol || '').toUpperCase()
     if (!SYMBOL_PATTERN.test(symbol)) {
       res.status(400).json({ error: 'Invalid symbol' })

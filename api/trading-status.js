@@ -1,3 +1,4 @@
+import { requireAdmin } from './_lib/adminAuth.js'
 import { isAutoTradingEnabled, setAutoTradingEnabled } from './_lib/tradingStatus.js'
 
 export default async function handler(req, res) {
@@ -9,6 +10,7 @@ export default async function handler(req, res) {
     }
 
     if (req.method === 'POST') {
+      if (!requireAdmin(req, res)) return
       const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {}
       const enabled = Boolean(body.enabled)
       await setAutoTradingEnabled(enabled)

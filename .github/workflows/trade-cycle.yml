@@ -1,5 +1,11 @@
 name: Trade Cycle
 
+# BACKUP ONLY. Measured Sept-Dec 2026: GitHub fired this ~1x/day at random
+# hours instead of every 15 min, so the primary trigger is now an external
+# scheduler (cron-job.org) calling the same endpoint with CRON_SECRET. The
+# endpoint checks Alpaca's market clock and no-ops when closed, so this
+# backup firing late is harmless.
+#
 # Note: GitHub occasionally stops firing a repo's scheduled runs silently
 # (state stays "active" via the API, it just doesn't trigger) — observed
 # here after ~3 days of low repo activity. A commit to this file is a

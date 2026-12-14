@@ -1,3 +1,4 @@
+import { requireAdmin } from './_lib/adminAuth.js'
 import { placeSimpleOrder } from './_lib/alpaca.js'
 
 const MAX_NOTIONAL = 200
@@ -8,6 +9,7 @@ export default async function handler(req, res) {
     res.status(405).json({ error: 'Method not allowed' })
     return
   }
+  if (!requireAdmin(req, res)) return
 
   const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {}
   const symbol = String(body.symbol || '').toUpperCase()

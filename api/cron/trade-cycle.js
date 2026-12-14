@@ -1,5 +1,6 @@
 import {
   getAccount,
+  getMarketClock,
   getPositions,
   getOrders,
   getBotOwnedSymbols,
@@ -92,6 +93,15 @@ export default async function handler(req, res) {
       await appendEquitySnapshot(account.equity)
     } catch (err) {
       errors.push(`equity snapshot: ${err.message}`)
+    }
+
+    // Never trade while the market is closed. The scheduler can fire late
+    // or at odd hours (GitHub's did, often overnight); orders placed then
+    // queue until the next open and fill at prices the log never saw.
+    const clock = await getMarketClock()
+    if (!clock.is_open) {
+      res.status(200).json({ skipped: true, reason: 'market closed', nextOpen: clock.next_open, bought, sold, errors })
+      return
     }
 
     const enabled = await isAutoTradingEnabled()

@@ -1,3 +1,4 @@
+import { requireAdmin } from './_lib/adminAuth.js'
 import { getStrategyConfig, setStrategyConfig } from './_lib/strategyConfig.js'
 
 export default async function handler(req, res) {
@@ -7,6 +8,7 @@ export default async function handler(req, res) {
       return
     }
     if (req.method === 'POST') {
+      if (!requireAdmin(req, res)) return
       const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {}
       res.status(200).json(await setStrategyConfig(body))
       return
