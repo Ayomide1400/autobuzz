@@ -130,7 +130,7 @@ Verify behavior against the live deployment instead of relying on a local pull.
   `ADMIN_KEY`, `GITHUB_TOKEN`, `GITHUB_REPO`, `FINNHUB_API_KEY`, optional `NTFY_TOPIC`
   and `ALPACA_DATA_FEED` (defaults to `iex`).
 - Primary trigger: a cron-job.org job, every 5 minutes Mon–Fri 9:00–16:30 ET,
-  `POST https://auto-buzz-trader.vercel.app/api/cron/trade-cycle` with header
+  `POST https://autobuzz.vercel.app/api/cron/trade-cycle` with header
   `Authorization: Bearer <CRON_SECRET>`.
 - Backup trigger: the GitHub Actions workflow, with `CRON_SECRET` set as a repo secret.
 
