@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-14T18:15:13.642Z",
+  "at": "2026-12-14T18:50:13.091Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 701.45) is below its 20-day average (725.35)"
+    "market check: S&P 500 (SPY 703.58) is below its 20-day average (725.35)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 29,
+  "evaluated": 27,
   "qualified": 2,
   "actions": [],
   "decisions": [
     {
       "symbol": "SKYD",
       "verdict": "blocked",
-      "reason": "Trending, up 11.8% today, volume 2.5x normal, above VWAP. Would buy 1173 sh ≈ $9,255, stop $7.46 (risk ≈ $500), but: market check: S&P 500 (SPY 701.45) is below its 20-day average (725.35)"
+      "reason": "Trending, up 10.8% today, volume 2.5x normal, above VWAP. Would buy 1173 sh ≈ $9,179, stop $7.40 (risk ≈ $500), but: market check: S&P 500 (SPY 703.58) is below its 20-day average (725.35)"
     },
     {
       "symbol": "PFG",
       "verdict": "blocked",
-      "reason": "Trending, up 3.1% today, volume 2.1x normal, above VWAP. Would buy 99 sh ≈ $9,150, stop $87.41 (risk ≈ $496), but: market check: S&P 500 (SPY 701.45) is below its 20-day average (725.35)"
-    },
-    {
-      "symbol": "META",
-      "verdict": "skip",
-      "reason": "up only -3.6% today (needs 2.0%)"
+      "reason": "Trending, up 4.7% today, volume 2.3x normal, above VWAP. Would buy 99 sh ≈ $9,289, stop $88.82 (risk ≈ $496), but: market check: S&P 500 (SPY 703.58) is below its 20-day average (725.35)"
     },
     {
       "symbol": "WULF",
       "verdict": "skip",
-      "reason": "up only -9.0% today (needs 2.0%)"
+      "reason": "up only -4.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "META",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
     },
     {
       "symbol": "HIMS",
       "verdict": "skip",
-      "reason": "up only -8.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "IREN",
-      "verdict": "skip",
-      "reason": "up only -6.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "APLD",
-      "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NFLX",
-      "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "USAR",
-      "verdict": "skip",
-      "reason": "up only -15.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVO",
-      "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "JPM",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only -8.0% today (needs 2.0%)"
     },
     {
       "symbol": "SLS",
       "verdict": "skip",
-      "reason": "up only -15.8% today (needs 2.0%)"
+      "reason": "up only -15.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "APLD",
+      "verdict": "skip",
+      "reason": "up only -2.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "USAR",
+      "verdict": "skip",
+      "reason": "up only -15.2% today (needs 2.0%)"
     },
     {
       "symbol": "ORCL",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $101.59)"
+      "reason": "trading below today's average price (VWAP $101.34)"
     },
     {
-      "symbol": "CMG",
+      "symbol": "JPM",
       "verdict": "skip",
-      "reason": "up only -6.4% today (needs 2.0%)"
+      "reason": "up only -2.3% today (needs 2.0%)"
     },
     {
       "symbol": "KURA",
       "verdict": "skip",
-      "reason": "up only -13.3% today (needs 2.0%)"
+      "reason": "up only -13.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "IREN",
+      "verdict": "skip",
+      "reason": "up only -4.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SRPT",
+      "verdict": "skip",
+      "reason": "up only -6.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "IMMX",
+      "verdict": "skip",
+      "reason": "up only -8.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PSQL",
+      "verdict": "skip",
+      "reason": "already up 32.0% today, too late to chase (max 15%)"
     }
   ],
   "bought": [],
