@@ -1,21 +1,28 @@
 :root {
-  --navy-950: #0a1128;
-  --navy-900: #0f1b3d;
-  --navy-800: #16244d;
-  --blue-700: #1d4ed8;
+  --navy-950: #080e1e;
+  --navy-900: #0c1630;
+  --navy-800: #141f42;
+  --blue-700: #2563eb;
   --blue-500: #3b82f6;
   --blue-300: #93c5fd;
   --orange-600: #ea580c;
   --orange-500: #f97316;
   --orange-400: #fb923c;
   --green-500: #22c55e;
+  --green-400: #4ade80;
   --red-500: #ef4444;
-  --text-primary: #eef2ff;
-  --text-muted: #93a0c4;
-  --border: rgba(147, 197, 253, 0.14);
-  --card-bg: rgba(22, 36, 77, 0.55);
+  --text-primary: #f0f4ff;
+  --text-secondary: #c5cee0;
+  --text-muted: #7b8bb2;
+  --border: rgba(147, 197, 253, 0.1);
+  --border-strong: rgba(147, 197, 253, 0.18);
+  --card-bg: rgba(16, 28, 60, 0.6);
+  --card-bg-hover: rgba(20, 34, 72, 0.7);
+  --card-glow: rgba(37, 99, 235, 0.06);
+  --radius: 14px;
+  --radius-lg: 18px;
 
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
   color-scheme: dark;
   background: var(--navy-950);
   color: var(--text-primary);
@@ -29,8 +36,9 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(circle at 15% 0%, rgba(29, 78, 216, 0.25), transparent 45%),
-    radial-gradient(circle at 85% 10%, rgba(249, 115, 22, 0.16), transparent 40%),
+    radial-gradient(ellipse 60% 50% at 10% -5%, rgba(37, 99, 235, 0.2), transparent),
+    radial-gradient(ellipse 50% 40% at 90% 5%, rgba(249, 115, 22, 0.12), transparent),
+    radial-gradient(ellipse 80% 60% at 50% 100%, rgba(37, 99, 235, 0.06), transparent),
     var(--navy-950);
 }
 
@@ -40,8 +48,35 @@ body {
 
 a {
   color: var(--orange-400);
+  transition: color 0.15s;
+}
+
+a:hover {
+  color: var(--orange-500);
 }
 
 button {
   font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(147, 197, 253, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(147, 197, 253, 0.25);
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.35);
 }

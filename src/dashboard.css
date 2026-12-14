@@ -1,12 +1,13 @@
 /* ---- Bot status ---- */
 .bot-status {
-  margin-bottom: 18px;
-  border-left: 4px solid var(--text-muted);
+  margin-bottom: 20px;
+  border-left: 3px solid var(--text-muted);
+  transition: border-color 0.3s;
 }
-.bot-status-running { border-left-color: var(--green-500); }
+.bot-status-running { border-left-color: var(--green-400); }
 .bot-status-stale { border-left-color: var(--red-500); }
 .bot-status-closed { border-left-color: var(--blue-300); }
-.bot-status-paused { border-left-color: var(--orange-500); }
+.bot-status-paused { border-left-color: var(--orange-400); }
 
 .bot-status-head {
   display: flex;
@@ -14,20 +15,20 @@
   gap: 14px;
 }
 .status-dot {
-  width: 12px;
-  height: 12px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   flex-shrink: 0;
   background: var(--text-muted);
 }
 .bot-status-running .status-dot {
-  background: var(--green-500);
-  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+  background: var(--green-400);
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.6);
   animation: status-pulse 2s infinite;
 }
 .bot-status-stale .status-dot { background: var(--red-500); }
 .bot-status-closed .status-dot { background: var(--blue-300); }
-.bot-status-paused .status-dot { background: var(--orange-500); }
+.bot-status-paused .status-dot { background: var(--orange-400); }
 
 @keyframes status-pulse {
   70% { box-shadow: 0 0 0 9px rgba(34, 197, 94, 0); }
@@ -37,30 +38,34 @@
   .bot-status-running .status-dot { animation: none; }
 }
 
-.bot-status-title { font-weight: 700; font-size: 16px; }
+.bot-status-title { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
 .bot-status-sub { font-size: 13px; color: var(--text-muted); }
 
 .bot-status-counts {
   margin-left: auto;
   display: flex;
-  gap: 18px;
-  font-size: 12px;
+  gap: 20px;
+  font-size: 11px;
   color: var(--text-muted);
   text-align: center;
+  letter-spacing: 0.02em;
 }
 .bot-status-counts strong {
   display: block;
-  font-size: 20px;
+  font-size: 22px;
   color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
 }
 
 .bot-section-label {
-  font-size: 11px;
+  font-size: 10px;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   color: var(--orange-400);
-  margin: 14px 0 6px;
+  margin: 16px 0 8px;
   font-weight: 700;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
 }
 .bot-gates ul,
 .bot-actions ul {
@@ -76,13 +81,15 @@
 .bot-decisions .table-wrap { margin-top: 8px; max-height: 320px; overflow-y: auto; }
 
 .verdict {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
-  padding: 2px 8px;
+  padding: 3px 9px;
   border-radius: 999px;
   white-space: nowrap;
-  background: rgba(147, 197, 253, 0.1);
+  background: rgba(147, 197, 253, 0.08);
   color: var(--text-muted);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 .verdict-bought,
 .verdict-would-buy { background: rgba(34, 197, 94, 0.15); color: var(--green-500); }
