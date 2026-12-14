@@ -1,25 +1,20 @@
 {
-  "at": "2026-12-14T17:05:09.796Z",
+  "at": "2026-12-14T17:40:12.142Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 703.85) is below its 20-day average (725.35)"
+    "market check: S&P 500 (SPY 701.38) is below its 20-day average (725.35)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
   "evaluated": 30,
-  "qualified": 2,
+  "qualified": 1,
   "actions": [],
   "decisions": [
     {
-      "symbol": "SKYD",
-      "verdict": "blocked",
-      "reason": "Trending, up 11.7% today, volume 3.0x normal, above VWAP. Would buy 1173 sh ≈ $9,249, stop $7.46 (risk ≈ $500), but: market check: S&P 500 (SPY 703.85) is below its 20-day average (725.35)"
-    },
-    {
       "symbol": "VKTX",
       "verdict": "blocked",
-      "reason": "Trending, up 8.6% today, volume 2.6x normal, above VWAP. Would buy 131 sh ≈ $5,426, stop $37.61 (risk ≈ $499), but: market check: S&P 500 (SPY 703.85) is below its 20-day average (725.35)"
+      "reason": "Trending, up 6.5% today, volume 2.4x normal, above VWAP. Would buy 131 sh ≈ $5,320, stop $36.80 (risk ≈ $499), but: market check: S&P 500 (SPY 701.38) is below its 20-day average (725.35)"
     },
     {
       "symbol": "HIMS",
@@ -27,64 +22,69 @@
       "reason": "up only -8.5% today (needs 2.0%)"
     },
     {
+      "symbol": "WULF",
+      "verdict": "skip",
+      "reason": "up only -8.6% today (needs 2.0%)"
+    },
+    {
       "symbol": "NFLX",
       "verdict": "skip",
-      "reason": "up only -3.9% today (needs 2.0%)"
+      "reason": "up only -4.5% today (needs 2.0%)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -15.6% today (needs 2.0%)"
+      "reason": "up only -15.9% today (needs 2.0%)"
     },
     {
-      "symbol": "NVAX",
+      "symbol": "META",
       "verdict": "skip",
-      "reason": "up only -3.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "WULF",
-      "verdict": "skip",
-      "reason": "up only -5.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RH",
-      "verdict": "skip",
-      "reason": "up only -8.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RKLB",
-      "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "IOVA",
-      "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
     },
     {
       "symbol": "IREN",
       "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "up only -6.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVAX",
+      "verdict": "skip",
+      "reason": "up only -4.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "APLD",
+      "verdict": "skip",
+      "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
       "symbol": "CLF",
       "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
     },
     {
-      "symbol": "BAC",
+      "symbol": "SPY",
       "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ORCL",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $102.11)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
       "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -8.3% today (needs 2.0%)"
+      "reason": "up only -8.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GLXY",
+      "verdict": "skip",
+      "reason": "up only -3.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AAPL",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "USO",
+      "verdict": "skip",
+      "reason": "up only 1.4% today (needs 2.0%)"
     }
   ],
   "bought": [],
