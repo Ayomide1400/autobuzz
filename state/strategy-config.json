@@ -5,5 +5,6 @@
   "stopLossPct": 0.05,
   "minPrice": 5,
   "minVolume": 500000,
+  "minDayChangePct": 0.02,
   "requirePositiveDay": true
 }
