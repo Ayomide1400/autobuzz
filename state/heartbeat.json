@@ -1,90 +1,91 @@
 {
-  "at": "2026-12-15T20:10:12.233Z",
+  "at": "2026-12-15T20:35:10.597Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 693.55) is below its 20-day average (722.51)"
+    "too late: no new buys in the last 30 min",
+    "market check: S&P 500 (SPY 692.34) is below its 20-day average (722.51)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 28,
+  "evaluated": 27,
   "qualified": 1,
   "actions": [],
   "decisions": [
     {
       "symbol": "ORCL",
       "verdict": "blocked",
-      "reason": "Trending, up 11.0% today, volume 2.3x normal, above VWAP. Would buy 58 sh ≈ $6,346, stop $100.89 (risk ≈ $495), but: market check: S&P 500 (SPY 693.55) is below its 20-day average (722.51)"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
+      "reason": "Trending, up 10.5% today, volume 2.3x normal, above VWAP. Would buy 58 sh ≈ $6,317, stop $100.38 (risk ≈ $495), but: too late: no new buys in the last 30 min; market check: S&P 500 (SPY 692.34) is below its 20-day average (722.51)"
     },
     {
       "symbol": "RKLB",
       "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
+      "reason": "up only 1.3% today (needs 2.0%)"
     },
     {
       "symbol": "RDW",
       "verdict": "skip",
-      "reason": "up only -5.5% today (needs 2.0%)"
+      "reason": "up only -5.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GOOG",
+      "verdict": "skip",
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
       "symbol": "ABSI",
       "verdict": "skip",
-      "reason": "up only -29.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "USO",
-      "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PFE",
-      "verdict": "skip",
-      "reason": "up only -4.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BA",
-      "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KTOS",
-      "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KURA",
-      "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KODK",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "up only -31.6% today (needs 2.0%)"
     },
     {
       "symbol": "IOVA",
       "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
+      "reason": "up only -2.8% today (needs 2.0%)"
     },
     {
-      "symbol": "SNDK",
+      "symbol": "SLS",
       "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
+      "reason": "up only -19.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KODK",
+      "verdict": "skip",
+      "reason": "up only -2.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UBER",
+      "verdict": "skip",
+      "reason": "up only -4.1% today (needs 2.0%)"
     },
     {
       "symbol": "LUNR",
       "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MSFT",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CURLF",
+      "verdict": "skip",
+      "reason": "no price data"
+    },
+    {
+      "symbol": "SNDK",
+      "verdict": "skip",
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVO",
+      "verdict": "skip",
+      "reason": "up only 1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PEP",
+      "verdict": "skip",
+      "reason": "up only -0.4% today (needs 2.0%)"
     }
   ],
   "bought": [],
