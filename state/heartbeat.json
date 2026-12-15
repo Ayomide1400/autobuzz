@@ -1,50 +1,55 @@
 {
-  "at": "2026-12-15T16:20:14.237Z",
+  "at": "2026-12-15T16:55:10.316Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 695.97) is below its 20-day average (722.51)"
+    "market check: S&P 500 (SPY 695.40) is below its 20-day average (722.51)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 26,
-  "qualified": 2,
+  "evaluated": 29,
+  "qualified": 3,
   "actions": [],
   "decisions": [
     {
+      "symbol": "KOD",
+      "verdict": "blocked",
+      "reason": "Trending, up 8.1% today, volume 6.0x normal, above VWAP. Would buy 61 sh ≈ $7,870, stop $120.94 (risk ≈ $492), but: market check: S&P 500 (SPY 695.40) is below its 20-day average (722.51)"
+    },
+    {
       "symbol": "ORCL",
       "verdict": "blocked",
-      "reason": "Trending, up 10.1% today, volume 4.0x normal, above VWAP. Would buy 58 sh ≈ $6,296, stop $100.03 (risk ≈ $495), but: market check: S&P 500 (SPY 695.97) is below its 20-day average (722.51)"
+      "reason": "Trending, up 11.2% today, volume 3.6x normal, above VWAP. Would buy 58 sh ≈ $6,359, stop $101.10 (risk ≈ $495), but: market check: S&P 500 (SPY 695.40) is below its 20-day average (722.51)"
     },
     {
       "symbol": "NET",
       "verdict": "blocked",
-      "reason": "Trending, up 8.7% today, volume 2.6x normal, above VWAP. Would buy 13 sh ≈ $4,402, stop $300.84 (risk ≈ $491), but: market check: S&P 500 (SPY 695.97) is below its 20-day average (722.51)"
-    },
-    {
-      "symbol": "SLS",
-      "verdict": "skip",
-      "reason": "up only -16.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVAX",
-      "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PFE",
-      "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
+      "reason": "Trending, up 10.1% today, volume 2.3x normal, above VWAP. Would buy 13 sh ≈ $4,459, stop $305.21 (risk ≈ $491), but: market check: S&P 500 (SPY 695.40) is below its 20-day average (722.51)"
     },
     {
       "symbol": "ABSI",
       "verdict": "skip",
-      "reason": "up only -33.3% today (needs 2.0%)"
+      "reason": "up only -33.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PFE",
+      "verdict": "skip",
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
       "symbol": "UBER",
       "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
+      "reason": "up only -2.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SLS",
+      "verdict": "skip",
+      "reason": "up only -16.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVAX",
+      "verdict": "skip",
+      "reason": "up only -2.2% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
@@ -52,39 +57,34 @@
       "reason": "up only -0.9% today (needs 2.0%)"
     },
     {
-      "symbol": "VKTX",
-      "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAOI",
-      "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
-    },
-    {
       "symbol": "FIG",
       "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMKR",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
+      "reason": "up only -2.5% today (needs 2.0%)"
     },
     {
       "symbol": "SPY",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "NVDL",
+      "symbol": "AZN",
       "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
+      "reason": "up only -0.9% today (needs 2.0%)"
     },
     {
-      "symbol": "NVDA",
+      "symbol": "AAOI",
       "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "up only -2.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GOOG",
+      "verdict": "skip",
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MRK",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
     }
   ],
   "bought": [],
