@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-15T15:50:12.955Z",
+  "at": "2026-12-15T16:20:14.237Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 695.07) is below its 20-day average (722.51)"
+    "market check: S&P 500 (SPY 695.97) is below its 20-day average (722.51)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 28,
+  "evaluated": 26,
   "qualified": 2,
   "actions": [],
   "decisions": [
     {
       "symbol": "ORCL",
       "verdict": "blocked",
-      "reason": "Trending, up 9.9% today, volume 4.6x normal, above VWAP. Would buy 58 sh ≈ $6,280, stop $99.74 (risk ≈ $495), but: market check: S&P 500 (SPY 695.07) is below its 20-day average (722.51)"
+      "reason": "Trending, up 10.1% today, volume 4.0x normal, above VWAP. Would buy 58 sh ≈ $6,296, stop $100.03 (risk ≈ $495), but: market check: S&P 500 (SPY 695.97) is below its 20-day average (722.51)"
     },
     {
       "symbol": "NET",
       "verdict": "blocked",
-      "reason": "Trending, up 5.8% today, volume 3.1x normal, above VWAP. Would buy 13 sh ≈ $4,287, stop $291.98 (risk ≈ $491), but: market check: S&P 500 (SPY 695.07) is below its 20-day average (722.51)"
-    },
-    {
-      "symbol": "NVAX",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "Trending, up 8.7% today, volume 2.6x normal, above VWAP. Would buy 13 sh ≈ $4,402, stop $300.84 (risk ≈ $491), but: market check: S&P 500 (SPY 695.97) is below its 20-day average (722.51)"
     },
     {
       "symbol": "SLS",
       "verdict": "skip",
-      "reason": "up only -16.1% today (needs 2.0%)"
+      "reason": "up only -16.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVAX",
+      "verdict": "skip",
+      "reason": "up only -1.4% today (needs 2.0%)"
     },
     {
       "symbol": "PFE",
       "verdict": "skip",
-      "reason": "up only -4.1% today (needs 2.0%)"
+      "reason": "up only -4.4% today (needs 2.0%)"
     },
     {
       "symbol": "ABSI",
       "verdict": "skip",
-      "reason": "up only -38.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CMPS",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $9.35)"
+      "reason": "up only -33.3% today (needs 2.0%)"
     },
     {
       "symbol": "UBER",
       "verdict": "skip",
-      "reason": "up only -2.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "FIG",
-      "verdict": "skip",
       "reason": "up only -2.4% today (needs 2.0%)"
     },
     {
-      "symbol": "SPY",
+      "symbol": "DIA",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -0.9% today (needs 2.0%)"
     },
     {
-      "symbol": "RDDT",
+      "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "up only 1.1% today (needs 2.0%)"
     },
     {
       "symbol": "AAOI",
       "verdict": "skip",
-      "reason": "up only -5.1% today (needs 2.0%)"
+      "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
-      "symbol": "KOD",
+      "symbol": "FIG",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $126.75)"
+      "reason": "up only -2.3% today (needs 2.0%)"
     },
     {
-      "symbol": "AMAT",
+      "symbol": "AMKR",
       "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SPY",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVDL",
+      "verdict": "skip",
+      "reason": "up only -3.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVDA",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
     }
   ],
   "bought": [],
