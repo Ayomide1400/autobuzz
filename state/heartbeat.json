@@ -1,6 +1,94 @@
 {
-  "at": "2026-12-16T14:00:18.391Z",
+  "at": "2026-12-16T14:30:28.391Z",
   "trigger": "scheduler",
-  "result": "market closed",
-  "nextOpen": "2026-12-16T09:30:00-05:00"
+  "result": "ran",
+  "gates": [
+    "too early: first 15 min after the open are skipped",
+    "market check: S&P 500 (SPY 692.23) is below its 20-day average (719.93)"
+  ],
+  "openPositions": 0,
+  "slotsLeft": 6,
+  "evaluated": 28,
+  "qualified": 4,
+  "actions": [],
+  "decisions": [
+    {
+      "symbol": "CLF",
+      "verdict": "blocked",
+      "reason": "Trending, up 6.6% today, volume 6.8x normal, above VWAP. Would buy 535 sh ≈ $5,775, stop $9.86 (risk ≈ $499), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 692.23) is below its 20-day average (719.93)"
+    },
+    {
+      "symbol": "APP",
+      "verdict": "blocked",
+      "reason": "Trending, up 5.8% today, volume 5.5x normal, above VWAP. Would buy 12 sh ≈ $5,492, stop $418.94 (risk ≈ $465), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 692.23) is below its 20-day average (719.93)"
+    },
+    {
+      "symbol": "COHR",
+      "verdict": "blocked",
+      "reason": "Trending, up 5.7% today, volume 4.2x normal, above VWAP. Would buy 15 sh ≈ $3,996, stop $234.42 (risk ≈ $480), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 692.23) is below its 20-day average (719.93)"
+    },
+    {
+      "symbol": "AMD",
+      "verdict": "blocked",
+      "reason": "Trending, up 8.0% today, volume 3.9x normal, above VWAP. Would buy 11 sh ≈ $4,853, stop $396.85 (risk ≈ $488), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 692.23) is below its 20-day average (719.93)"
+    },
+    {
+      "symbol": "SCHW",
+      "verdict": "skip",
+      "reason": "up only -2.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BCRX",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AG",
+      "verdict": "skip",
+      "reason": "up only -11.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "EXK",
+      "verdict": "skip",
+      "reason": "already up 17.4% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "AAPL",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DKNG",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FRVO",
+      "verdict": "skip",
+      "reason": "already up 20.5% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "PRAX",
+      "verdict": "skip",
+      "reason": "up only -9.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ASST",
+      "verdict": "skip",
+      "reason": "up only -3.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UNH",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANTD",
+      "verdict": "skip",
+      "reason": "up only -14.0% today (needs 2.0%)"
+    }
+  ],
+  "bought": [],
+  "sold": [],
+  "errors": []
 }
