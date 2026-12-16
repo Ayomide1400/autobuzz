@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-16T16:25:08.472Z",
+  "at": "2026-12-16T16:55:47.933Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 689.27) is below its 20-day average (719.93)"
+    "market check: S&P 500 (SPY 692.17) is below its 20-day average (719.93)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 27,
-  "qualified": 0,
+  "evaluated": 28,
+  "qualified": 1,
   "actions": [],
   "decisions": [
     {
+      "symbol": "EXK",
+      "verdict": "blocked",
+      "reason": "Trending, up 13.4% today, volume 5.7x normal, above VWAP. Would buy 849 sh ≈ $6,448, stop $7.01 (risk ≈ $499), but: market check: S&P 500 (SPY 692.17) is below its 20-day average (719.93)"
+    },
+    {
       "symbol": "MSTR",
       "verdict": "skip",
-      "reason": "up only -7.6% today (needs 2.0%)"
+      "reason": "up only -7.5% today (needs 2.0%)"
     },
     {
       "symbol": "RKLB",
       "verdict": "skip",
-      "reason": "up only -9.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CMPS",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $9.70)"
+      "reason": "up only -9.1% today (needs 2.0%)"
     },
     {
       "symbol": "NVAX",
       "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AXSM",
-      "verdict": "skip",
-      "reason": "up only -10.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAPL",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "FRVO",
-      "verdict": "skip",
-      "reason": "already up 15.9% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "UBER",
-      "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
+      "reason": "up only -4.1% today (needs 2.0%)"
     },
     {
       "symbol": "SCHW",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "AXSM",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -10.4% today (needs 2.0%)"
     },
     {
-      "symbol": "BCRX",
+      "symbol": "FRVO",
       "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
+      "reason": "already up 21.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "AG",
       "verdict": "skip",
-      "reason": "up only -14.3% today (needs 2.0%)"
+      "reason": "up only -13.1% today (needs 2.0%)"
     },
     {
-      "symbol": "JBL",
+      "symbol": "GOOG",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $272.45)"
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "EXK",
+      "symbol": "BCRX",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.58)"
+      "reason": "up only -1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "IOVA",
+      "verdict": "skip",
+      "reason": "up only -1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ORCL",
+      "verdict": "skip",
+      "reason": "up only 1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SPCX",
+      "verdict": "skip",
+      "reason": "up only -2.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "COIN",
+      "verdict": "skip",
+      "reason": "up only -5.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CMPS",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $9.68)"
     }
   ],
   "bought": [],
