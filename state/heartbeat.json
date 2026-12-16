@@ -1,90 +1,91 @@
 {
-  "at": "2026-12-16T20:10:11.669Z",
+  "at": "2026-12-16T20:35:09.891Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 697.44) is below its 20-day average (719.93)"
+    "too late: no new buys in the last 30 min",
+    "market check: S&P 500 (SPY 697.15) is below its 20-day average (719.93)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
   "evaluated": 30,
-  "qualified": 1,
+  "qualified": 2,
   "actions": [],
   "decisions": [
     {
       "symbol": "ABSI",
       "verdict": "blocked",
-      "reason": "Trending, up 13.1% today, volume 3.0x normal, above VWAP. Would buy 537 sh ≈ $4,162, stop $6.82 (risk ≈ $499), but: market check: S&P 500 (SPY 697.44) is below its 20-day average (719.93)"
+      "reason": "Trending, up 14.2% today, volume 3.0x normal, above VWAP. Would buy 532 sh ≈ $4,160, stop $6.88 (risk ≈ $499), but: too late: no new buys in the last 30 min; market check: S&P 500 (SPY 697.15) is below its 20-day average (719.93)"
+    },
+    {
+      "symbol": "KOD",
+      "verdict": "blocked",
+      "reason": "Trending, up 11.6% today, volume 2.1x normal, above VWAP. Would buy 57 sh ≈ $7,835, stop $128.73 (risk ≈ $497), but: too late: no new buys in the last 30 min; market check: S&P 500 (SPY 697.15) is below its 20-day average (719.93)"
     },
     {
       "symbol": "RKLB",
       "verdict": "skip",
-      "reason": "up only -3.9% today (needs 2.0%)"
+      "reason": "up only -4.0% today (needs 2.0%)"
     },
     {
       "symbol": "SCHW",
       "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
+      "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
       "symbol": "AG",
       "verdict": "skip",
-      "reason": "up only -10.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PFE",
-      "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BCRX",
-      "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
+      "reason": "up only -10.2% today (needs 2.0%)"
     },
     {
       "symbol": "FRVO",
       "verdict": "skip",
-      "reason": "already up 23.8% today, too late to chase (max 15%)"
+      "reason": "already up 23.3% today, too late to chase (max 15%)"
     },
     {
       "symbol": "JBL",
       "verdict": "skip",
-      "reason": "already up 19.3% today, too late to chase (max 15%)"
+      "reason": "already up 19.7% today, too late to chase (max 15%)"
     },
     {
-      "symbol": "NVAX",
+      "symbol": "QUBT",
       "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
+      "reason": "up only -2.0% today (needs 2.0%)"
     },
     {
-      "symbol": "ACN",
+      "symbol": "PFE",
       "verdict": "skip",
-      "reason": "up only -4.9% today (needs 2.0%)"
+      "reason": "up only -4.1% today (needs 2.0%)"
     },
     {
-      "symbol": "BMNR",
+      "symbol": "EXK",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AGEN",
-      "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MSTY",
-      "verdict": "skip",
-      "reason": "up only -4.6% today (needs 2.0%)"
+      "reason": "already up 17.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "SOFI",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "TMUS",
+      "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
+      "reason": "up only 1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BCRX",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BLK",
+      "verdict": "skip",
+      "reason": "up only 1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CBRS",
+      "verdict": "skip",
+      "reason": "already up 17.3% today, too late to chase (max 15%)"
     }
   ],
   "bought": [],
