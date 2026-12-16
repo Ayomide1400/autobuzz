@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-16T19:05:10.232Z",
+  "at": "2026-12-16T19:40:11.567Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 696.68) is below its 20-day average (719.93)"
+    "market check: S&P 500 (SPY 696.62) is below its 20-day average (719.93)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
@@ -12,79 +12,79 @@
   "actions": [],
   "decisions": [
     {
-      "symbol": "GM",
+      "symbol": "ABSI",
       "verdict": "blocked",
-      "reason": "Trending, up 2.5% today, volume 3.0x normal, above VWAP. Would buy 120 sh ≈ $9,944, stop $78.85 (risk ≈ $483), but: market check: S&P 500 (SPY 696.68) is below its 20-day average (719.93)"
+      "reason": "Trending, up 14.8% today, volume 3.0x normal, above VWAP. Would buy 529 sh ≈ $4,161, stop $6.92 (risk ≈ $499), but: market check: S&P 500 (SPY 696.62) is below its 20-day average (719.93)"
     },
     {
       "symbol": "KOD",
       "verdict": "blocked",
-      "reason": "Trending, up 10.9% today, volume 2.1x normal, above VWAP. Would buy 57 sh ≈ $7,784, stop $127.84 (risk ≈ $497), but: market check: S&P 500 (SPY 696.68) is below its 20-day average (719.93)"
-    },
-    {
-      "symbol": "SOFI",
-      "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "Trending, up 9.0% today, volume 2.1x normal, above VWAP. Would buy 57 sh ≈ $7,651, stop $125.49 (risk ≈ $497), but: market check: S&P 500 (SPY 696.62) is below its 20-day average (719.93)"
     },
     {
       "symbol": "RKLB",
       "verdict": "skip",
-      "reason": "up only -7.2% today (needs 2.0%)"
+      "reason": "up only -6.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SOFI",
+      "verdict": "skip",
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
       "symbol": "SCHW",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
       "symbol": "FRVO",
       "verdict": "skip",
-      "reason": "already up 23.5% today, too late to chase (max 15%)"
+      "reason": "already up 23.8% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NVAX",
       "verdict": "skip",
-      "reason": "up only -4.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AXSM",
-      "verdict": "skip",
-      "reason": "up only -9.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PFE",
-      "verdict": "skip",
-      "reason": "up only -3.5% today (needs 2.0%)"
+      "reason": "up only -4.5% today (needs 2.0%)"
     },
     {
       "symbol": "AG",
       "verdict": "skip",
-      "reason": "up only -12.2% today (needs 2.0%)"
+      "reason": "up only -10.8% today (needs 2.0%)"
     },
     {
-      "symbol": "BCRX",
+      "symbol": "PFE",
       "verdict": "skip",
-      "reason": "up only -2.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "JBL",
-      "verdict": "skip",
-      "reason": "already up 18.6% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "SPCX",
-      "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
     },
     {
       "symbol": "SPY",
       "verdict": "skip",
       "reason": "up only 1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BCRX",
+      "verdict": "skip",
+      "reason": "up only -2.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "JBL",
+      "verdict": "skip",
+      "reason": "already up 18.7% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "ORCL",
+      "verdict": "skip",
+      "reason": "up only 1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AXSM",
+      "verdict": "skip",
+      "reason": "up only -9.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MLYS",
+      "verdict": "skip",
+      "reason": "up only -1.8% today (needs 2.0%)"
     }
   ],
   "bought": [],
