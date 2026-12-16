@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-15T21:00:17.706Z",
-  "trigger": "scheduler",
+  "at": "2026-12-16T06:25:47.072Z",
+  "trigger": "github-actions",
   "result": "market closed",
   "nextOpen": "2026-12-16T09:30:00-05:00"
 }
