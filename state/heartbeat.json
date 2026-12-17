@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-17T15:15:13.812Z",
+  "at": "2026-12-17T15:45:15.321Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
+    "market check: S&P 500 (SPY 712.20) is below its 20-day average (718.12)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 28,
-  "qualified": 3,
+  "evaluated": 29,
+  "qualified": 5,
   "actions": [],
   "decisions": [
     {
-      "symbol": "NVAX",
+      "symbol": "CBRS",
       "verdict": "blocked",
-      "reason": "Trending, up 8.3% today, volume 2.9x normal, above VWAP. Would buy 1035 sh ≈ $7,778, stop $7.03 (risk ≈ $500), but: market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
+      "reason": "Trending, up 8.9% today, volume 3.5x normal, above VWAP. Would buy 29 sh ≈ $4,026, stop $122.16 (risk ≈ $483), but: market check: S&P 500 (SPY 712.20) is below its 20-day average (718.12)"
     },
     {
       "symbol": "ARM",
       "verdict": "blocked",
-      "reason": "Trending, up 10.4% today, volume 2.4x normal, above VWAP. Would buy 29 sh ≈ $5,463, stop $171.50 (risk ≈ $489), but: market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
+      "reason": "Trending, up 10.7% today, volume 3.1x normal, above VWAP. Would buy 29 sh ≈ $5,474, stop $171.89 (risk ≈ $489), but: market check: S&P 500 (SPY 712.20) is below its 20-day average (718.12)"
     },
     {
-      "symbol": "WFC",
+      "symbol": "NVAX",
       "verdict": "blocked",
-      "reason": "Trending, up 2.3% today, volume 2.1x normal, above VWAP. Would buy 131 sh ≈ $9,946, stop $72.99 (risk ≈ $384), but: market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
+      "reason": "Trending, up 9.9% today, volume 2.8x normal, above VWAP. Would buy 1035 sh ≈ $7,892, stop $7.14 (risk ≈ $500), but: market check: S&P 500 (SPY 712.20) is below its 20-day average (718.12)"
+    },
+    {
+      "symbol": "SKYD",
+      "verdict": "blocked",
+      "reason": "Trending, up 7.7% today, volume 2.8x normal, above VWAP. Would buy 1064 sh ≈ $8,741, stop $7.75 (risk ≈ $499), but: market check: S&P 500 (SPY 712.20) is below its 20-day average (718.12)"
+    },
+    {
+      "symbol": "CMPS",
+      "verdict": "blocked",
+      "reason": "Trending, up 10.4% today, volume 2.2x normal, above VWAP. Would buy 556 sh ≈ $5,891, stop $9.70 (risk ≈ $499), but: market check: S&P 500 (SPY 712.20) is below its 20-day average (718.12)"
     },
     {
       "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "already up 18.8% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "WOLF",
-      "verdict": "skip",
-      "reason": "already up 30.2% today, too late to chase (max 15%)"
+      "reason": "already up 25.2% today, too late to chase (max 15%)"
     },
     {
       "symbol": "CIFR",
       "verdict": "skip",
-      "reason": "already up 19.6% today, too late to chase (max 15%)"
+      "reason": "already up 16.5% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "WOLF",
+      "verdict": "skip",
+      "reason": "already up 35.0% today, too late to chase (max 15%)"
     },
     {
       "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
       "symbol": "LEN",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KYTX",
+      "verdict": "skip",
+      "reason": "already up 15.5% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "META",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $703.77)"
     },
     {
       "symbol": "ACN",
       "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
+      "reason": "up only -1.8% today (needs 2.0%)"
     },
     {
-      "symbol": "MRK",
+      "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $25.79)"
     },
     {
-      "symbol": "GIS",
+      "symbol": "GRAL",
       "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CMG",
-      "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PSQL",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.14)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ADUR",
-      "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
+      "reason": "up only -8.2% today (needs 2.0%)"
     }
   ],
   "bought": [],
