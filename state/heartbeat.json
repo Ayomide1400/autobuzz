@@ -1,28 +1,33 @@
 {
-  "at": "2026-12-17T20:15:13.742Z",
+  "at": "2026-12-17T20:25:12.979Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 1,
-  "slotsLeft": 5,
-  "evaluated": 29,
-  "qualified": 0,
+  "slotsLeft": 4,
+  "evaluated": 28,
+  "qualified": 1,
   "actions": [],
   "decisions": [
     {
+      "symbol": "KODK",
+      "verdict": "bought",
+      "reason": "Trending, up 10.7% today, volume 3.3x normal, above VWAP. 674 sh ≈ $6,622, stop $9.08 (risk ≈ $499)"
+    },
+    {
       "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $263.46)"
+      "reason": "trading below today's average price (VWAP $263.21)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only 0.6% today (needs 2.0%)"
     },
     {
       "symbol": "PATH",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
       "symbol": "KYTX",
@@ -32,37 +37,32 @@
     {
       "symbol": "WOLF",
       "verdict": "skip",
-      "reason": "already up 37.1% today, too late to chase (max 15%)"
+      "reason": "already up 35.5% today, too late to chase (max 15%)"
     },
     {
       "symbol": "BSX",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "up only -0.0% today (needs 2.0%)"
     },
     {
       "symbol": "CAR",
       "verdict": "skip",
-      "reason": "up only -4.9% today (needs 2.0%)"
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
-      "symbol": "LEN",
+      "symbol": "AGLT",
       "verdict": "skip",
-      "reason": "up only -4.6% today (needs 2.0%)"
+      "reason": "already up 21.2% today, too late to chase (max 15%)"
     },
     {
       "symbol": "IBB",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $222.97)"
-    },
-    {
-      "symbol": "CIFR",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.64)"
+      "reason": "trading below today's average price (VWAP $222.96)"
     },
     {
       "symbol": "ZM",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -0.1% today (needs 2.0%)"
     },
     {
       "symbol": "MU",
@@ -75,17 +75,19 @@
       "reason": "volume only 1.7x normal (needs 2x)"
     },
     {
-      "symbol": "ZETA",
+      "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "volume only 1.1x normal (needs 2x)"
+      "reason": "volume only 0.7x normal (needs 2x)"
     },
     {
-      "symbol": "RUN",
+      "symbol": "SCHW",
       "verdict": "skip",
-      "reason": "volume only 1.1x normal (needs 2x)"
+      "reason": "volume only 0.7x normal (needs 2x)"
     }
   ],
-  "bought": [],
+  "bought": [
+    "KODK"
+  ],
   "sold": [],
   "errors": []
 }
