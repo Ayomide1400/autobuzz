@@ -5116,6 +5116,23 @@
       "reason": "Dropped off the trending list",
       "timestamp": "2026-12-11T06:30:00.811Z",
       "matchedBuyId": "buy-1796875232730-UNG-145221"
+    },
+    {
+      "id": "buy-1797537910690-SKYD-403235",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "SKYD",
+      "qty": 1064,
+      "price": 8.41,
+      "notional": 8948.24,
+      "stopPrice": 7.94,
+      "riskPerShare": 0.4743,
+      "atr": 0.3129,
+      "relVolume": 2.04,
+      "sector": "Media",
+      "reason": "Trending, up 10.2% today, volume 2.0x normal, above VWAP",
+      "timestamp": "2026-12-17T20:05:10.690Z",
+      "orderId": "1f7e0e22-c2a1-49f3-b6df-a57651b2b666"
     }
   ]
 }
