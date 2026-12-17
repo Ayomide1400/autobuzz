@@ -1,68 +1,81 @@
 {
-  "at": "2026-12-17T20:25:12.979Z",
+  "at": "2026-12-17T20:35:08.647Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
-  "openPositions": 1,
+  "gates": [
+    "too late: no new buys in the last 30 min",
+    "market check: S&P 500 (SPY 717.84) is below its 20-day average (718.12)"
+  ],
+  "openPositions": 2,
   "slotsLeft": 4,
   "evaluated": 28,
-  "qualified": 1,
+  "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "KODK",
-      "verdict": "bought",
-      "reason": "Trending, up 10.7% today, volume 3.3x normal, above VWAP. 674 sh ≈ $6,622, stop $9.08 (risk ≈ $499)"
-    },
-    {
       "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $263.21)"
+      "reason": "trading below today's average price (VWAP $262.87)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
       "symbol": "PATH",
       "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "KYTX",
+      "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "already up 23.3% today, too late to chase (max 15%)"
+      "reason": "already up 15.1% today, too late to chase (max 15%)"
     },
     {
       "symbol": "WOLF",
       "verdict": "skip",
-      "reason": "already up 35.5% today, too late to chase (max 15%)"
+      "reason": "already up 37.4% today, too late to chase (max 15%)"
     },
     {
-      "symbol": "BSX",
+      "symbol": "KYTX",
       "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
+      "reason": "already up 24.8% today, too late to chase (max 15%)"
     },
     {
       "symbol": "CAR",
       "verdict": "skip",
-      "reason": "up only -4.8% today (needs 2.0%)"
+      "reason": "up only -5.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BSX",
+      "verdict": "skip",
+      "reason": "up only -0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVTS",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $7.64)"
     },
     {
       "symbol": "AGLT",
       "verdict": "skip",
-      "reason": "already up 21.2% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "IBB",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $222.96)"
+      "reason": "already up 22.7% today, too late to chase (max 15%)"
     },
     {
       "symbol": "ZM",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PSQL",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $7.04)"
+    },
+    {
+      "symbol": "FSLY",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
     },
     {
       "symbol": "MU",
@@ -70,24 +83,12 @@
       "reason": "volume only 0.7x normal (needs 2x)"
     },
     {
-      "symbol": "CMPS",
-      "verdict": "skip",
-      "reason": "volume only 1.7x normal (needs 2x)"
-    },
-    {
       "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "volume only 0.7x normal (needs 2x)"
-    },
-    {
-      "symbol": "SCHW",
       "verdict": "skip",
       "reason": "volume only 0.7x normal (needs 2x)"
     }
   ],
-  "bought": [
-    "KODK"
-  ],
+  "bought": [],
   "sold": [],
   "errors": []
 }
