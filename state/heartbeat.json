@@ -1,38 +1,35 @@
 {
-  "at": "2026-12-17T20:05:12.439Z",
+  "at": "2026-12-17T20:10:11.532Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
-  "openPositions": 0,
+  "gates": [
+    "market check: S&P 500 (SPY 718.04) is below its 20-day average (718.12)"
+  ],
+  "openPositions": 1,
   "slotsLeft": 5,
-  "evaluated": 30,
-  "qualified": 1,
+  "evaluated": 29,
+  "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "SKYD",
-      "verdict": "bought",
-      "reason": "Trending, up 10.2% today, volume 2.0x normal, above VWAP. 1064 sh ≈ $8,943, stop $7.94 (risk ≈ $499)"
-    },
-    {
       "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $263.65)"
+      "reason": "trading below today's average price (VWAP $263.63)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
       "symbol": "PATH",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
       "symbol": "WOLF",
       "verdict": "skip",
-      "reason": "already up 33.5% today, too late to chase (max 15%)"
+      "reason": "already up 37.0% today, too late to chase (max 15%)"
     },
     {
       "symbol": "KYTX",
@@ -40,9 +37,14 @@
       "reason": "already up 23.7% today, too late to chase (max 15%)"
     },
     {
+      "symbol": "BSX",
+      "verdict": "skip",
+      "reason": "up only 0.0% today (needs 2.0%)"
+    },
+    {
       "symbol": "CAR",
       "verdict": "skip",
-      "reason": "up only -4.6% today (needs 2.0%)"
+      "reason": "up only -4.9% today (needs 2.0%)"
     },
     {
       "symbol": "CIFR",
@@ -50,44 +52,42 @@
       "reason": "trading below today's average price (VWAP $7.64)"
     },
     {
-      "symbol": "BSX",
-      "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
-    },
-    {
       "symbol": "LEN",
       "verdict": "skip",
-      "reason": "up only -4.5% today (needs 2.0%)"
+      "reason": "up only -4.6% today (needs 2.0%)"
     },
     {
       "symbol": "IBB",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $222.98)"
+      "reason": "trading below today's average price (VWAP $222.97)"
     },
     {
-      "symbol": "CCL",
+      "symbol": "UBER",
       "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
+      "reason": "up only 1.3% today (needs 2.0%)"
     },
     {
       "symbol": "ZM",
       "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "FECCF",
+      "symbol": "CCL",
       "verdict": "skip",
-      "reason": "no price data"
+      "reason": "up only 1.6% today (needs 2.0%)"
     },
     {
-      "symbol": "MLYS",
+      "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $13.35)"
+      "reason": "volume only 1.8x normal (needs 2x)"
+    },
+    {
+      "symbol": "MU",
+      "verdict": "skip",
+      "reason": "volume only 0.7x normal (needs 2x)"
     }
   ],
-  "bought": [
-    "SKYD"
-  ],
+  "bought": [],
   "sold": [],
   "errors": []
 }
