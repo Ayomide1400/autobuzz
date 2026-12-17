@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-17T18:35:09.660Z",
+  "at": "2026-12-17T19:05:09.580Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 717.52) is below its 20-day average (718.12)"
+    "market check: S&P 500 (SPY 716.44) is below its 20-day average (718.12)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 29,
-  "qualified": 1,
+  "evaluated": 28,
+  "qualified": 2,
   "actions": [],
   "decisions": [
     {
+      "symbol": "KODK",
+      "verdict": "blocked",
+      "reason": "Trending, up 10.2% today, volume 3.7x normal, above VWAP. Would buy 674 sh ≈ $6,592, stop $9.04 (risk ≈ $499), but: market check: S&P 500 (SPY 716.44) is below its 20-day average (718.12)"
+    },
+    {
       "symbol": "INOD",
       "verdict": "blocked",
-      "reason": "Trending, up 6.8% today, volume 2.3x normal, above VWAP. Would buy 196 sh ≈ $6,238, stop $29.28 (risk ≈ $498), but: market check: S&P 500 (SPY 717.52) is below its 20-day average (718.12)"
+      "reason": "Trending, up 6.5% today, volume 2.1x normal, above VWAP. Would buy 196 sh ≈ $6,215, stop $29.17 (risk ≈ $498), but: market check: S&P 500 (SPY 716.44) is below its 20-day average (718.12)"
     },
     {
       "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "already up 20.0% today, too late to chase (max 15%)"
+      "reason": "already up 17.9% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CIFR",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.66)"
+      "reason": "up only 1.0% today (needs 2.0%)"
     },
     {
       "symbol": "KYTX",
       "verdict": "skip",
-      "reason": "already up 20.6% today, too late to chase (max 15%)"
+      "reason": "already up 20.5% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "CIFR",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $7.65)"
     },
     {
       "symbol": "WOLF",
       "verdict": "skip",
-      "reason": "already up 35.0% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "FCEL",
-      "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "WULF",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.60)"
+      "reason": "already up 34.7% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NVDL",
       "verdict": "skip",
-      "reason": "already up 23.9% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "EBAY",
-      "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GIS",
-      "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "already up 23.7% today, too late to chase (max 15%)"
     },
     {
       "symbol": "LEN",
       "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
-      "symbol": "CRMD",
+      "symbol": "KHC",
       "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "ACN",
+      "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -3.7% today (needs 2.0%)"
+      "reason": "up only -0.5% today (needs 2.0%)"
     },
     {
-      "symbol": "BSX",
+      "symbol": "ARM",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $189.58)"
+    },
+    {
+      "symbol": "AUPH",
+      "verdict": "skip",
+      "reason": "up only -0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "WULF",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $10.58)"
+    },
+    {
+      "symbol": "SCHW",
+      "verdict": "skip",
+      "reason": "volume only 0.6x normal (needs 2x)"
     }
   ],
   "bought": [],
