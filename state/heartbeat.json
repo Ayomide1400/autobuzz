@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-17T16:20:12.671Z",
+  "at": "2026-12-17T16:55:09.010Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 713.95) is below its 20-day average (718.12)"
+    "market check: S&P 500 (SPY 715.84) is below its 20-day average (718.12)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 30,
-  "qualified": 4,
+  "evaluated": 29,
+  "qualified": 1,
   "actions": [],
   "decisions": [
     {
-      "symbol": "NVAX",
-      "verdict": "blocked",
-      "reason": "Trending, up 8.6% today, volume 2.8x normal, above VWAP. Would buy 1035 sh ≈ $7,799, stop $7.05 (risk ≈ $500), but: market check: S&P 500 (SPY 713.95) is below its 20-day average (718.12)"
-    },
-    {
-      "symbol": "CBRS",
-      "verdict": "blocked",
-      "reason": "Trending, up 8.8% today, volume 2.7x normal, above VWAP. Would buy 30 sh ≈ $4,161, stop $122.06 (risk ≈ $499), but: market check: S&P 500 (SPY 713.95) is below its 20-day average (718.12)"
-    },
-    {
       "symbol": "CMPS",
       "verdict": "blocked",
-      "reason": "Trending, up 12.9% today, volume 2.4x normal, above VWAP. Would buy 556 sh ≈ $6,021, stop $9.93 (risk ≈ $499), but: market check: S&P 500 (SPY 713.95) is below its 20-day average (718.12)"
-    },
-    {
-      "symbol": "SYM",
-      "verdict": "blocked",
-      "reason": "Trending, up 4.2% today, volume 2.3x normal, above VWAP. Would buy 166 sh ≈ $5,435, stop $29.74 (risk ≈ $498), but: market check: S&P 500 (SPY 713.95) is below its 20-day average (718.12)"
+      "reason": "Trending, up 12.0% today, volume 2.4x normal, above VWAP. Would buy 556 sh ≈ $5,974, stop $9.85 (risk ≈ $499), but: market check: S&P 500 (SPY 715.84) is below its 20-day average (718.12)"
     },
     {
       "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "already up 24.4% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "WOLF",
-      "verdict": "skip",
-      "reason": "already up 36.8% today, too late to chase (max 15%)"
+      "reason": "already up 24.9% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NFLX",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LEN",
-      "verdict": "skip",
-      "reason": "up only -3.6% today (needs 2.0%)"
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
       "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
+      "reason": "up only -5.5% today (needs 2.0%)"
     },
     {
-      "symbol": "KYTX",
+      "symbol": "WOLF",
       "verdict": "skip",
-      "reason": "already up 16.9% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "ACN",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CIFR",
-      "verdict": "skip",
-      "reason": "already up 16.3% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "KOD",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $137.67)"
-    },
-    {
-      "symbol": "GRAL",
-      "verdict": "skip",
-      "reason": "up only -8.3% today (needs 2.0%)"
+      "reason": "already up 35.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LEN",
+      "verdict": "skip",
+      "reason": "up only -2.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KYTX",
+      "verdict": "skip",
+      "reason": "already up 21.3% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "CIFR",
+      "verdict": "skip",
+      "reason": "already up 15.7% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "ACN",
+      "verdict": "skip",
+      "reason": "up only -3.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AGLT",
+      "verdict": "skip",
+      "reason": "already up 20.2% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "SOXS",
+      "verdict": "skip",
+      "reason": "up only -21.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KOD",
+      "verdict": "skip",
+      "reason": "up only 1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DIA",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LKNCY",
+      "verdict": "skip",
+      "reason": "no prior close"
     }
   ],
   "bought": [],
