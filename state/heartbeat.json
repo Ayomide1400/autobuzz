@@ -1,90 +1,90 @@
 {
-  "at": "2026-12-17T14:45:13.189Z",
+  "at": "2026-12-17T15:15:13.812Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 708.24) is below its 20-day average (718.12)"
+    "market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
   ],
   "openPositions": 0,
   "slotsLeft": 6,
   "evaluated": 28,
-  "qualified": 0,
+  "qualified": 3,
   "actions": [],
   "decisions": [
     {
-      "symbol": "MRNA",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $249.83)"
+      "symbol": "NVAX",
+      "verdict": "blocked",
+      "reason": "Trending, up 8.3% today, volume 2.9x normal, above VWAP. Would buy 1035 sh ≈ $7,778, stop $7.03 (risk ≈ $500), but: market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
     },
     {
-      "symbol": "SCHW",
+      "symbol": "ARM",
+      "verdict": "blocked",
+      "reason": "Trending, up 10.4% today, volume 2.4x normal, above VWAP. Would buy 29 sh ≈ $5,463, stop $171.50 (risk ≈ $489), but: market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
+    },
+    {
+      "symbol": "WFC",
+      "verdict": "blocked",
+      "reason": "Trending, up 2.3% today, volume 2.1x normal, above VWAP. Would buy 131 sh ≈ $9,946, stop $72.99 (risk ≈ $384), but: market check: S&P 500 (SPY 712.47) is below its 20-day average (718.12)"
+    },
+    {
+      "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "up only 1.6% today (needs 2.0%)"
+      "reason": "already up 18.8% today, too late to chase (max 15%)"
     },
     {
       "symbol": "WOLF",
       "verdict": "skip",
-      "reason": "already up 31.7% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "MU",
-      "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "FCEL",
-      "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
+      "reason": "already up 30.2% today, too late to chase (max 15%)"
     },
     {
       "symbol": "CIFR",
       "verdict": "skip",
-      "reason": "already up 17.7% today, too late to chase (max 15%)"
+      "reason": "already up 19.6% today, too late to chase (max 15%)"
     },
     {
-      "symbol": "MRK",
+      "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $137.80)"
-    },
-    {
-      "symbol": "ACN",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only 1.8% today (needs 2.0%)"
     },
     {
       "symbol": "LEN",
       "verdict": "skip",
-      "reason": "up only -6.1% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
-      "symbol": "NKE",
+      "symbol": "ACN",
       "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only -2.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MRK",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
     },
     {
       "symbol": "GIS",
       "verdict": "skip",
-      "reason": "up only 1.3% today (needs 2.0%)"
+      "reason": "up only -0.0% today (needs 2.0%)"
     },
     {
-      "symbol": "WULF",
+      "symbol": "CMG",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.82)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DRTS",
-      "verdict": "skip",
-      "reason": "up only 1.3% today (needs 2.0%)"
+      "reason": "up only -3.4% today (needs 2.0%)"
     },
     {
       "symbol": "PSQL",
       "verdict": "skip",
-      "reason": "up only 1.6% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $7.14)"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ADUR",
+      "verdict": "skip",
+      "reason": "up only 1.5% today (needs 2.0%)"
     }
   ],
   "bought": [],
