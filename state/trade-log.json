@@ -5349,6 +5349,23 @@
       "timestamp": "2026-12-18T16:20:17.116Z",
       "orderId": "aaf2e8af-91a8-4220-bc85-38d9ed381fc5",
       "matchedBuyId": "buy-1797606918541-NCLH-967448"
+    },
+    {
+      "id": "buy-1797612015704-LEGN-393835",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "LEGN",
+      "qty": 267,
+      "price": 20.45,
+      "notional": 5460.15,
+      "stopPrice": 18.55,
+      "riskPerShare": 1.8975,
+      "atr": 1.245,
+      "relVolume": 3.9,
+      "sector": "Biotechnology",
+      "reason": "Trending, up 13.0% today, volume 3.9x normal, above VWAP",
+      "timestamp": "2026-12-18T16:40:15.704Z",
+      "orderId": "b1c44114-88aa-47b3-a7c6-bdb66b7aa515"
     }
   ]
 }
