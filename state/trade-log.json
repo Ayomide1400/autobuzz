@@ -5426,6 +5426,19 @@
       "timestamp": "2026-12-18T18:25:12.541Z",
       "orderId": "e367f710-3281-4eba-a5a3-ea24265d3717",
       "matchedBuyId": "buy-1797614710798-GM-934746"
+    },
+    {
+      "id": "sell-1797618909253-BB-718611",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "BB",
+      "qty": 547,
+      "price": 12.46,
+      "realizedPl": -500.5,
+      "reason": "Stop-loss hit",
+      "timestamp": "2026-12-18T18:32:08.756163Z",
+      "orderId": "cef4f66c-8fd3-4bbd-8909-111e5b33e878",
+      "matchedBuyId": "buy-1797605120672-BB-100750"
     }
   ]
 }
