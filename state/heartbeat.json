@@ -1,50 +1,53 @@
 {
-  "at": "2026-12-18T15:05:16.593Z",
+  "at": "2026-12-18T15:10:19.147Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 2,
-  "slotsLeft": 4,
+  "slotsLeft": 3,
   "evaluated": 27,
-  "qualified": 0,
-  "actions": [
-    {
-      "symbol": "SKYD",
-      "action": "sell all",
-      "qty": 1064,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "qualified": 1,
+  "actions": [],
   "decisions": [
+    {
+      "symbol": "KODK",
+      "verdict": "bought",
+      "reason": "Trending, up 2.7% today, volume 2.3x normal, above VWAP. 598 sh ≈ $6,058, stop $9.29 (risk ≈ $500)"
+    },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -10.1% today (needs 2.0%)"
+      "reason": "up only -10.4% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -4.7% today (needs 2.0%)"
+      "reason": "up only -4.9% today (needs 2.0%)"
     },
     {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
       "symbol": "DRTS",
       "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SNDK",
+      "verdict": "skip",
+      "reason": "up only -9.9% today (needs 2.0%)"
     },
     {
       "symbol": "IWM",
       "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
+      "reason": "up only 0.6% today (needs 2.0%)"
     },
     {
       "symbol": "CVS",
       "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
+      "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
       "symbol": "GTBIF",
@@ -52,49 +55,39 @@
       "reason": "no price data"
     },
     {
-      "symbol": "TDOC",
+      "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
+      "reason": "up only -2.2% today (needs 2.0%)"
     },
     {
       "symbol": "DDOG",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $205.83)"
-    },
-    {
-      "symbol": "CMPS",
-      "verdict": "skip",
-      "reason": "up only -2.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "OUST",
-      "verdict": "skip",
-      "reason": "up only -4.5% today (needs 2.0%)"
+      "reason": "up only 2.0% today (needs 2.0%)"
     },
     {
       "symbol": "KYTX",
       "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MRNA",
-      "verdict": "skip",
-      "reason": "up only -5.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PSQL",
-      "verdict": "skip",
-      "reason": "up only -3.0% today (needs 2.0%)"
+      "reason": "up only -3.3% today (needs 2.0%)"
     },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
+      "reason": "up only -2.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMAT",
+      "verdict": "skip",
+      "reason": "up only -4.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MRNA",
+      "verdict": "skip",
+      "reason": "up only -5.0% today (needs 2.0%)"
     }
   ],
-  "bought": [],
-  "sold": [
-    "SKYD"
+  "bought": [
+    "KODK"
   ],
+  "sold": [],
   "errors": []
 }
