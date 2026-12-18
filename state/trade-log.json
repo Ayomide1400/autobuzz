@@ -5310,6 +5310,19 @@
       "reason": "Trending, up 8.4% today, volume 3.3x normal, above VWAP",
       "timestamp": "2026-12-18T15:35:20.762Z",
       "orderId": "d76a1b2d-8a9e-459f-8543-666814de93ff"
+    },
+    {
+      "id": "sell-1797608415033-RDDT-937818",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "RDDT",
+      "qty": 79,
+      "price": 105.74,
+      "realizedPl": -106.65,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-18T15:40:15.033Z",
+      "orderId": "9c734264-8ba4-4bf7-a035-c3a67c57aae1",
+      "matchedBuyId": "buy-1797605127119-RDDT-597412"
     }
   ]
 }
