@@ -1,53 +1,25 @@
 {
-  "at": "2026-12-18T18:10:12.960Z",
+  "at": "2026-12-18T18:25:14.704Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 5,
-  "slotsLeft": 1,
-  "evaluated": 23,
+  "openPositions": 4,
+  "slotsLeft": 2,
+  "evaluated": 25,
   "qualified": 0,
-  "actions": [],
+  "actions": [
+    {
+      "symbol": "GM",
+      "action": "sell all",
+      "qty": 117,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -7.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVO",
-      "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "HUBS",
-      "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PRAX",
-      "verdict": "skip",
-      "reason": "up only -10.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NKE",
-      "verdict": "skip",
-      "reason": "up only -4.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PANW",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $494.49)"
-    },
-    {
-      "symbol": "NTSK",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $39.25)"
-    },
-    {
-      "symbol": "QCOM",
-      "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
+      "reason": "up only -6.4% today (needs 2.0%)"
     },
     {
       "symbol": "RDDT",
@@ -55,37 +27,74 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "FCEL",
+      "symbol": "PRAX",
       "verdict": "skip",
-      "reason": "up only -6.7% today (needs 2.0%)"
+      "reason": "up only -8.9% today (needs 2.0%)"
     },
     {
-      "symbol": "ADUR",
+      "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NKE",
+      "verdict": "skip",
+      "reason": "up only -5.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HUBS",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
     },
     {
       "symbol": "SQQQ",
       "verdict": "skip",
-      "reason": "up only -3.2% today (needs 2.0%)"
+      "reason": "up only -3.4% today (needs 2.0%)"
     },
     {
-      "symbol": "PGY",
+      "symbol": "PFE",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "ZETA",
+      "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only -7.3% today (needs 2.0%)"
     },
     {
-      "symbol": "PLTR",
+      "symbol": "C",
       "verdict": "skip",
-      "reason": "volume only 1.1x normal (needs 2x)"
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ET",
+      "verdict": "skip",
+      "reason": "up only 1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QCOM",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PANW",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $494.04)"
+    },
+    {
+      "symbol": "SNDK",
+      "verdict": "skip",
+      "reason": "up only -7.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LEN",
+      "verdict": "skip",
+      "reason": "up only -4.2% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "GM"
+  ],
   "errors": []
 }
