@@ -5293,6 +5293,23 @@
       "timestamp": "2026-12-18T15:35:15.292Z",
       "orderId": "1ce21a93-cab5-4a13-9dca-df7f76a1a21b",
       "matchedBuyId": "buy-1797606617331-KODK-355266"
+    },
+    {
+      "id": "buy-1797608120762-FTNT-132338",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "FTNT",
+      "qty": 30,
+      "price": 194.68,
+      "notional": 5840.4,
+      "stopPrice": 178.41,
+      "riskPerShare": 16.2725,
+      "atr": 10.765,
+      "relVolume": 3.32,
+      "sector": "Technology",
+      "reason": "Trending, up 8.4% today, volume 3.3x normal, above VWAP",
+      "timestamp": "2026-12-18T15:35:20.762Z",
+      "orderId": "d76a1b2d-8a9e-459f-8543-666814de93ff"
     }
   ]
 }
