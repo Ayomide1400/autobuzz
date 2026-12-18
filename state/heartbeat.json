@@ -1,19 +1,14 @@
 {
-  "at": "2026-12-18T19:05:32.250Z",
+  "at": "2026-12-18T19:40:12.742Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 3,
   "slotsLeft": 3,
-  "evaluated": 28,
+  "evaluated": 27,
   "qualified": 0,
   "actions": [],
   "decisions": [
-    {
-      "symbol": "MU",
-      "verdict": "skip",
-      "reason": "up only -6.0% today (needs 2.0%)"
-    },
     {
       "symbol": "BB",
       "verdict": "skip",
@@ -22,52 +17,57 @@
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -4.5% today (needs 2.0%)"
+      "reason": "up only -5.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MU",
+      "verdict": "skip",
+      "reason": "up only -6.9% today (needs 2.0%)"
     },
     {
       "symbol": "TRLV",
       "verdict": "skip",
-      "reason": "up only -16.9% today (needs 2.0%)"
+      "reason": "up only -20.6% today (needs 2.0%)"
     },
     {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -3.7% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
-      "symbol": "HUBS",
+      "symbol": "CURLF",
       "verdict": "skip",
-      "reason": "up only -3.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PRAX",
-      "verdict": "skip",
-      "reason": "up only -10.5% today (needs 2.0%)"
+      "reason": "no price data"
     },
     {
       "symbol": "QCOM",
       "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
+      "reason": "up only 0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LEN",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PRAX",
+      "verdict": "skip",
+      "reason": "up only -11.0% today (needs 2.0%)"
     },
     {
       "symbol": "PFE",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only -0.5% today (needs 2.0%)"
     },
     {
-      "symbol": "SNDK",
+      "symbol": "HUBS",
       "verdict": "skip",
-      "reason": "up only -6.8% today (needs 2.0%)"
+      "reason": "up only -2.8% today (needs 2.0%)"
     },
     {
-      "symbol": "MLYS",
+      "symbol": "BSX",
       "verdict": "skip",
-      "reason": "up only -4.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BUG",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $59.68)"
+      "reason": "up only 0.6% today (needs 2.0%)"
     },
     {
       "symbol": "RDDT",
@@ -75,14 +75,14 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "CRM",
+      "symbol": "AGEN",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -8.3% today (needs 2.0%)"
     },
     {
-      "symbol": "ADUR",
+      "symbol": "AMPX",
       "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
+      "reason": "already traded today"
     }
   ],
   "bought": [],
