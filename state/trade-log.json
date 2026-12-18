@@ -5336,6 +5336,19 @@
       "timestamp": "2026-12-18T16:00:27.484Z",
       "orderId": "b13e92c2-ca17-4d2b-893a-527912377aaf",
       "matchedBuyId": "buy-1797607220763-AMPX-104559"
+    },
+    {
+      "id": "sell-1797610817116-NCLH-785815",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "NCLH",
+      "qty": 446,
+      "price": 19.23,
+      "realizedPl": -84.74,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-18T16:20:17.116Z",
+      "orderId": "aaf2e8af-91a8-4220-bc85-38d9ed381fc5",
+      "matchedBuyId": "buy-1797606918541-NCLH-967448"
     }
   ]
 }
