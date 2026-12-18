@@ -5323,6 +5323,19 @@
       "timestamp": "2026-12-18T15:40:15.033Z",
       "orderId": "9c734264-8ba4-4bf7-a035-c3a67c57aae1",
       "matchedBuyId": "buy-1797605127119-RDDT-597412"
+    },
+    {
+      "id": "sell-1797609627484-AMPX-728777",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "AMPX",
+      "qty": 620,
+      "price": 8.17,
+      "realizedPl": -46.5,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-18T16:00:27.484Z",
+      "orderId": "b13e92c2-ca17-4d2b-893a-527912377aaf",
+      "matchedBuyId": "buy-1797607220763-AMPX-104559"
     }
   ]
 }
