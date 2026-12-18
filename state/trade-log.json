@@ -5366,6 +5366,19 @@
       "reason": "Trending, up 13.0% today, volume 3.9x normal, above VWAP",
       "timestamp": "2026-12-18T16:40:15.704Z",
       "orderId": "b1c44114-88aa-47b3-a7c6-bdb66b7aa515"
+    },
+    {
+      "id": "sell-1797614115261-FTNT-234642",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "FTNT",
+      "qty": 30,
+      "price": 190.4,
+      "realizedPl": -128.4,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-18T17:15:15.261Z",
+      "orderId": "e5172e6d-1d82-4a1a-b43f-c9268cfb1e9b",
+      "matchedBuyId": "buy-1797608120762-FTNT-132338"
     }
   ]
 }
