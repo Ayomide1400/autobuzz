@@ -5228,6 +5228,40 @@
       "reason": "Trending, up 2.7% today, volume 2.3x normal, above VWAP",
       "timestamp": "2026-12-18T15:10:17.331Z",
       "orderId": "84b3915c-f62f-4862-b252-115647062fce"
+    },
+    {
+      "id": "buy-1797606918541-NCLH-967448",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "NCLH",
+      "qty": 446,
+      "price": 19.42,
+      "notional": 8661.32,
+      "stopPrice": 18.28,
+      "riskPerShare": 1.1407,
+      "atr": 0.7471,
+      "relVolume": 2.3,
+      "sector": "Hotels, Restaurants & Leisure",
+      "reason": "Trending, up 6.3% today, volume 2.3x normal, above VWAP",
+      "timestamp": "2026-12-18T15:15:18.541Z",
+      "orderId": "51202e92-9456-4b9d-91ba-7612f8c2d462"
+    },
+    {
+      "id": "buy-1797606920735-IONQ-460974",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "IONQ",
+      "qty": 115,
+      "price": 36.04,
+      "notional": 4144.6,
+      "stopPrice": 31.69,
+      "riskPerShare": 4.3512,
+      "atr": 2.9093,
+      "relVolume": 2.12,
+      "sector": "Semiconductors",
+      "reason": "Trending, up 8.8% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-18T15:15:20.735Z",
+      "orderId": "228984dc-67e0-4aff-a7b8-fc693e94afac"
     }
   ]
 }
