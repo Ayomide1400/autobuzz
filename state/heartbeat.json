@@ -1,100 +1,91 @@
 {
-  "at": "2026-12-18T19:45:22.779Z",
+  "at": "2026-12-18T20:20:12.349Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 2,
   "slotsLeft": 4,
-  "evaluated": 29,
+  "evaluated": 26,
   "qualified": 0,
-  "actions": [
-    {
-      "symbol": "LEGN",
-      "action": "sell all",
-      "qty": 267,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "actions": [],
   "decisions": [
+    {
+      "symbol": "NKE",
+      "verdict": "skip",
+      "reason": "up only -5.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only -20.5% today (needs 2.0%)"
+    },
     {
       "symbol": "BB",
       "verdict": "skip",
       "reason": "already traded today"
     },
     {
-      "symbol": "NKE",
-      "verdict": "skip",
-      "reason": "up only -5.3% today (needs 2.0%)"
-    },
-    {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -6.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TRLV",
-      "verdict": "skip",
-      "reason": "up only -20.4% today (needs 2.0%)"
+      "reason": "up only -6.9% today (needs 2.0%)"
     },
     {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -3.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "QCOM",
-      "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
+      "reason": "up only -4.1% today (needs 2.0%)"
     },
     {
       "symbol": "LEN",
       "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AGEN",
-      "verdict": "skip",
-      "reason": "up only -8.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RDDT",
-      "verdict": "skip",
-      "reason": "already traded today"
-    },
-    {
-      "symbol": "HUBS",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PFE",
-      "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BSX",
-      "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMPX",
-      "verdict": "skip",
-      "reason": "already traded today"
+      "reason": "up only -3.4% today (needs 2.0%)"
     },
     {
       "symbol": "PRAX",
       "verdict": "skip",
-      "reason": "up only -11.1% today (needs 2.0%)"
+      "reason": "up only -12.2% today (needs 2.0%)"
     },
     {
-      "symbol": "KYTX",
+      "symbol": "GIS",
       "verdict": "skip",
-      "reason": "up only -6.8% today (needs 2.0%)"
+      "reason": "up only -1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MUU",
+      "verdict": "skip",
+      "reason": "up only -14.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CORT",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RGNX",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SQQQ",
+      "verdict": "skip",
+      "reason": "up only -3.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AGEN",
+      "verdict": "skip",
+      "reason": "up only -8.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MLYS",
+      "verdict": "skip",
+      "reason": "up only -4.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KODK",
+      "verdict": "skip",
+      "reason": "already traded today"
     }
   ],
   "bought": [],
-  "sold": [
-    "LEGN"
-  ],
+  "sold": [],
   "errors": []
 }
