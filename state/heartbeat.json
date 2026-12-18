@@ -1,53 +1,45 @@
 {
-  "at": "2026-12-18T15:20:22.499Z",
+  "at": "2026-12-18T15:25:10.264Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
-  "openPositions": 5,
+  "gates": [
+    "all 6 position slots are full"
+  ],
+  "openPositions": 6,
   "slotsLeft": 0,
-  "evaluated": 25,
-  "qualified": 1,
+  "evaluated": 24,
+  "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "AMPX",
-      "verdict": "bought",
-      "reason": "Trending, up 7.6% today, volume 2.0x normal, above VWAP. 620 sh ≈ $5,112, stop $7.44 (risk ≈ $500)"
-    },
-    {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -10.7% today (needs 2.0%)"
+      "reason": "up only -9.8% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -4.8% today (needs 2.0%)"
+      "reason": "up only -5.0% today (needs 2.0%)"
     },
     {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
     },
     {
       "symbol": "SNDK",
       "verdict": "skip",
-      "reason": "up only -10.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CVS",
-      "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only -9.1% today (needs 2.0%)"
     },
     {
       "symbol": "IWM",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "DRTS",
+      "symbol": "CVS",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only -0.1% today (needs 2.0%)"
     },
     {
       "symbol": "GTBIF",
@@ -55,24 +47,34 @@
       "reason": "no price data"
     },
     {
-      "symbol": "CMPS",
+      "symbol": "MLYS",
       "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only -2.4% today (needs 2.0%)"
     },
     {
-      "symbol": "AFRM",
+      "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
+      "reason": "up only -2.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DRTS",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
       "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "volume only 1.7x normal (needs 2x)"
+      "reason": "volume only 1.9x normal (needs 2x)"
     },
     {
       "symbol": "QNT",
       "verdict": "skip",
-      "reason": "volume only 1.4x normal (needs 2x)"
+      "reason": "volume only 1.5x normal (needs 2x)"
+    },
+    {
+      "symbol": "INFQ",
+      "verdict": "skip",
+      "reason": "volume only 1.7x normal (needs 2x)"
     },
     {
       "symbol": "RGTI",
@@ -80,14 +82,12 @@
       "reason": "volume only 1.5x normal (needs 2x)"
     },
     {
-      "symbol": "INFQ",
+      "symbol": "QBTS",
       "verdict": "skip",
-      "reason": "volume only 1.5x normal (needs 2x)"
+      "reason": "volume only 1.2x normal (needs 2x)"
     }
   ],
-  "bought": [
-    "AMPX"
-  ],
+  "bought": [],
   "sold": [],
   "errors": []
 }
