@@ -1,23 +1,25 @@
 {
-  "at": "2026-12-18T20:20:12.349Z",
+  "at": "2026-12-18T20:35:09.857Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
+  "gates": [
+    "too late: no new buys in the last 30 min"
+  ],
   "openPositions": 2,
   "slotsLeft": 4,
-  "evaluated": 26,
+  "evaluated": 27,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "NKE",
-      "verdict": "skip",
-      "reason": "up only -5.2% today (needs 2.0%)"
-    },
-    {
       "symbol": "TRLV",
       "verdict": "skip",
-      "reason": "up only -20.5% today (needs 2.0%)"
+      "reason": "up only -16.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NKE",
+      "verdict": "skip",
+      "reason": "up only -5.3% today (needs 2.0%)"
     },
     {
       "symbol": "BB",
@@ -25,64 +27,64 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "MU",
-      "verdict": "skip",
-      "reason": "up only -6.9% today (needs 2.0%)"
-    },
-    {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -4.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LEN",
-      "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
+      "reason": "up only -4.0% today (needs 2.0%)"
     },
     {
       "symbol": "PRAX",
       "verdict": "skip",
-      "reason": "up only -12.2% today (needs 2.0%)"
+      "reason": "up only -12.4% today (needs 2.0%)"
     },
     {
-      "symbol": "GIS",
+      "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MUU",
-      "verdict": "skip",
-      "reason": "up only -14.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CORT",
-      "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only -7.0% today (needs 2.0%)"
     },
     {
       "symbol": "RGNX",
       "verdict": "skip",
-      "reason": "up only -3.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SQQQ",
-      "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AGEN",
-      "verdict": "skip",
-      "reason": "up only -8.7% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
     },
     {
       "symbol": "MLYS",
       "verdict": "skip",
-      "reason": "up only -4.7% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
-      "symbol": "KODK",
+      "symbol": "LEN",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MUU",
+      "verdict": "skip",
+      "reason": "up only -14.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RDDT",
       "verdict": "skip",
       "reason": "already traded today"
+    },
+    {
+      "symbol": "GIS",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CORT",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XYZ",
+      "verdict": "skip",
+      "reason": "up only -0.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SNAP",
+      "verdict": "skip",
+      "reason": "up only 0.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
