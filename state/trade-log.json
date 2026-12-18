@@ -5198,6 +5198,19 @@
       "timestamp": "2026-12-18T14:55:12.403Z",
       "orderId": "e796e1cf-265d-4f00-b358-f1f300d50b8d",
       "matchedBuyId": "buy-1797539110359-KODK-829182"
+    },
+    {
+      "id": "sell-1797606314181-SKYD-928091",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "SKYD",
+      "qty": 1064,
+      "price": 8.65,
+      "realizedPl": 255.36,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-18T15:05:14.181Z",
+      "orderId": "cd96072c-2761-4cee-93ad-b006184b6d43",
+      "matchedBuyId": "buy-1797537910690-SKYD-403235"
     }
   ]
 }
