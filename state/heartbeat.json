@@ -1,38 +1,30 @@
 {
-  "at": "2026-12-18T14:45:28.754Z",
+  "at": "2026-12-18T14:55:14.932Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 2,
-  "slotsLeft": 2,
-  "evaluated": 28,
-  "qualified": 2,
-  "actions": [],
+  "openPositions": 3,
+  "slotsLeft": 3,
+  "evaluated": 25,
+  "qualified": 0,
+  "actions": [
+    {
+      "symbol": "KODK",
+      "action": "sell all",
+      "qty": 674,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
-    {
-      "symbol": "BB",
-      "verdict": "bought",
-      "reason": "Trending, up 14.5% today, volume 2.5x normal, above VWAP. 547 sh ≈ $7,316, stop $12.46 (risk ≈ $503)"
-    },
-    {
-      "symbol": "RDDT",
-      "verdict": "bought",
-      "reason": "Trending, up 6.2% today, volume 2.5x normal, above VWAP. 79 sh ≈ $8,436, stop $100.41 (risk ≈ $503)"
-    },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -8.4% today (needs 2.0%)"
+      "reason": "up only -9.6% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -5.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CCL",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $30.54)"
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
       "symbol": "NVO",
@@ -40,19 +32,19 @@
       "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
-      "symbol": "CLF",
+      "symbol": "DRTS",
       "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
+      "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
-      "symbol": "FIG",
+      "symbol": "CVS",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only -0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "TDOC",
+      "symbol": "GLD",
       "verdict": "skip",
-      "reason": "up only 2.0% today (needs 2.0%)"
+      "reason": "up only -1.9% today (needs 2.0%)"
     },
     {
       "symbol": "CMPS",
@@ -60,35 +52,49 @@
       "reason": "up only -3.2% today (needs 2.0%)"
     },
     {
-      "symbol": "GLD",
+      "symbol": "TDOC",
       "verdict": "skip",
-      "reason": "up only -2.0% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "GTBIF",
+      "symbol": "FIG",
+      "verdict": "skip",
+      "reason": "up only -0.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KYTX",
+      "verdict": "skip",
+      "reason": "up only -2.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CLF",
+      "verdict": "skip",
+      "reason": "up only 1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FECCF",
       "verdict": "skip",
       "reason": "no price data"
     },
     {
+      "symbol": "MRNA",
+      "verdict": "skip",
+      "reason": "up only -5.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NOK",
+      "verdict": "skip",
+      "reason": "up only 0.4% today (needs 2.0%)"
+    },
+    {
       "symbol": "KHC",
       "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "IWM",
-      "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GS",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 0.5% today (needs 2.0%)"
     }
   ],
-  "bought": [
-    "BB",
-    "RDDT"
+  "bought": [],
+  "sold": [
+    "KODK"
   ],
-  "sold": [],
   "errors": []
 }
