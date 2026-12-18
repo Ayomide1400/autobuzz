@@ -1,28 +1,45 @@
 {
-  "at": "2026-12-18T16:40:17.805Z",
+  "at": "2026-12-18T17:15:17.537Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 3,
-  "slotsLeft": 2,
-  "evaluated": 28,
-  "qualified": 1,
-  "actions": [],
-  "decisions": [
+  "slotsLeft": 3,
+  "evaluated": 27,
+  "qualified": 0,
+  "actions": [
     {
-      "symbol": "LEGN",
-      "verdict": "bought",
-      "reason": "Trending, up 13.0% today, volume 3.9x normal, above VWAP. 267 sh ≈ $5,452, stop $18.55 (risk ≈ $499)"
-    },
+      "symbol": "FTNT",
+      "action": "sell all",
+      "qty": 30,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
+  "decisions": [
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -8.6% today (needs 2.0%)"
+      "reason": "up only -8.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVO",
+      "verdict": "skip",
+      "reason": "up only -3.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PANW",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $495.79)"
+    },
+    {
+      "symbol": "SPY",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
       "symbol": "BABA",
@@ -30,64 +47,54 @@
       "reason": "up only 0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "PANW",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $496.28)"
-    },
-    {
       "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -9.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SPY",
-      "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVO",
-      "verdict": "skip",
-      "reason": "up only -3.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "EBAY",
-      "verdict": "skip",
-      "reason": "up only 1.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PRAX",
-      "verdict": "skip",
-      "reason": "up only -10.4% today (needs 2.0%)"
+      "reason": "up only -8.2% today (needs 2.0%)"
     },
     {
       "symbol": "TRLV",
       "verdict": "skip",
-      "reason": "up only -5.3% today (needs 2.0%)"
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
-      "symbol": "LLY",
+      "symbol": "PRAX",
       "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
+      "reason": "up only -11.6% today (needs 2.0%)"
     },
     {
-      "symbol": "DIA",
+      "symbol": "HUBS",
       "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
+      "reason": "up only -2.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "EBAY",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QCOM",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SCHD",
+      "verdict": "skip",
+      "reason": "up only 2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CRSP",
+      "verdict": "skip",
+      "reason": "up only -1.8% today (needs 2.0%)"
     },
     {
       "symbol": "INFQ",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.39)"
-    },
-    {
-      "symbol": "SNDK",
-      "verdict": "skip",
-      "reason": "up only -9.0% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $10.38)"
     }
   ],
-  "bought": [
-    "LEGN"
+  "bought": [],
+  "sold": [
+    "FTNT"
   ],
-  "sold": [],
   "errors": []
 }
