@@ -5211,6 +5211,23 @@
       "timestamp": "2026-12-18T15:05:14.181Z",
       "orderId": "cd96072c-2761-4cee-93ad-b006184b6d43",
       "matchedBuyId": "buy-1797537910690-SKYD-403235"
+    },
+    {
+      "id": "buy-1797606617331-KODK-355266",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "KODK",
+      "qty": 598,
+      "price": 10.14,
+      "notional": 6063.72,
+      "stopPrice": 9.29,
+      "riskPerShare": 0.8462,
+      "atr": 0.5575,
+      "relVolume": 2.25,
+      "sector": "Technology",
+      "reason": "Trending, up 2.7% today, volume 2.3x normal, above VWAP",
+      "timestamp": "2026-12-18T15:10:17.331Z",
+      "orderId": "84b3915c-f62f-4862-b252-115647062fce"
     }
   ]
 }
