@@ -5379,6 +5379,23 @@
       "timestamp": "2026-12-18T17:15:15.261Z",
       "orderId": "e5172e6d-1d82-4a1a-b43f-c9268cfb1e9b",
       "matchedBuyId": "buy-1797608120762-FTNT-132338"
+    },
+    {
+      "id": "buy-1797614710798-GM-934746",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "GM",
+      "qty": 117,
+      "price": 85.38,
+      "notional": 9989.46,
+      "stopPrice": 81.45,
+      "riskPerShare": 3.93,
+      "atr": 2.62,
+      "relVolume": 2.54,
+      "sector": "Automobiles",
+      "reason": "Trending, up 2.4% today, volume 2.5x normal, above VWAP",
+      "timestamp": "2026-12-18T17:25:10.798Z",
+      "orderId": "9eaef1b7-7806-4f23-b3cd-131c53709da7"
     }
   ]
 }
