@@ -5262,6 +5262,24 @@
       "reason": "Trending, up 8.8% today, volume 2.1x normal, above VWAP",
       "timestamp": "2026-12-18T15:15:20.735Z",
       "orderId": "228984dc-67e0-4aff-a7b8-fc693e94afac"
+    },
+    {
+      "id": "buy-1797607220763-AMPX-104559",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "AMPX",
+      "qty": 620,
+      "price": 8.245,
+      "priceEstimated": true,
+      "notional": 5111.9,
+      "stopPrice": 7.44,
+      "riskPerShare": 0.8057,
+      "atr": 0.5371,
+      "relVolume": 2.04,
+      "sector": "Electrical Equipment",
+      "reason": "Trending, up 7.6% today, volume 2.0x normal, above VWAP",
+      "timestamp": "2026-12-18T15:20:20.763Z",
+      "orderId": "6560355e-8312-4d4b-b291-8d28f66fffa5"
     }
   ]
 }
