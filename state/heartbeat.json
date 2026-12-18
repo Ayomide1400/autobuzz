@@ -1,94 +1,94 @@
 {
-  "at": "2026-12-18T14:30:39.991Z",
+  "at": "2026-12-18T14:45:28.754Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "too early: first 15 min after the open are skipped",
-    "market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-  ],
+  "gates": [],
   "openPositions": 2,
-  "slotsLeft": 4,
-  "evaluated": 27,
-  "qualified": 9,
+  "slotsLeft": 2,
+  "evaluated": 28,
+  "qualified": 2,
   "actions": [],
   "decisions": [
     {
-      "symbol": "TDOC",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.4% today, volume 15.6x normal, above VWAP. Would buy 915 sh ≈ $7,887, stop $8.07 (risk ≈ $499), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
-      "symbol": "XOM",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.3% today, volume 9.4x normal, above VWAP. Would buy 66 sh ≈ $9,907, stop $145.17 (risk ≈ $326), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
-      "symbol": "CLF",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.4% today, volume 9.1x normal, above VWAP. Would buy 551 sh ≈ $6,044, stop $10.06 (risk ≈ $499), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
-      "symbol": "C",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.4% today, volume 8.8x normal, above VWAP. Would buy 91 sh ≈ $9,925, stop $104.74 (risk ≈ $394), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
-      "symbol": "SYM",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.9% today, volume 7.3x normal, above VWAP. Would buy 160 sh ≈ $5,322, stop $30.14 (risk ≈ $499), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
-      "symbol": "XLF",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.4% today, volume 6.2x normal, above VWAP. Would buy 183 sh ≈ $9,959, stop $52.79 (risk ≈ $299), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
-      "symbol": "SCHW",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.2% today, volume 5.7x normal, above VWAP. Would buy 108 sh ≈ $9,980, stop $88.88 (risk ≈ $381), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
-    },
-    {
       "symbol": "BB",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.1% today, volume 5.7x normal, above VWAP. Would buy 543 sh ≈ $6,342, stop $10.76 (risk ≈ $499), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
+      "verdict": "bought",
+      "reason": "Trending, up 14.5% today, volume 2.5x normal, above VWAP. 547 sh ≈ $7,316, stop $12.46 (risk ≈ $503)"
     },
     {
-      "symbol": "PLTR",
-      "verdict": "blocked",
-      "reason": "Trending, up 6.7% today, volume 5.4x normal, above VWAP. Would buy 42 sh ≈ $8,198, stop $183.34 (risk ≈ $498), but: too early: first 15 min after the open are skipped; market check: S&P 500 (SPY 717.09) is below its 20-day average (717.56)"
+      "symbol": "RDDT",
+      "verdict": "bought",
+      "reason": "Trending, up 6.2% today, volume 2.5x normal, above VWAP. 79 sh ≈ $8,436, stop $100.41 (risk ≈ $503)"
     },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only -8.4% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -5.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CCL",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $30.54)"
     },
     {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
-      "symbol": "CMPS",
+      "symbol": "CLF",
       "verdict": "skip",
-      "reason": "already up 15.9% today, too late to chase (max 15%)"
+      "reason": "up only 1.1% today (needs 2.0%)"
     },
     {
       "symbol": "FIG",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only 0.5% today (needs 2.0%)"
     },
     {
-      "symbol": "SHAZ",
+      "symbol": "TDOC",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $31.45)"
+      "reason": "up only 2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CMPS",
+      "verdict": "skip",
+      "reason": "up only -3.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GLD",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GTBIF",
+      "verdict": "skip",
+      "reason": "no price data"
+    },
+    {
+      "symbol": "KHC",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "IWM",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GS",
+      "verdict": "skip",
+      "reason": "up only 0.8% today (needs 2.0%)"
     }
   ],
-  "bought": [],
+  "bought": [
+    "BB",
+    "RDDT"
+  ],
   "sold": [],
   "errors": []
 }
