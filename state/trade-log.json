@@ -5150,6 +5150,41 @@
       "reason": "Trending, up 10.7% today, volume 3.3x normal, above VWAP",
       "timestamp": "2026-12-17T20:25:10.359Z",
       "orderId": "423adc6a-73c8-45de-9f7f-c2f00d8820c3"
+    },
+    {
+      "id": "buy-1797605120672-BB-100750",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "BB",
+      "qty": 547,
+      "price": 13.375,
+      "priceEstimated": true,
+      "notional": 7316.13,
+      "stopPrice": 12.46,
+      "riskPerShare": 0.9187,
+      "atr": 0.6125,
+      "relVolume": 2.54,
+      "sector": "Technology",
+      "reason": "Trending, up 14.5% today, volume 2.5x normal, above VWAP",
+      "timestamp": "2026-12-18T14:45:20.672Z",
+      "orderId": "fb208011-aeed-4387-bd24-ab0eb2c79221"
+    },
+    {
+      "id": "buy-1797605127119-RDDT-597412",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "RDDT",
+      "qty": 79,
+      "price": 107.09,
+      "notional": 8460.11,
+      "stopPrice": 100.41,
+      "riskPerShare": 6.6759,
+      "atr": 4.2439,
+      "relVolume": 2.45,
+      "sector": "Media",
+      "reason": "Trending, up 6.2% today, volume 2.5x normal, above VWAP",
+      "timestamp": "2026-12-18T14:45:27.119Z",
+      "orderId": "f8b1dc90-8e54-4a50-a920-eaa32e0cced2"
     }
   ]
 }
