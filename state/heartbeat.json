@@ -1,43 +1,38 @@
 {
-  "at": "2026-12-18T17:25:12.467Z",
+  "at": "2026-12-18T17:35:14.711Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 3,
-  "slotsLeft": 2,
-  "evaluated": 26,
+  "openPositions": 4,
+  "slotsLeft": 1,
+  "evaluated": 25,
   "qualified": 1,
   "actions": [],
   "decisions": [
     {
-      "symbol": "GM",
+      "symbol": "PSQL",
       "verdict": "bought",
-      "reason": "Trending, up 2.4% today, volume 2.5x normal, above VWAP. 117 sh ≈ $9,989, stop $81.45 (risk ≈ $460)"
+      "reason": "Trending, up 11.8% today, volume 3.2x normal, above VWAP. 530 sh ≈ $4,155, stop $6.90 (risk ≈ $499)"
     },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -8.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVO",
-      "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NKE",
-      "verdict": "skip",
-      "reason": "up only -4.1% today (needs 2.0%)"
+      "reason": "up only -8.1% today (needs 2.0%)"
     },
     {
       "symbol": "PANW",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $495.61)"
+      "reason": "trading below today's average price (VWAP $495.49)"
     },
     {
-      "symbol": "SPY",
+      "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only 1.3% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVO",
+      "verdict": "skip",
+      "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
       "symbol": "HUBS",
@@ -47,27 +42,27 @@
     {
       "symbol": "PRAX",
       "verdict": "skip",
-      "reason": "up only -10.7% today (needs 2.0%)"
+      "reason": "up only -10.6% today (needs 2.0%)"
     },
     {
-      "symbol": "CRSP",
+      "symbol": "SPY",
       "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MUU",
-      "verdict": "skip",
-      "reason": "up only -16.3% today (needs 2.0%)"
+      "reason": "up only 1.2% today (needs 2.0%)"
     },
     {
       "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -8.5% today (needs 2.0%)"
+      "reason": "up only -8.7% today (needs 2.0%)"
     },
     {
-      "symbol": "BABA",
+      "symbol": "MRK",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HYMC",
+      "verdict": "skip",
+      "reason": "up only -4.3% today (needs 2.0%)"
     },
     {
       "symbol": "SCHD",
@@ -75,18 +70,23 @@
       "reason": "up only 1.9% today (needs 2.0%)"
     },
     {
-      "symbol": "DG",
+      "symbol": "MUU",
       "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
+      "reason": "up only -16.8% today (needs 2.0%)"
     },
     {
-      "symbol": "INFQ",
+      "symbol": "NTSK",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.37)"
+      "reason": "trading below today's average price (VWAP $39.28)"
+    },
+    {
+      "symbol": "BABA",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
     }
   ],
   "bought": [
-    "GM"
+    "PSQL"
   ],
   "sold": [],
   "errors": []
