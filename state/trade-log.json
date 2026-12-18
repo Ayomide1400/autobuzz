@@ -5439,6 +5439,19 @@
       "timestamp": "2026-12-18T18:32:08.756163Z",
       "orderId": "cef4f66c-8fd3-4bbd-8909-111e5b33e878",
       "matchedBuyId": "buy-1797605120672-BB-100750"
+    },
+    {
+      "id": "sell-1797623120218-LEGN-898075",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "LEGN",
+      "qty": 267,
+      "price": 19.63,
+      "realizedPl": -218.94,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-18T19:45:20.218Z",
+      "orderId": "fdf4629e-387d-4653-bf1b-1c992438768d",
+      "matchedBuyId": "buy-1797612015704-LEGN-393835"
     }
   ]
 }
