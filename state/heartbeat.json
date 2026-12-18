@@ -1,48 +1,48 @@
 {
-  "at": "2026-12-18T15:10:19.147Z",
+  "at": "2026-12-18T15:15:22.352Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 2,
-  "slotsLeft": 3,
-  "evaluated": 27,
-  "qualified": 1,
+  "openPositions": 3,
+  "slotsLeft": 1,
+  "evaluated": 26,
+  "qualified": 2,
   "actions": [],
   "decisions": [
     {
-      "symbol": "KODK",
+      "symbol": "NCLH",
       "verdict": "bought",
-      "reason": "Trending, up 2.7% today, volume 2.3x normal, above VWAP. 598 sh ≈ $6,058, stop $9.29 (risk ≈ $500)"
+      "reason": "Trending, up 6.3% today, volume 2.3x normal, above VWAP. 446 sh ≈ $8,652, stop $18.28 (risk ≈ $500)"
+    },
+    {
+      "symbol": "IONQ",
+      "verdict": "bought",
+      "reason": "Trending, up 8.8% today, volume 2.1x normal, above VWAP. 115 sh ≈ $4,141, stop $31.69 (risk ≈ $497)"
     },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -10.4% today (needs 2.0%)"
+      "reason": "up only -10.3% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -4.9% today (needs 2.0%)"
+      "reason": "up only -5.2% today (needs 2.0%)"
     },
     {
       "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DRTS",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
       "symbol": "SNDK",
       "verdict": "skip",
-      "reason": "up only -9.9% today (needs 2.0%)"
+      "reason": "up only -9.7% today (needs 2.0%)"
     },
     {
-      "symbol": "IWM",
+      "symbol": "DRTS",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only 0.5% today (needs 2.0%)"
     },
     {
       "symbol": "CVS",
@@ -50,43 +50,44 @@
       "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
+      "symbol": "CMPS",
+      "verdict": "skip",
+      "reason": "up only -2.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "IWM",
+      "verdict": "skip",
+      "reason": "up only 0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AGEN",
+      "verdict": "skip",
+      "reason": "up only -6.3% today (needs 2.0%)"
+    },
+    {
       "symbol": "GTBIF",
       "verdict": "skip",
       "reason": "no price data"
     },
     {
-      "symbol": "CMPS",
+      "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DDOG",
-      "verdict": "skip",
-      "reason": "up only 2.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KYTX",
-      "verdict": "skip",
-      "reason": "up only -3.3% today (needs 2.0%)"
+      "reason": "up only -8.3% today (needs 2.0%)"
     },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
-      "symbol": "AMAT",
+      "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MRNA",
-      "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "volume only 1.5x normal (needs 2x)"
     }
   ],
   "bought": [
-    "KODK"
+    "NCLH",
+    "IONQ"
   ],
   "sold": [],
   "errors": []
