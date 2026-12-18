@@ -1,25 +1,18 @@
 {
-  "at": "2026-12-18T18:35:11.664Z",
+  "at": "2026-12-18T19:05:32.250Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 3,
   "slotsLeft": 3,
-  "evaluated": 26,
+  "evaluated": 28,
   "qualified": 0,
-  "actions": [
-    {
-      "symbol": "BB",
-      "action": "closed",
-      "reason": "Stop-loss hit",
-      "realizedPl": -500.5
-    }
-  ],
+  "actions": [],
   "decisions": [
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -5.9% today (needs 2.0%)"
+      "reason": "up only -6.0% today (needs 2.0%)"
     },
     {
       "symbol": "BB",
@@ -27,14 +20,54 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "NVO",
-      "verdict": "skip",
-      "reason": "up only -3.5% today (needs 2.0%)"
-    },
-    {
       "symbol": "NKE",
       "verdict": "skip",
+      "reason": "up only -4.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only -16.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVO",
+      "verdict": "skip",
+      "reason": "up only -3.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HUBS",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PRAX",
+      "verdict": "skip",
+      "reason": "up only -10.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QCOM",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PFE",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SNDK",
+      "verdict": "skip",
+      "reason": "up only -6.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MLYS",
+      "verdict": "skip",
       "reason": "up only -4.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BUG",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $59.68)"
     },
     {
       "symbol": "RDDT",
@@ -42,54 +75,14 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "PRAX",
+      "symbol": "CRM",
       "verdict": "skip",
-      "reason": "up only -8.3% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "HUBS",
+      "symbol": "ADUR",
       "verdict": "skip",
-      "reason": "up only -3.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SQQQ",
-      "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNDK",
-      "verdict": "skip",
-      "reason": "up only -7.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PFE",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PGY",
-      "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ET",
-      "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LEN",
-      "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "STX",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "QCOM",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only 1.8% today (needs 2.0%)"
     }
   ],
   "bought": [],
