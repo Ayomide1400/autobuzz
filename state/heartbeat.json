@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-18T16:00:32.873Z",
+  "at": "2026-12-18T16:20:18.969Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 4,
-  "slotsLeft": 2,
+  "openPositions": 3,
+  "slotsLeft": 3,
   "evaluated": 27,
   "qualified": 0,
   "actions": [
     {
-      "symbol": "AMPX",
+      "symbol": "NCLH",
       "action": "sell all",
-      "qty": 620,
+      "qty": 446,
       "reason": "Lost momentum: off the trending list and below VWAP"
     }
   ],
@@ -19,32 +19,22 @@
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -9.9% today (needs 2.0%)"
+      "reason": "up only -9.4% today (needs 2.0%)"
     },
     {
       "symbol": "NKE",
       "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVO",
-      "verdict": "skip",
-      "reason": "up only -3.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNDK",
-      "verdict": "skip",
-      "reason": "up only -9.1% today (needs 2.0%)"
+      "reason": "up only -4.6% today (needs 2.0%)"
     },
     {
       "symbol": "FCEL",
       "verdict": "skip",
-      "reason": "up only -9.1% today (needs 2.0%)"
+      "reason": "up only -9.5% today (needs 2.0%)"
     },
     {
-      "symbol": "BCRX",
+      "symbol": "NVO",
       "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only -3.7% today (needs 2.0%)"
     },
     {
       "symbol": "SPY",
@@ -52,9 +42,14 @@
       "reason": "up only 0.8% today (needs 2.0%)"
     },
     {
-      "symbol": "WDC",
+      "symbol": "BABA",
       "verdict": "skip",
-      "reason": "up only -6.2% today (needs 2.0%)"
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PSQL",
+      "verdict": "skip",
+      "reason": "up only 1.3% today (needs 2.0%)"
     },
     {
       "symbol": "RDDT",
@@ -62,39 +57,44 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "ADUR",
+      "symbol": "ZETA",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only 1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SNDK",
+      "verdict": "skip",
+      "reason": "up only -9.7% today (needs 2.0%)"
     },
     {
       "symbol": "LLY",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "WDC",
+      "verdict": "skip",
+      "reason": "up only -6.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANET",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SCHD",
+      "verdict": "skip",
+      "reason": "up only 1.6% today (needs 2.0%)"
     },
     {
       "symbol": "LRCX",
       "verdict": "skip",
       "reason": "up only -3.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ZETA",
-      "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "QCOM",
-      "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "volume only 1.6x normal (needs 2x)"
     }
   ],
   "bought": [],
   "sold": [
-    "AMPX"
+    "NCLH"
   ],
   "errors": []
 }
