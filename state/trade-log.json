@@ -5396,6 +5396,23 @@
       "reason": "Trending, up 2.4% today, volume 2.5x normal, above VWAP",
       "timestamp": "2026-12-18T17:25:10.798Z",
       "orderId": "9eaef1b7-7806-4f23-b3cd-131c53709da7"
+    },
+    {
+      "id": "buy-1797615313167-PSQL-734009",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "PSQL",
+      "qty": 530,
+      "price": 7.84,
+      "notional": 4155.2,
+      "stopPrice": 6.9,
+      "riskPerShare": 0.9408,
+      "atr": 0.6896,
+      "relVolume": 3.16,
+      "sector": "Technology",
+      "reason": "Trending, up 11.8% today, volume 3.2x normal, above VWAP",
+      "timestamp": "2026-12-18T17:35:13.167Z",
+      "orderId": "30149375-59d6-4547-a756-110ca21ed79c"
     }
   ]
 }
