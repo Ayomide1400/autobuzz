@@ -1,30 +1,40 @@
 {
-  "at": "2026-12-21T17:50:12.968Z",
+  "at": "2026-12-21T17:55:17.109Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "all 6 position slots are full"
-  ],
-  "openPositions": 6,
+  "gates": [],
+  "openPositions": 5,
   "slotsLeft": 0,
   "evaluated": 23,
-  "qualified": 0,
-  "actions": [],
+  "qualified": 1,
+  "actions": [
+    {
+      "symbol": "ONDS",
+      "action": "sell all",
+      "qty": 1078,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
+    {
+      "symbol": "RBLX",
+      "verdict": "bought",
+      "reason": "Trending, up 10.0% today, volume 2.8x normal, above VWAP. 93 sh ≈ $7,347, stop $73.68 (risk ≈ $495)"
+    },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -26.3% today (needs 2.0%)"
+      "reason": "up only -26.1% today (needs 2.0%)"
     },
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -6.7% today (needs 2.0%)"
+      "reason": "up only -7.1% today (needs 2.0%)"
     },
     {
       "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $33.98)"
+      "reason": "trading below today's average price (VWAP $33.94)"
     },
     {
       "symbol": "ABBV",
@@ -39,7 +49,7 @@
     {
       "symbol": "VZ",
       "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
       "symbol": "ZM",
@@ -54,17 +64,17 @@
     {
       "symbol": "KLAC",
       "verdict": "skip",
-      "reason": "up only -5.4% today (needs 2.0%)"
+      "reason": "up only -5.7% today (needs 2.0%)"
     },
     {
       "symbol": "DRAM",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "T",
       "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
       "symbol": "CMPS",
@@ -74,20 +84,19 @@
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -3.0% today (needs 2.0%)"
+      "reason": "up only -3.2% today (needs 2.0%)"
     },
     {
       "symbol": "CVS",
       "verdict": "skip",
       "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NDAQ",
-      "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
     }
   ],
-  "bought": [],
-  "sold": [],
+  "bought": [
+    "RBLX"
+  ],
+  "sold": [
+    "ONDS"
+  ],
   "errors": []
 }
