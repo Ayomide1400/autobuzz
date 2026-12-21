@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T17:15:14.733Z",
+  "at": "2026-12-21T17:50:12.968Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -7,7 +7,7 @@
   ],
   "openPositions": 6,
   "slotsLeft": 0,
-  "evaluated": 22,
+  "evaluated": 23,
   "qualified": 0,
   "actions": [],
   "decisions": [
@@ -17,14 +17,14 @@
       "reason": "up only -26.3% today (needs 2.0%)"
     },
     {
-      "symbol": "ASTS",
-      "verdict": "skip",
-      "reason": "already up 16.6% today, too late to chase (max 15%)"
-    },
-    {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -7.9% today (needs 2.0%)"
+      "reason": "up only -6.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ASTS",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $33.98)"
     },
     {
       "symbol": "ABBV",
@@ -32,39 +32,19 @@
       "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
+    },
+    {
       "symbol": "VZ",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
-      "symbol": "UUUU",
+      "symbol": "ZM",
       "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNAP",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.81)"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $290.17)"
-    },
-    {
-      "symbol": "T",
-      "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GOOGL",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $294.10)"
-    },
-    {
-      "symbol": "ANET",
-      "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "RYCEY",
@@ -72,19 +52,39 @@
       "reason": "no price data"
     },
     {
-      "symbol": "TRLV",
+      "symbol": "KLAC",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only -5.4% today (needs 2.0%)"
     },
     {
-      "symbol": "XPEV",
+      "symbol": "DRAM",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.12)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "HELP",
+      "symbol": "T",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only 0.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CMPS",
+      "verdict": "skip",
+      "reason": "up only 0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "COHR",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CVS",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NDAQ",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
     }
   ],
   "bought": [],
