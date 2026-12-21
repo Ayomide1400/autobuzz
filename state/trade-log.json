@@ -5596,6 +5596,23 @@
       "timestamp": "2026-12-21T16:35:12.337Z",
       "orderId": "f5dd60ac-ee9f-4ea2-aedc-498f253826c3",
       "matchedBuyId": "buy-1797866130627-BABA-917754"
+    },
+    {
+      "id": "buy-1797870916476-U-175729",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "U",
+      "qty": 119,
+      "price": 54.55,
+      "notional": 6491.45,
+      "stopPrice": 50.44,
+      "riskPerShare": 4.1104,
+      "atr": 2.7536,
+      "relVolume": 3.65,
+      "sector": "Technology",
+      "reason": "Trending, up 9.2% today, volume 3.7x normal, above VWAP",
+      "timestamp": "2026-12-21T16:35:16.476Z",
+      "orderId": "f13f8e81-0604-400b-838b-e82c3e200343"
     }
   ]
 }
