@@ -5496,6 +5496,24 @@
       "reason": "Trending, up 5.4% today, volume 7.4x normal, above VWAP",
       "timestamp": "2026-12-21T14:50:13.545Z",
       "orderId": "3522c46c-8b28-4a36-875a-6d6e06fee6eb"
+    },
+    {
+      "id": "buy-1797865816448-VST-634228",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "VST",
+      "qty": 59,
+      "price": 147.26,
+      "priceEstimated": true,
+      "notional": 8688.34,
+      "stopPrice": 139.01,
+      "riskPerShare": 8.2548,
+      "atr": 5.5032,
+      "relVolume": 2.44,
+      "sector": "Utilities",
+      "reason": "Trending, up 5.3% today, volume 2.4x normal, above VWAP",
+      "timestamp": "2026-12-21T15:10:16.448Z",
+      "orderId": "3f1e6702-4611-47c0-8017-854934906662"
     }
   ]
 }
