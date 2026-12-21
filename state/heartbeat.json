@@ -1,91 +1,93 @@
 {
-  "at": "2026-12-21T14:45:12.536Z",
+  "at": "2026-12-21T14:50:14.923Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 0,
-  "slotsLeft": 6,
+  "slotsLeft": 5,
   "evaluated": 28,
-  "qualified": 0,
+  "qualified": 1,
   "actions": [],
   "decisions": [
     {
+      "symbol": "MLYS",
+      "verdict": "bought",
+      "reason": "Trending, up 5.4% today, volume 7.4x normal, above VWAP. 427 sh ≈ $5,698, stop $12.19 (risk ≈ $493)"
+    },
+    {
       "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "already up 22.0% today, too late to chase (max 15%)"
+      "reason": "already up 20.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -20.7% today (needs 2.0%)"
+      "reason": "up only -21.3% today (needs 2.0%)"
     },
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -8.2% today (needs 2.0%)"
+      "reason": "up only -9.3% today (needs 2.0%)"
     },
     {
-      "symbol": "MLYS",
+      "symbol": "ONDS",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $13.15)"
+      "reason": "trading below today's average price (VWAP $5.27)"
     },
     {
-      "symbol": "UUUU",
+      "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $6.40)"
+      "reason": "up only 1.9% today (needs 2.0%)"
     },
     {
-      "symbol": "PSQL",
+      "symbol": "XE",
       "verdict": "skip",
-      "reason": "up only -12.6% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $10.89)"
     },
     {
       "symbol": "OKLO",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $23.55)"
+      "reason": "trading below today's average price (VWAP $23.51)"
+    },
+    {
+      "symbol": "PSQL",
+      "verdict": "skip",
+      "reason": "up only -12.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UUUU",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $6.39)"
     },
     {
       "symbol": "GOOG",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $290.92)"
+      "reason": "trading below today's average price (VWAP $290.76)"
     },
     {
       "symbol": "ABBV",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -0.2% today (needs 2.0%)"
     },
     {
-      "symbol": "BROS",
+      "symbol": "AGLT",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $14.89)"
     },
     {
       "symbol": "ANGX",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.14)"
+      "reason": "trading below today's average price (VWAP $5.10)"
     },
     {
       "symbol": "BABA",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $85.78)"
-    },
-    {
-      "symbol": "XPEV",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.14)"
-    },
-    {
-      "symbol": "GOOGL",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $295.06)"
-    },
-    {
-      "symbol": "GM",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $87.32)"
+      "reason": "up only 2.0% today (needs 2.0%)"
     }
   ],
-  "bought": [],
+  "bought": [
+    "MLYS"
+  ],
   "sold": [],
   "errors": []
 }
