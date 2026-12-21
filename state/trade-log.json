@@ -5626,6 +5626,23 @@
       "timestamp": "2026-12-21T17:55:10.458Z",
       "orderId": "62a1b6c8-5d1e-42de-bc72-e3c03cfb0dcc",
       "matchedBuyId": "buy-1797866119050-ONDS-77844"
+    },
+    {
+      "id": "buy-1797875715623-RBLX-278616",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "RBLX",
+      "qty": 93,
+      "price": 79.01,
+      "notional": 7347.93,
+      "stopPrice": 73.68,
+      "riskPerShare": 5.3286,
+      "atr": 3.5457,
+      "relVolume": 2.82,
+      "sector": "Media",
+      "reason": "Trending, up 10.0% today, volume 2.8x normal, above VWAP",
+      "timestamp": "2026-12-21T17:55:15.623Z",
+      "orderId": "b0c86d48-bf1e-47ab-8397-c9fdc0a504af"
     }
   ]
 }
