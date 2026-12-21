@@ -5466,6 +5466,19 @@
       "timestamp": "2026-12-21T14:35:21.837Z",
       "orderId": "e91b7c1a-1c8f-405a-8717-0d9ab350ec2d",
       "matchedBuyId": "buy-1797606920735-IONQ-460974"
+    },
+    {
+      "id": "sell-1797864012471-PSQL-504099",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "PSQL",
+      "qty": 530,
+      "price": 6.700377,
+      "realizedPl": -604,
+      "reason": "Stop-loss hit",
+      "timestamp": "2026-12-21T14:38:33.208697Z",
+      "orderId": "b31384b2-cf0b-4bcd-83fd-9c2cb28409e1",
+      "matchedBuyId": "buy-1797615313167-PSQL-734009"
     }
   ]
 }
