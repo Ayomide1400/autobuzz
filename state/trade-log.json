@@ -5583,6 +5583,19 @@
       "reason": "Trending, up 6.6% today, volume 2.2x normal, above VWAP",
       "timestamp": "2026-12-21T15:20:16.447Z",
       "orderId": "45d7b84d-aa05-484b-98e9-12d9dd154598"
+    },
+    {
+      "id": "sell-1797870912337-BABA-323601",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "BABA",
+      "qty": 115,
+      "price": 85.24,
+      "realizedPl": -46,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-21T16:35:12.337Z",
+      "orderId": "f5dd60ac-ee9f-4ea2-aedc-498f253826c3",
+      "matchedBuyId": "buy-1797866130627-BABA-917754"
     }
   ]
 }
