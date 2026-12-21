@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T19:05:10.590Z",
+  "at": "2026-12-21T19:40:11.010Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -7,54 +7,69 @@
   ],
   "openPositions": 6,
   "slotsLeft": 0,
-  "evaluated": 25,
+  "evaluated": 22,
   "qualified": 0,
   "actions": [],
   "decisions": [
-    {
-      "symbol": "ASTS",
-      "verdict": "skip",
-      "reason": "already up 16.5% today, too late to chase (max 15%)"
-    },
     {
       "symbol": "ONDS",
       "verdict": "skip",
       "reason": "already traded today"
     },
     {
-      "symbol": "ANT",
+      "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "up only -7.1% today (needs 2.0%)"
+      "reason": "up only 1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LRCX",
+      "verdict": "skip",
+      "reason": "up only -4.9% today (needs 2.0%)"
     },
     {
       "symbol": "BBWI",
       "verdict": "skip",
-      "reason": "up only -5.5% today (needs 2.0%)"
+      "reason": "up only -5.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ASTS",
+      "verdict": "skip",
+      "reason": "already up 17.1% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "RGTI",
+      "verdict": "skip",
+      "reason": "up only -2.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "VKTX",
+      "verdict": "skip",
+      "reason": "up only -27.3% today (needs 2.0%)"
     },
     {
       "symbol": "EBAY",
       "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
+      "reason": "up only -2.2% today (needs 2.0%)"
     },
     {
-      "symbol": "INTC",
+      "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -6.1% today (needs 2.0%)"
     },
     {
-      "symbol": "QXO",
+      "symbol": "AMAT",
       "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
+      "reason": "up only -5.1% today (needs 2.0%)"
     },
     {
-      "symbol": "SPCX",
+      "symbol": "ABBV",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only 0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "MCD",
+      "symbol": "AMZN",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only 1.5% today (needs 2.0%)"
     },
     {
       "symbol": "GIS",
@@ -62,29 +77,14 @@
       "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
-      "symbol": "RTX",
-      "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MSFT",
+      "symbol": "MELI",
       "verdict": "skip",
       "reason": "up only 1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "VKTX",
+      "symbol": "RTX",
       "verdict": "skip",
-      "reason": "up only -27.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RYCEY",
-      "verdict": "skip",
-      "reason": "no price data"
-    },
-    {
-      "symbol": "HIMX",
-      "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
+      "reason": "up only 1.8% today (needs 2.0%)"
     }
   ],
   "bought": [],
