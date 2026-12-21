@@ -5613,6 +5613,19 @@
       "reason": "Trending, up 9.2% today, volume 3.7x normal, above VWAP",
       "timestamp": "2026-12-21T16:35:16.476Z",
       "orderId": "f13f8e81-0604-400b-838b-e82c3e200343"
+    },
+    {
+      "id": "sell-1797875710458-ONDS-370810",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "ONDS",
+      "qty": 1078,
+      "price": 5.16,
+      "realizedPl": -86.24,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-21T17:55:10.458Z",
+      "orderId": "62a1b6c8-5d1e-42de-bc72-e3c03cfb0dcc",
+      "matchedBuyId": "buy-1797866119050-ONDS-77844"
     }
   ]
 }
