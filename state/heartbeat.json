@@ -1,40 +1,30 @@
 {
-  "at": "2026-12-21T16:35:18.261Z",
+  "at": "2026-12-21T16:40:12.768Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
-  "openPositions": 5,
-  "slotsLeft": 0,
-  "evaluated": 25,
-  "qualified": 1,
-  "actions": [
-    {
-      "symbol": "BABA",
-      "action": "sell all",
-      "qty": 115,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
+  "gates": [
+    "all 6 position slots are full"
   ],
+  "openPositions": 6,
+  "slotsLeft": 0,
+  "evaluated": 24,
+  "qualified": 0,
+  "actions": [],
   "decisions": [
-    {
-      "symbol": "U",
-      "verdict": "bought",
-      "reason": "Trending, up 9.2% today, volume 3.7x normal, above VWAP. 119 sh ≈ $6,494, stop $50.44 (risk ≈ $492)"
-    },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -25.4% today (needs 2.0%)"
+      "reason": "up only -25.9% today (needs 2.0%)"
     },
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -9.7% today (needs 2.0%)"
+      "reason": "up only -9.3% today (needs 2.0%)"
     },
     {
       "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "already up 17.2% today, too late to chase (max 15%)"
+      "reason": "already up 17.0% today, too late to chase (max 15%)"
     },
     {
       "symbol": "SNAP",
@@ -44,17 +34,17 @@
     {
       "symbol": "EBAY",
       "verdict": "skip",
-      "reason": "up only -3.0% today (needs 2.0%)"
+      "reason": "up only -2.8% today (needs 2.0%)"
     },
     {
       "symbol": "ABBV",
       "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
+      "reason": "up only 0.8% today (needs 2.0%)"
     },
     {
       "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 1.2% today (needs 2.0%)"
     },
     {
       "symbol": "TGT",
@@ -64,39 +54,40 @@
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LEN",
-      "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
+      "reason": "up only -0.4% today (needs 2.0%)"
     },
     {
       "symbol": "GOOGL",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $294.62)"
+      "reason": "trading below today's average price (VWAP $294.56)"
+    },
+    {
+      "symbol": "VZ",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
       "symbol": "GIS",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HELP",
+      "verdict": "skip",
+      "reason": "up only -3.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
       "verdict": "skip",
       "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "HELP",
-      "verdict": "skip",
-      "reason": "up only -2.8% today (needs 2.0%)"
     }
   ],
-  "bought": [
-    "U"
-  ],
-  "sold": [
-    "BABA"
-  ],
+  "bought": [],
+  "sold": [],
   "errors": []
 }
