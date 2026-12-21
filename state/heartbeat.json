@@ -1,93 +1,102 @@
 {
-  "at": "2026-12-21T14:30:30.095Z",
+  "at": "2026-12-21T14:35:23.884Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
     "too early: first 15 min after the open are skipped"
   ],
-  "openPositions": 2,
-  "slotsLeft": 4,
-  "evaluated": 26,
-  "qualified": 13,
-  "actions": [],
+  "openPositions": 1,
+  "slotsLeft": 5,
+  "evaluated": 27,
+  "qualified": 0,
+  "actions": [
+    {
+      "symbol": "IONQ",
+      "action": "sell all",
+      "qty": 115,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
-    {
-      "symbol": "GM",
-      "verdict": "blocked",
-      "reason": "Trending, up 4.5% today, volume 16.7x normal, above VWAP. Would buy 113 sh ≈ $9,846, stop $82.96 (risk ≈ $472), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "AGLT",
-      "verdict": "blocked",
-      "reason": "Trending, up 13.8% today, volume 11.4x normal, above VWAP. Would buy 284 sh ≈ $4,121, stop $12.77 (risk ≈ $495), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "UUUU",
-      "verdict": "blocked",
-      "reason": "Trending, up 11.7% today, volume 11.3x normal, above VWAP. Would buy 818 sh ≈ $5,088, stop $5.62 (risk ≈ $495), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "OKLO",
-      "verdict": "blocked",
-      "reason": "Trending, up 12.1% today, volume 10.7x normal, above VWAP. Would buy 215 sh ≈ $4,883, stop $20.41 (risk ≈ $494), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "MLYS",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.0% today, volume 10.1x normal, above VWAP. Would buy 428 sh ≈ $6,031, stop $12.94 (risk ≈ $494), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "XOM",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.7% today, volume 8.6x normal, above VWAP. Would buy 64 sh ≈ $9,870, stop $149.14 (risk ≈ $325), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "LPTH",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.3% today, volume 8.3x normal, above VWAP. Would buy 743 sh ≈ $5,405, stop $6.61 (risk ≈ $495), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "VST",
-      "verdict": "blocked",
-      "reason": "Trending, up 8.5% today, volume 8.1x normal, above VWAP. Would buy 59 sh ≈ $8,677, stop $138.81 (risk ≈ $487), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "TMUS",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.1% today, volume 7.9x normal, above VWAP. Would buy 60 sh ≈ $9,867, stop $157.22 (risk ≈ $434), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "blocked",
-      "reason": "Trending, up 7.3% today, volume 7.5x normal, above VWAP. Would buy 30 sh ≈ $4,420, stop $130.87 (risk ≈ $494), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "AMZN",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.6% today, volume 6.4x normal, above VWAP. Would buy 36 sh ≈ $9,676, stop $257.85 (risk ≈ $394), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "CVNA",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.6% today, volume 4.7x normal, above VWAP. Would buy 113 sh ≈ $9,068, stop $75.88 (risk ≈ $493), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "GOOGL",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.3% today, volume 4.4x normal, above VWAP. Would buy 33 sh ≈ $9,724, stop $282.03 (risk ≈ $417), but: too early: first 15 min after the open are skipped"
-    },
     {
       "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "already up 27.9% today, too late to chase (max 15%)"
+      "reason": "already up 23.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -18.9% today (needs 2.0%)"
+      "reason": "up only -19.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only -5.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MLYS",
+      "verdict": "skip",
+      "reason": "up only 1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "VST",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $146.83)"
+    },
+    {
+      "symbol": "FLY",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $22.53)"
+    },
+    {
+      "symbol": "ABBV",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ALAB",
+      "verdict": "skip",
+      "reason": "up only -6.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GM",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $87.34)"
+    },
+    {
+      "symbol": "NKE",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MS",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TMUS",
+      "verdict": "skip",
+      "reason": "up only 1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DAL",
+      "verdict": "skip",
+      "reason": "up only 1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XOM",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMZN",
+      "verdict": "skip",
+      "reason": "up only 1.7% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "IONQ"
+  ],
   "errors": []
 }
