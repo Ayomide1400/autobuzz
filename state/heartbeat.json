@@ -1,13 +1,14 @@
 {
-  "at": "2026-12-21T20:10:11.118Z",
+  "at": "2026-12-21T20:35:08.745Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
+    "too late: no new buys in the last 30 min",
     "all 6 position slots are full"
   ],
   "openPositions": 6,
   "slotsLeft": 0,
-  "evaluated": 23,
+  "evaluated": 22,
   "qualified": 0,
   "actions": [],
   "decisions": [
@@ -17,24 +18,54 @@
       "reason": "already traded today"
     },
     {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only -6.8% today (needs 2.0%)"
+    },
+    {
       "symbol": "BBWI",
       "verdict": "skip",
-      "reason": "up only -6.4% today (needs 2.0%)"
+      "reason": "up only -6.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XE",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $10.41)"
+    },
+    {
+      "symbol": "BCRX",
+      "verdict": "skip",
+      "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -27.1% today (needs 2.0%)"
+      "reason": "up only -27.5% today (needs 2.0%)"
     },
     {
       "symbol": "AMAT",
       "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "up only -5.1% today (needs 2.0%)"
     },
     {
-      "symbol": "AXON",
+      "symbol": "TGT",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $451.59)"
+      "reason": "up only -4.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PGY",
+      "verdict": "skip",
+      "reason": "up only -5.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AAL",
+      "verdict": "skip",
+      "reason": "up only -1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ASTS",
+      "verdict": "skip",
+      "reason": "already up 16.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "LRCX",
@@ -42,49 +73,19 @@
       "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
-      "symbol": "PGY",
+      "symbol": "ET",
       "verdict": "skip",
-      "reason": "up only -5.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ASTS",
-      "verdict": "skip",
-      "reason": "already up 16.9% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "TGT",
-      "verdict": "skip",
-      "reason": "up only -3.9% today (needs 2.0%)"
+      "reason": "up only 1.1% today (needs 2.0%)"
     },
     {
       "symbol": "AMZN",
       "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
+      "reason": "up only 1.7% today (needs 2.0%)"
     },
     {
       "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "XE",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.40)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAL",
-      "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -1.3% today (needs 2.0%)"
     }
   ],
   "bought": [],
