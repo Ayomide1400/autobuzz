@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T18:00:23.243Z",
+  "at": "2026-12-21T18:35:09.640Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -7,44 +7,74 @@
   ],
   "openPositions": 6,
   "slotsLeft": 0,
-  "evaluated": 22,
+  "evaluated": 24,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "VKTX",
+      "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "up only -26.1% today (needs 2.0%)"
+      "reason": "already up 16.9% today, too late to chase (max 15%)"
     },
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -7.0% today (needs 2.0%)"
+      "reason": "up only -6.6% today (needs 2.0%)"
     },
     {
-      "symbol": "ASTS",
+      "symbol": "ONDS",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $33.92)"
+      "reason": "already traded today"
     },
     {
-      "symbol": "ABBV",
+      "symbol": "BBWI",
       "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only -6.4% today (needs 2.0%)"
     },
     {
-      "symbol": "TRLV",
+      "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -1.4% today (needs 2.0%)"
     },
     {
-      "symbol": "VZ",
+      "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "ZM",
+      "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
+      "reason": "up only -26.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "EBAY",
+      "verdict": "skip",
+      "reason": "up only -2.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TGT",
+      "verdict": "skip",
+      "reason": "up only -4.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KODK",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "S",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "INTC",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GPCR",
+      "verdict": "skip",
+      "reason": "up only -6.1% today (needs 2.0%)"
     },
     {
       "symbol": "RYCEY",
@@ -52,39 +82,9 @@
       "reason": "no price data"
     },
     {
-      "symbol": "KLAC",
+      "symbol": "XOM",
       "verdict": "skip",
-      "reason": "up only -5.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DRAM",
-      "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "T",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CMPS",
-      "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "COHR",
-      "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CVS",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NDAQ",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 1.0% today (needs 2.0%)"
     }
   ],
   "bought": [],
