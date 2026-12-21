@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T15:25:09.939Z",
+  "at": "2026-12-21T16:00:23.691Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -14,77 +14,77 @@
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -10.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ASTS",
-      "verdict": "skip",
-      "reason": "already up 22.0% today, too late to chase (max 15%)"
+      "reason": "up only -9.3% today (needs 2.0%)"
     },
     {
       "symbol": "VKTX",
       "verdict": "skip",
-      "reason": "up only -23.0% today (needs 2.0%)"
+      "reason": "up only -23.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ASTS",
+      "verdict": "skip",
+      "reason": "already up 19.1% today, too late to chase (max 15%)"
     },
     {
       "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $6.29)"
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "EBAY",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
     },
     {
       "symbol": "OKLO",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $23.29)"
+      "reason": "trading below today's average price (VWAP $23.17)"
+    },
+    {
+      "symbol": "TGT",
+      "verdict": "skip",
+      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
       "symbol": "ABBV",
       "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PSQL",
-      "verdict": "skip",
-      "reason": "up only -15.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "XE",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $10.65)"
-    },
-    {
-      "symbol": "TRLV",
-      "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 0.9% today (needs 2.0%)"
     },
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "DAL",
+      "symbol": "PSQL",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only -16.1% today (needs 2.0%)"
     },
     {
-      "symbol": "CRWV",
+      "symbol": "LRCX",
       "verdict": "skip",
-      "reason": "up only -3.3% today (needs 2.0%)"
+      "reason": "up only -4.0% today (needs 2.0%)"
     },
     {
-      "symbol": "ANGX",
+      "symbol": "ZIM",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.09)"
+      "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
-      "symbol": "KWEB",
+      "symbol": "TEM",
       "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $72.37)"
+    },
+    {
+      "symbol": "XE",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $10.56)"
+    },
+    {
+      "symbol": "LPTH",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $7.52)"
     }
   ],
   "bought": [],
