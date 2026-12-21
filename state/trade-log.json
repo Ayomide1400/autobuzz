@@ -5566,6 +5566,23 @@
       "reason": "Trending, up 2.4% today, volume 2.0x normal, above VWAP",
       "timestamp": "2026-12-21T15:15:30.627Z",
       "orderId": "27d4d859-965e-49f5-9431-62da3dcb7449"
+    },
+    {
+      "id": "buy-1797866416447-RIVN-915386",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "RIVN",
+      "qty": 510,
+      "price": 13.39,
+      "notional": 6828.9,
+      "stopPrice": 12.42,
+      "riskPerShare": 0.9698,
+      "atr": 0.6432,
+      "relVolume": 2.22,
+      "sector": "Automobiles",
+      "reason": "Trending, up 6.6% today, volume 2.2x normal, above VWAP",
+      "timestamp": "2026-12-21T15:20:16.447Z",
+      "orderId": "45d7b84d-aa05-484b-98e9-12d9dd154598"
     }
   ]
 }
