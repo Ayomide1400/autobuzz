@@ -5514,6 +5514,58 @@
       "reason": "Trending, up 5.3% today, volume 2.4x normal, above VWAP",
       "timestamp": "2026-12-21T15:10:16.448Z",
       "orderId": "3f1e6702-4611-47c0-8017-854934906662"
+    },
+    {
+      "id": "buy-1797866119050-ONDS-77844",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "ONDS",
+      "qty": 1078,
+      "price": 5.24,
+      "notional": 5648.72,
+      "stopPrice": 4.8,
+      "riskPerShare": 0.4375,
+      "atr": 0.305,
+      "relVolume": 2.83,
+      "sector": "Communications",
+      "reason": "Trending, up 11.9% today, volume 2.8x normal, above VWAP",
+      "timestamp": "2026-12-21T15:15:19.050Z",
+      "orderId": "c1f02c93-4502-48ea-9515-b80a5028ba67"
+    },
+    {
+      "id": "buy-1797866125572-AGLT-680091",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "AGLT",
+      "qty": 276,
+      "price": 14.87,
+      "priceEstimated": true,
+      "notional": 4104.12,
+      "stopPrice": 13.09,
+      "riskPerShare": 1.7844,
+      "atr": 1.245,
+      "relVolume": 2.13,
+      "sector": "N/A",
+      "reason": "Trending, up 9.3% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-21T15:15:25.572Z",
+      "orderId": "e23bc85b-55c2-407f-ba53-6dfd4ca49e31"
+    },
+    {
+      "id": "buy-1797866130627-BABA-917754",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "BABA",
+      "qty": 115,
+      "price": 85.64,
+      "notional": 9848.6,
+      "stopPrice": 82.48,
+      "riskPerShare": 3.1598,
+      "atr": 2.0932,
+      "relVolume": 2.01,
+      "sector": "Retail",
+      "reason": "Trending, up 2.4% today, volume 2.0x normal, above VWAP",
+      "timestamp": "2026-12-21T15:15:30.627Z",
+      "orderId": "27d4d859-965e-49f5-9431-62da3dcb7449"
     }
   ]
 }
