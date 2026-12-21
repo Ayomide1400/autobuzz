@@ -5479,6 +5479,23 @@
       "timestamp": "2026-12-21T14:38:33.208697Z",
       "orderId": "b31384b2-cf0b-4bcd-83fd-9c2cb28409e1",
       "matchedBuyId": "buy-1797615313167-PSQL-734009"
+    },
+    {
+      "id": "buy-1797864613545-MLYS-43106",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "MLYS",
+      "qty": 427,
+      "price": 13.38,
+      "notional": 5713.26,
+      "stopPrice": 12.19,
+      "riskPerShare": 1.1895,
+      "atr": 0.7696,
+      "relVolume": 7.39,
+      "sector": "Biotechnology",
+      "reason": "Trending, up 5.4% today, volume 7.4x normal, above VWAP",
+      "timestamp": "2026-12-21T14:50:13.545Z",
+      "orderId": "3522c46c-8b28-4a36-875a-6d6e06fee6eb"
     }
   ]
 }
