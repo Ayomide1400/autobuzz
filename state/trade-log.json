@@ -5699,6 +5699,19 @@
       "timestamp": "2026-12-22T14:40:19.286Z",
       "orderId": "ba595e56-29e4-4b18-9f7e-73a5e46555dd",
       "matchedBuyId": "buy-1797866416447-RIVN-915386"
+    },
+    {
+      "id": "sell-1797950722609-MLYS-17207",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "MLYS",
+      "qty": 427,
+      "price": 13.79,
+      "realizedPl": 175.07,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T14:45:22.609Z",
+      "orderId": "a7a7a9d6-b39b-4dd9-b472-fdbb845c087a",
+      "matchedBuyId": "buy-1797864613545-MLYS-43106"
     }
   ]
 }
