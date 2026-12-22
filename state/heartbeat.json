@@ -1,20 +1,35 @@
 {
-  "at": "2026-12-22T16:00:23.750Z",
+  "at": "2026-12-22T16:35:14.969Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "all 6 position slots are full"
-  ],
-  "openPositions": 6,
-  "slotsLeft": 0,
-  "evaluated": 24,
+  "gates": [],
+  "openPositions": 5,
+  "slotsLeft": 1,
+  "evaluated": 23,
   "qualified": 0,
-  "actions": [],
+  "actions": [
+    {
+      "symbol": "UUUU",
+      "action": "sell all",
+      "qty": 773,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -14.0% today (needs 2.0%)"
+      "reason": "up only -14.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MCD",
+      "verdict": "skip",
+      "reason": "up only 1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "F",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
       "symbol": "INTC",
@@ -22,72 +37,64 @@
       "reason": "up only -6.2% today (needs 2.0%)"
     },
     {
-      "symbol": "MCD",
-      "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
-    },
-    {
       "symbol": "ASML",
       "verdict": "skip",
-      "reason": "up only -4.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ALM",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AXTI",
-      "verdict": "skip",
-      "reason": "up only -15.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TMUS",
-      "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "F",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNAP",
-      "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
+      "reason": "up only -4.9% today (needs 2.0%)"
     },
     {
       "symbol": "AGLT",
       "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "HACK",
+      "symbol": "AXTI",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -15.1% today (needs 2.0%)"
     },
     {
-      "symbol": "FUN",
+      "symbol": "NOW",
       "verdict": "skip",
-      "reason": "up only -7.7% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "AMD",
+      "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only -7.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "XLV",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only -2.6% today (needs 2.0%)"
     },
     {
       "symbol": "VOYG",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only -5.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BBWI",
+      "verdict": "skip",
+      "reason": "up only -0.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "IREN",
+      "verdict": "skip",
+      "reason": "up only -9.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MRVL",
+      "verdict": "skip",
+      "reason": "up only -9.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AAOI",
+      "verdict": "skip",
+      "reason": "up only -10.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "APLD",
+      "verdict": "skip",
+      "reason": "up only -7.4% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "UUUU"
+  ],
   "errors": []
 }
