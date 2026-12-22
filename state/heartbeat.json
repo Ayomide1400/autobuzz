@@ -1,55 +1,43 @@
 {
-  "at": "2026-12-22T14:45:33.268Z",
+  "at": "2026-12-22T14:55:16.132Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 1,
-  "slotsLeft": 4,
-  "evaluated": 26,
+  "openPositions": 2,
+  "slotsLeft": 3,
+  "evaluated": 24,
   "qualified": 1,
-  "actions": [
-    {
-      "symbol": "MLYS",
-      "action": "sell all",
-      "qty": 427,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "actions": [],
   "decisions": [
     {
-      "symbol": "MP",
+      "symbol": "FLO",
       "verdict": "bought",
-      "reason": "Trending, up 9.6% today, volume 4.6x normal, above VWAP. 134 sh ≈ $5,267, stop $35.62 (risk ≈ $494)"
+      "reason": "Trending, up 13.6% today, volume 2.1x normal, above VWAP. 1229 sh ≈ $6,366, stop $4.78 (risk ≈ $493)"
     },
     {
       "symbol": "INTC",
       "verdict": "skip",
-      "reason": "up only -5.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ASML",
-      "verdict": "skip",
-      "reason": "up only -5.1% today (needs 2.0%)"
+      "reason": "up only -6.1% today (needs 2.0%)"
     },
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -11.4% today (needs 2.0%)"
+      "reason": "up only -12.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GILD",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $161.95)"
+    },
+    {
+      "symbol": "ASML",
+      "verdict": "skip",
+      "reason": "up only -5.5% today (needs 2.0%)"
     },
     {
       "symbol": "BIOA",
       "verdict": "skip",
-      "reason": "up only -18.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
+      "reason": "up only -20.7% today (needs 2.0%)"
     },
     {
       "symbol": "MCD",
@@ -57,46 +45,49 @@
       "reason": "up only 1.1% today (needs 2.0%)"
     },
     {
-      "symbol": "USO",
+      "symbol": "DIA",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $141.75)"
-    },
-    {
-      "symbol": "AMAT",
-      "verdict": "skip",
-      "reason": "up only -6.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMD",
-      "verdict": "skip",
-      "reason": "up only -6.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "VOYG",
-      "verdict": "skip",
-      "reason": "up only -6.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ZVRA",
-      "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TDOC",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only -0.0% today (needs 2.0%)"
     },
     {
       "symbol": "SMH",
       "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "up only -5.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TDOC",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMD",
+      "verdict": "skip",
+      "reason": "up only -7.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LKNCY",
+      "verdict": "skip",
+      "reason": "no prior close"
+    },
+    {
+      "symbol": "VOYG",
+      "verdict": "skip",
+      "reason": "up only -6.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMAT",
+      "verdict": "skip",
+      "reason": "up only -7.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FEIM",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $104.49)"
     }
   ],
   "bought": [
-    "MP"
+    "FLO"
   ],
-  "sold": [
-    "MLYS"
-  ],
+  "sold": [],
   "errors": []
 }
