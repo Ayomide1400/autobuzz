@@ -1,25 +1,18 @@
 {
-  "at": "2026-12-22T19:50:13.928Z",
+  "at": "2026-12-22T20:25:07.775Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 2,
   "slotsLeft": 4,
-  "evaluated": 27,
+  "evaluated": 25,
   "qualified": 0,
-  "actions": [
-    {
-      "symbol": "GILD",
-      "action": "sell all",
-      "qty": 60,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "actions": [],
   "decisions": [
     {
       "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
+      "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
       "symbol": "COHR",
@@ -27,24 +20,24 @@
       "reason": "up only -13.5% today (needs 2.0%)"
     },
     {
-      "symbol": "AAOI",
+      "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -7.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NCLH",
-      "verdict": "skip",
-      "reason": "up only -4.1% today (needs 2.0%)"
+      "reason": "already traded today"
     },
     {
       "symbol": "SN",
       "verdict": "skip",
-      "reason": "up only -8.9% today (needs 2.0%)"
+      "reason": "up only -7.1% today (needs 2.0%)"
     },
     {
-      "symbol": "USAR",
+      "symbol": "AAOI",
       "verdict": "skip",
-      "reason": "already traded today"
+      "reason": "up only -7.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
     },
     {
       "symbol": "UUUU",
@@ -52,34 +45,19 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "CMCSA",
+      "symbol": "OMER",
       "verdict": "skip",
-      "reason": "up only 1.7% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $15.32)"
     },
     {
       "symbol": "GDX",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "LSCC",
+      "symbol": "INTC",
       "verdict": "skip",
-      "reason": "up only -2.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AXTI",
-      "verdict": "skip",
-      "reason": "up only -14.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BSX",
-      "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LMT",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
       "symbol": "BHC",
@@ -87,14 +65,27 @@
       "reason": "up only 1.5% today (needs 2.0%)"
     },
     {
-      "symbol": "INTC",
+      "symbol": "BIOA",
       "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
+      "reason": "up only -25.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HD",
+      "verdict": "skip",
+      "reason": "up only 0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GIS",
+      "verdict": "skip",
+      "reason": "up only 0.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ELF",
+      "verdict": "skip",
+      "reason": "up only -5.4% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [
-    "GILD"
-  ],
+  "sold": [],
   "errors": []
 }
