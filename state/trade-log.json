@@ -5712,6 +5712,24 @@
       "timestamp": "2026-12-22T14:45:22.609Z",
       "orderId": "a7a7a9d6-b39b-4dd9-b472-fdbb845c087a",
       "matchedBuyId": "buy-1797864613545-MLYS-43106"
+    },
+    {
+      "id": "buy-1797950731464-MP-346704",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "MP",
+      "qty": 134,
+      "price": 39.305,
+      "priceEstimated": true,
+      "notional": 5266.87,
+      "stopPrice": 35.62,
+      "riskPerShare": 3.6841,
+      "atr": 2.4561,
+      "relVolume": 4.58,
+      "sector": "Metals & Mining",
+      "reason": "Trending, up 9.6% today, volume 4.6x normal, above VWAP",
+      "timestamp": "2026-12-22T14:45:31.464Z",
+      "orderId": "3927af40-201b-4b0a-b84e-d6d99b8cf621"
     }
   ]
 }
