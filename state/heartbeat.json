@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T14:30:51.020Z",
+  "at": "2026-12-22T14:35:32.990Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -8,7 +8,7 @@
   "openPositions": 3,
   "slotsLeft": 3,
   "evaluated": 26,
-  "qualified": 4,
+  "qualified": 0,
   "actions": [
     {
       "symbol": "RBLX",
@@ -31,86 +31,86 @@
   ],
   "decisions": [
     {
-      "symbol": "BIOA",
-      "verdict": "blocked",
-      "reason": "Trending, up 8.3% today, volume 25.4x normal, above VWAP. Would buy 610 sh ≈ $4,102, stop $5.92 (risk ≈ $492), but: too early: first 15 min after the open are skipped"
+      "symbol": "INTC",
+      "verdict": "skip",
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
       "symbol": "MP",
-      "verdict": "blocked",
-      "reason": "Trending, up 8.0% today, volume 8.8x normal, above VWAP. Would buy 133 sh ≈ $5,043, stop $34.23 (risk ≈ $490), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "GILD",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.5% today, volume 4.5x normal, above VWAP. Would buy 61 sh ≈ $9,791, stop $154.74 (risk ≈ $351), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "USO",
-      "verdict": "blocked",
-      "reason": "Trending, up 4.0% today, volume 3.5x normal, above VWAP. Would buy 69 sh ≈ $9,804, stop $136.66 (risk ≈ $375), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "INTC",
       "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $38.25)"
     },
     {
       "symbol": "ASML",
       "verdict": "skip",
-      "reason": "up only -6.5% today (needs 2.0%)"
+      "reason": "up only -5.1% today (needs 2.0%)"
     },
     {
       "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "USO",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $141.96)"
     },
     {
       "symbol": "AMAT",
       "verdict": "skip",
-      "reason": "up only -9.9% today (needs 2.0%)"
+      "reason": "up only -7.2% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LEGN",
-      "verdict": "skip",
-      "reason": "up only -4.5% today (needs 2.0%)"
+      "reason": "up only -0.0% today (needs 2.0%)"
     },
     {
       "symbol": "GLD",
       "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DAL",
-      "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ZVRA",
-      "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "OMER",
       "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
+      "reason": "up only 1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "HACK",
+      "symbol": "BIOA",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "up only -10.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ZVRA",
+      "verdict": "skip",
+      "reason": "up only -1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MCD",
+      "verdict": "skip",
+      "reason": "up only 1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMD",
+      "verdict": "skip",
+      "reason": "up only -7.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SMH",
+      "verdict": "skip",
+      "reason": "up only -5.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LRCX",
+      "verdict": "skip",
+      "reason": "up only -7.5% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
-  "errors": [
-    "close RBLX: Alpaca DELETE /v2/positions/RBLX failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"93\",\"held_for_orders\":\"93\",\"message\":\"insufficient qty available for order (requested: 93, available: 0)\",\"symbol\":\"RBLX\"}",
-    "close U: Alpaca DELETE /v2/positions/U failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"119\",\"held_for_orders\":\"119\",\"message\":\"insufficient qty available for order (requested: 119, available: 0)\",\"symbol\":\"U\"}",
-    "close VST: Alpaca DELETE /v2/positions/VST failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"59\",\"held_for_orders\":\"59\",\"message\":\"insufficient qty available for order (requested: 59, available: 0)\",\"symbol\":\"VST\"}"
-  ]
+  "sold": [
+    "RBLX",
+    "U",
+    "VST"
+  ],
+  "errors": []
 }
