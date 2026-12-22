@@ -5814,6 +5814,23 @@
       "timestamp": "2026-12-22T15:25:14.914Z",
       "orderId": "e101ec09-e182-4133-a84e-14bd3274b149",
       "matchedBuyId": "buy-1797866125572-AGLT-680091"
+    },
+    {
+      "id": "buy-1797953120707-UUUU-992262",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "UUUU",
+      "qty": 773,
+      "price": 6.43,
+      "notional": 4970.39,
+      "stopPrice": 5.76,
+      "riskPerShare": 0.6725,
+      "atr": 0.425,
+      "relVolume": 2.46,
+      "sector": "Energy",
+      "reason": "Trending, up 9.9% today, volume 2.5x normal, above VWAP",
+      "timestamp": "2026-12-22T15:25:20.707Z",
+      "orderId": "b2a82c5b-5bfb-4e74-8948-a528ba002698"
     }
   ]
 }
