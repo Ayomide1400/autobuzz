@@ -1,43 +1,50 @@
 {
-  "at": "2026-12-22T19:10:11.289Z",
+  "at": "2026-12-22T19:30:22.307Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 4,
-  "slotsLeft": 2,
-  "evaluated": 25,
+  "openPositions": 3,
+  "slotsLeft": 3,
+  "evaluated": 27,
   "qualified": 0,
-  "actions": [],
-  "decisions": [
+  "actions": [
     {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only -7.9% today (needs 2.0%)"
-    },
+      "symbol": "KODK",
+      "action": "sell all",
+      "qty": 492,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
+  "decisions": [
     {
       "symbol": "AAOI",
       "verdict": "skip",
-      "reason": "up only -6.9% today (needs 2.0%)"
+      "reason": "up only -7.2% today (needs 2.0%)"
     },
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -13.1% today (needs 2.0%)"
+      "reason": "up only -13.4% today (needs 2.0%)"
     },
     {
       "symbol": "AXTI",
       "verdict": "skip",
-      "reason": "up only -14.4% today (needs 2.0%)"
+      "reason": "up only -14.6% today (needs 2.0%)"
     },
     {
-      "symbol": "RDW",
+      "symbol": "NCLH",
       "verdict": "skip",
-      "reason": "up only -6.4% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only -7.6% today (needs 2.0%)"
     },
     {
       "symbol": "LSCC",
       "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
+      "reason": "up only -2.8% today (needs 2.0%)"
     },
     {
       "symbol": "GLD",
@@ -45,29 +52,9 @@
       "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "OMER",
+      "symbol": "SN",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $15.32)"
-    },
-    {
-      "symbol": "INTC",
-      "verdict": "skip",
-      "reason": "up only -4.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NCLH",
-      "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RDDT",
-      "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ASML",
-      "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
+      "reason": "up only -6.7% today (needs 2.0%)"
     },
     {
       "symbol": "UUUU",
@@ -75,17 +62,39 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "GM",
+      "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -2.6% today (needs 2.0%)"
+      "reason": "already traded today"
     },
     {
-      "symbol": "TRLV",
+      "symbol": "OMER",
       "verdict": "skip",
-      "reason": "up only -5.2% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $15.32)"
+    },
+    {
+      "symbol": "BHC",
+      "verdict": "skip",
+      "reason": "up only 1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SPCX",
+      "verdict": "skip",
+      "reason": "up only -1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "INTC",
+      "verdict": "skip",
+      "reason": "up only -4.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ARWR",
+      "verdict": "skip",
+      "reason": "up only -2.2% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "KODK"
+  ],
   "errors": []
 }
