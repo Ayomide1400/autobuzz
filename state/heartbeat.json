@@ -1,44 +1,32 @@
 {
-  "at": "2026-12-22T14:35:32.990Z",
+  "at": "2026-12-22T14:40:21.297Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
     "too early: first 15 min after the open are skipped"
   ],
-  "openPositions": 3,
-  "slotsLeft": 3,
+  "openPositions": 2,
+  "slotsLeft": 4,
   "evaluated": 26,
-  "qualified": 0,
+  "qualified": 1,
   "actions": [
     {
-      "symbol": "RBLX",
+      "symbol": "RIVN",
       "action": "sell all",
-      "qty": 93,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    },
-    {
-      "symbol": "U",
-      "action": "sell all",
-      "qty": 119,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    },
-    {
-      "symbol": "VST",
-      "action": "sell all",
-      "qty": 59,
+      "qty": 510,
       "reason": "Lost momentum: off the trending list and below VWAP"
     }
   ],
   "decisions": [
     {
+      "symbol": "MP",
+      "verdict": "blocked",
+      "reason": "Trending, up 9.8% today, volume 2.8x normal, above VWAP. Would buy 134 sh ≈ $5,274, stop $35.68 (risk ≈ $494), but: too early: first 15 min after the open are skipped"
+    },
+    {
       "symbol": "INTC",
       "verdict": "skip",
       "reason": "up only -4.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MP",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $38.25)"
     },
     {
       "symbol": "ASML",
@@ -46,44 +34,29 @@
       "reason": "up only -5.1% today (needs 2.0%)"
     },
     {
+      "symbol": "COHR",
+      "verdict": "skip",
+      "reason": "up only -11.7% today (needs 2.0%)"
+    },
+    {
       "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "USO",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $141.96)"
-    },
-    {
-      "symbol": "AMAT",
-      "verdict": "skip",
-      "reason": "up only -7.2% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
       "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
+      "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
-      "symbol": "GLD",
+      "symbol": "AMAT",
       "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
+      "reason": "up only -6.5% today (needs 2.0%)"
     },
     {
-      "symbol": "OMER",
+      "symbol": "USO",
       "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIOA",
-      "verdict": "skip",
-      "reason": "up only -10.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ZVRA",
-      "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $141.79)"
     },
     {
       "symbol": "MCD",
@@ -91,26 +64,39 @@
       "reason": "up only 1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "AMD",
+      "symbol": "ZVRA",
       "verdict": "skip",
-      "reason": "up only -7.3% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "SMH",
+      "symbol": "BIOA",
       "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "up only -15.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMD",
+      "verdict": "skip",
+      "reason": "up only -6.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GLD",
+      "verdict": "skip",
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "LRCX",
       "verdict": "skip",
-      "reason": "up only -7.5% today (needs 2.0%)"
+      "reason": "up only -6.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SMH",
+      "verdict": "skip",
+      "reason": "up only -4.9% today (needs 2.0%)"
     }
   ],
   "bought": [],
   "sold": [
-    "RBLX",
-    "U",
-    "VST"
+    "RIVN"
   ],
   "errors": []
 }
