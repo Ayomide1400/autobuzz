@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T18:05:09.511Z",
+  "at": "2026-12-22T18:35:10.778Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -12,32 +12,37 @@
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -7.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TRLV",
-      "verdict": "skip",
-      "reason": "up only -5.5% today (needs 2.0%)"
+      "reason": "up only -8.0% today (needs 2.0%)"
     },
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -14.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MRVL",
-      "verdict": "skip",
-      "reason": "up only -9.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SLS",
-      "verdict": "skip",
-      "reason": "up only -5.5% today (needs 2.0%)"
+      "reason": "up only -13.7% today (needs 2.0%)"
     },
     {
       "symbol": "AAOI",
       "verdict": "skip",
-      "reason": "up only -10.1% today (needs 2.0%)"
+      "reason": "up only -9.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SCHW",
+      "verdict": "skip",
+      "reason": "up only 0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "INTC",
+      "verdict": "skip",
+      "reason": "up only -5.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PLTR",
+      "verdict": "skip",
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "USAR",
@@ -45,44 +50,39 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "GLD",
+      "symbol": "OMER",
       "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $15.33)"
     },
     {
-      "symbol": "SCHW",
+      "symbol": "BIOA",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only -24.2% today (needs 2.0%)"
     },
     {
-      "symbol": "UUUU",
+      "symbol": "NCLH",
       "verdict": "skip",
-      "reason": "already traded today"
+      "reason": "up only -3.2% today (needs 2.0%)"
     },
     {
-      "symbol": "INTC",
+      "symbol": "MRVL",
       "verdict": "skip",
-      "reason": "up only -5.9% today (needs 2.0%)"
+      "reason": "up only -8.5% today (needs 2.0%)"
     },
     {
-      "symbol": "CVNA",
+      "symbol": "QCOM",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only -2.7% today (needs 2.0%)"
     },
     {
-      "symbol": "LSCC",
+      "symbol": "SNPS",
       "verdict": "skip",
-      "reason": "up only -2.8% today (needs 2.0%)"
+      "reason": "up only -10.5% today (needs 2.0%)"
     },
     {
-      "symbol": "AMD",
+      "symbol": "GM",
       "verdict": "skip",
-      "reason": "up only -7.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ELF",
-      "verdict": "skip",
-      "reason": "up only -7.2% today (needs 2.0%)"
+      "reason": "up only -2.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
