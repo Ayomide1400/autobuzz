@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T15:30:19.930Z",
+  "at": "2026-12-22T16:00:23.750Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -7,74 +7,74 @@
   ],
   "openPositions": 6,
   "slotsLeft": 0,
-  "evaluated": 23,
+  "evaluated": 24,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -13.4% today (needs 2.0%)"
+      "reason": "up only -14.0% today (needs 2.0%)"
     },
     {
       "symbol": "INTC",
       "verdict": "skip",
-      "reason": "up only -5.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ASML",
-      "verdict": "skip",
-      "reason": "up only -4.6% today (needs 2.0%)"
+      "reason": "up only -6.2% today (needs 2.0%)"
     },
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
+      "reason": "up only 1.1% today (needs 2.0%)"
     },
     {
-      "symbol": "TMUS",
+      "symbol": "ASML",
       "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
+      "reason": "up only -4.8% today (needs 2.0%)"
     },
     {
-      "symbol": "BIOA",
+      "symbol": "ALM",
       "verdict": "skip",
-      "reason": "up only -22.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PGY",
-      "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only 1.0% today (needs 2.0%)"
     },
     {
       "symbol": "AXTI",
       "verdict": "skip",
-      "reason": "up only -14.9% today (needs 2.0%)"
+      "reason": "up only -15.0% today (needs 2.0%)"
     },
     {
-      "symbol": "AMD",
+      "symbol": "TMUS",
       "verdict": "skip",
-      "reason": "up only -6.7% today (needs 2.0%)"
+      "reason": "up only -0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "TDOC",
+      "symbol": "F",
       "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SNAP",
+      "verdict": "skip",
+      "reason": "up only 1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AGLT",
+      "verdict": "skip",
+      "reason": "up only -1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HACK",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
     },
     {
       "symbol": "FUN",
       "verdict": "skip",
-      "reason": "up only -6.4% today (needs 2.0%)"
+      "reason": "up only -7.7% today (needs 2.0%)"
     },
     {
-      "symbol": "FEIM",
+      "symbol": "AMD",
       "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
+      "reason": "up only -7.2% today (needs 2.0%)"
     },
     {
       "symbol": "XLV",
@@ -82,9 +82,9 @@
       "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "SNDK",
+      "symbol": "VOYG",
       "verdict": "skip",
-      "reason": "up only -6.7% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     }
   ],
   "bought": [],
