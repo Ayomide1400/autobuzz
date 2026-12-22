@@ -5685,6 +5685,20 @@
       "timestamp": "2026-12-22T14:35:31.360Z",
       "orderId": "55a58606-48d4-4916-93a1-042c8a322a81",
       "matchedBuyId": "buy-1797865816448-VST-634228"
+    },
+    {
+      "id": "sell-1797950419286-RIVN-358399",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "RIVN",
+      "qty": 510,
+      "price": 13.705,
+      "priceEstimated": true,
+      "realizedPl": 160.65,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T14:40:19.286Z",
+      "orderId": "ba595e56-29e4-4b18-9f7e-73a5e46555dd",
+      "matchedBuyId": "buy-1797866416447-RIVN-915386"
     }
   ]
 }
