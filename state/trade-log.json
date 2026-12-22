@@ -5857,6 +5857,19 @@
       "timestamp": "2026-12-22T17:00:24.694Z",
       "orderId": "77b9e412-13c3-4478-b474-a1f5023b69bb",
       "matchedBuyId": "buy-1797952819590-USAR-964687"
+    },
+    {
+      "id": "sell-1797967819840-KODK-768951",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "KODK",
+      "qty": 492,
+      "price": 10.61,
+      "realizedPl": -246,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T19:30:19.840Z",
+      "orderId": "f4cbe5e4-cbfa-48be-9e82-2fd0f0d10d3b",
+      "matchedBuyId": "buy-1797952815216-KODK-942542"
     }
   ]
 }
