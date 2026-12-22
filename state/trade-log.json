@@ -5643,6 +5643,48 @@
       "reason": "Trending, up 10.0% today, volume 2.8x normal, above VWAP",
       "timestamp": "2026-12-21T17:55:15.623Z",
       "orderId": "b0c86d48-bf1e-47ab-8397-c9fdc0a504af"
+    },
+    {
+      "id": "sell-1797950119434-RBLX-105335",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "RBLX",
+      "qty": 93,
+      "price": 77.245,
+      "priceEstimated": true,
+      "realizedPl": -164.15,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T14:35:19.434Z",
+      "orderId": "ee52b9ff-74dd-4d5b-85eb-08ac8f5bca23",
+      "matchedBuyId": "buy-1797875715623-RBLX-278616"
+    },
+    {
+      "id": "sell-1797950125574-U-405703",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "U",
+      "qty": 119,
+      "price": 53.03,
+      "priceEstimated": true,
+      "realizedPl": -180.88,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T14:35:25.574Z",
+      "orderId": "6a634afd-e98c-472c-8c52-c9f001dcc06b",
+      "matchedBuyId": "buy-1797870916476-U-175729"
+    },
+    {
+      "id": "sell-1797950131360-VST-957502",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "VST",
+      "qty": 59,
+      "price": 146.29,
+      "priceEstimated": true,
+      "realizedPl": -57.23,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T14:35:31.360Z",
+      "orderId": "55a58606-48d4-4916-93a1-042c8a322a81",
+      "matchedBuyId": "buy-1797865816448-VST-634228"
     }
   ]
 }
