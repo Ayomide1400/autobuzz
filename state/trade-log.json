@@ -5730,6 +5730,24 @@
       "reason": "Trending, up 9.6% today, volume 4.6x normal, above VWAP",
       "timestamp": "2026-12-22T14:45:31.464Z",
       "orderId": "3927af40-201b-4b0a-b84e-d6d99b8cf621"
+    },
+    {
+      "id": "buy-1797951313762-FLO-49155",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "FLO",
+      "qty": 1229,
+      "price": 5.18,
+      "priceEstimated": true,
+      "notional": 6366.22,
+      "stopPrice": 4.78,
+      "riskPerShare": 0.4013,
+      "atr": 0.2675,
+      "relVolume": 2.05,
+      "sector": "Food Products",
+      "reason": "Trending, up 13.6% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-22T14:55:13.762Z",
+      "orderId": "37750377-1606-49e2-a4f8-53085bc390d2"
     }
   ]
 }
