@@ -5800,6 +5800,20 @@
       "reason": "Trending, up 12.7% today, volume 4.4x normal, above VWAP",
       "timestamp": "2026-12-22T15:20:19.590Z",
       "orderId": "bda3c459-7582-4594-9846-5d1cf09014e1"
+    },
+    {
+      "id": "sell-1797953114914-AGLT-326177",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "AGLT",
+      "qty": 276,
+      "price": 15.63,
+      "priceEstimated": true,
+      "realizedPl": 209.76,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-22T15:25:14.914Z",
+      "orderId": "e101ec09-e182-4133-a84e-14bd3274b149",
+      "matchedBuyId": "buy-1797866125572-AGLT-680091"
     }
   ]
 }
