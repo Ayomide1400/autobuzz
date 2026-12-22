@@ -1,8 +1,10 @@
 {
-  "at": "2026-12-22T20:25:07.775Z",
+  "at": "2026-12-22T20:35:09.481Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
+  "gates": [
+    "too late: no new buys in the last 30 min"
+  ],
   "openPositions": 2,
   "slotsLeft": 4,
   "evaluated": 25,
@@ -12,12 +14,12 @@
     {
       "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
+      "reason": "up only -1.1% today (needs 2.0%)"
     },
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -13.5% today (needs 2.0%)"
+      "reason": "up only -13.0% today (needs 2.0%)"
     },
     {
       "symbol": "USAR",
@@ -27,47 +29,7 @@
     {
       "symbol": "SN",
       "verdict": "skip",
-      "reason": "up only -7.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAOI",
-      "verdict": "skip",
-      "reason": "up only -7.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "UUUU",
-      "verdict": "skip",
-      "reason": "already traded today"
-    },
-    {
-      "symbol": "OMER",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $15.32)"
-    },
-    {
-      "symbol": "GDX",
-      "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "INTC",
-      "verdict": "skip",
-      "reason": "up only -4.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BHC",
-      "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIOA",
-      "verdict": "skip",
-      "reason": "up only -25.1% today (needs 2.0%)"
+      "reason": "up only -7.6% today (needs 2.0%)"
     },
     {
       "symbol": "HD",
@@ -75,14 +37,54 @@
       "reason": "up only 0.9% today (needs 2.0%)"
     },
     {
-      "symbol": "GIS",
+      "symbol": "COST",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "skip",
+      "reason": "up only -2.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GDX",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UUUU",
+      "verdict": "skip",
+      "reason": "already traded today"
+    },
+    {
+      "symbol": "AAOI",
+      "verdict": "skip",
+      "reason": "up only -7.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "OMER",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $15.32)"
+    },
+    {
+      "symbol": "BIOA",
+      "verdict": "skip",
+      "reason": "price $4.92 under $5"
+    },
+    {
+      "symbol": "INTC",
+      "verdict": "skip",
+      "reason": "up only -4.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BHC",
+      "verdict": "skip",
+      "reason": "up only 1.7% today (needs 2.0%)"
     },
     {
       "symbol": "ELF",
       "verdict": "skip",
-      "reason": "up only -5.4% today (needs 2.0%)"
+      "reason": "up only -5.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
