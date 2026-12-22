@@ -1,23 +1,28 @@
 {
-  "at": "2026-12-22T15:00:34.003Z",
+  "at": "2026-12-22T15:20:21.634Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 3,
-  "slotsLeft": 2,
-  "evaluated": 26,
-  "qualified": 1,
+  "openPositions": 4,
+  "slotsLeft": 0,
+  "evaluated": 25,
+  "qualified": 2,
   "actions": [],
   "decisions": [
     {
-      "symbol": "GILD",
+      "symbol": "KODK",
       "verdict": "bought",
-      "reason": "Trending, up 4.0% today, volume 2.5x normal, above VWAP. 60 sh ≈ $9,715, stop $156.16 (risk ≈ $345)"
+      "reason": "Trending, up 8.9% today, volume 4.5x normal, above VWAP. 492 sh ≈ $5,466, stop $10.11 (risk ≈ $494)"
+    },
+    {
+      "symbol": "USAR",
+      "verdict": "bought",
+      "reason": "Trending, up 12.7% today, volume 4.4x normal, above VWAP. 705 sh ≈ $4,117, stop $5.14 (risk ≈ $494)"
     },
     {
       "symbol": "COHR",
       "verdict": "skip",
-      "reason": "up only -11.4% today (needs 2.0%)"
+      "reason": "up only -12.7% today (needs 2.0%)"
     },
     {
       "symbol": "INTC",
@@ -25,68 +30,64 @@
       "reason": "up only -5.6% today (needs 2.0%)"
     },
     {
-      "symbol": "ASML",
+      "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only -5.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIOA",
-      "verdict": "skip",
-      "reason": "up only -20.3% today (needs 2.0%)"
+      "reason": "up only 0.8% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
       "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "MCD",
+      "symbol": "BIOA",
       "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only -23.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ASML",
+      "verdict": "skip",
+      "reason": "up only -4.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TMUS",
+      "verdict": "skip",
+      "reason": "up only -0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PGY",
+      "verdict": "skip",
+      "reason": "up only -1.9% today (needs 2.0%)"
     },
     {
       "symbol": "AMD",
       "verdict": "skip",
-      "reason": "up only -7.4% today (needs 2.0%)"
+      "reason": "up only -7.3% today (needs 2.0%)"
     },
     {
       "symbol": "TDOC",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LKNCY",
-      "verdict": "skip",
-      "reason": "no prior close"
-    },
-    {
-      "symbol": "VOYG",
-      "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SMH",
-      "verdict": "skip",
-      "reason": "up only -5.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMAT",
-      "verdict": "skip",
-      "reason": "up only -7.0% today (needs 2.0%)"
+      "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
       "symbol": "GM",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FEIM",
+      "verdict": "skip",
+      "reason": "up only -2.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UVXY",
+      "verdict": "skip",
+      "reason": "up only 1.4% today (needs 2.0%)"
     }
   ],
   "bought": [
-    "GILD"
+    "KODK",
+    "USAR"
   ],
   "sold": [],
   "errors": []
