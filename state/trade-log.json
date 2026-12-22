@@ -5748,6 +5748,24 @@
       "reason": "Trending, up 13.6% today, volume 2.1x normal, above VWAP",
       "timestamp": "2026-12-22T14:55:13.762Z",
       "orderId": "37750377-1606-49e2-a4f8-53085bc390d2"
+    },
+    {
+      "id": "buy-1797951632038-GILD-743231",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "GILD",
+      "qty": 60,
+      "price": 161.92,
+      "priceEstimated": true,
+      "notional": 9715.2,
+      "stopPrice": 156.16,
+      "riskPerShare": 5.7579,
+      "atr": 3.8386,
+      "relVolume": 2.51,
+      "sector": "Biotechnology",
+      "reason": "Trending, up 4.0% today, volume 2.5x normal, above VWAP",
+      "timestamp": "2026-12-22T15:00:32.038Z",
+      "orderId": "8696f2f1-47cb-4cae-87c8-26ebfba8d0df"
     }
   ]
 }
