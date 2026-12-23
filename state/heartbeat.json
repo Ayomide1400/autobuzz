@@ -1,18 +1,25 @@
 {
-  "at": "2026-12-23T19:10:10.938Z",
+  "at": "2026-12-23T19:25:13.701Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 4,
-  "slotsLeft": 2,
-  "evaluated": 27,
+  "openPositions": 3,
+  "slotsLeft": 3,
+  "evaluated": 26,
   "qualified": 0,
-  "actions": [],
+  "actions": [
+    {
+      "symbol": "KBH",
+      "action": "sell all",
+      "qty": 201,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "already up 22.9% today, too late to chase (max 15%)"
+      "reason": "already up 22.7% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NUAI",
@@ -20,72 +27,74 @@
       "reason": "trading below today's average price (VWAP $5.75)"
     },
     {
-      "symbol": "ALOY",
-      "verdict": "skip",
-      "reason": "already up 29.5% today, too late to chase (max 15%)"
-    },
-    {
       "symbol": "UUUU",
       "verdict": "skip",
       "reason": "already traded today"
     },
     {
-      "symbol": "AOMC",
-      "verdict": "skip",
-      "reason": "already up 23.4% today, too late to chase (max 15%)"
-    },
-    {
       "symbol": "TSLA",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "STX",
-      "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMKR",
       "verdict": "skip",
       "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
+      "symbol": "USO",
+      "verdict": "skip",
+      "reason": "up only -4.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "STX",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ABCL",
+      "verdict": "skip",
+      "reason": "up only -1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMKR",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
       "symbol": "TDOC",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NCLH",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DAL",
-      "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMTM",
-      "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LRCX",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIDU",
-      "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
       "symbol": "EBAY",
       "verdict": "skip",
       "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NCLH",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XLE",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMTM",
+      "verdict": "skip",
+      "reason": "up only -2.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SHOP",
+      "verdict": "skip",
+      "reason": "up only 1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RDW",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "KBH"
+  ],
   "errors": []
 }
