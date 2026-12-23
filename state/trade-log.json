@@ -5962,6 +5962,23 @@
       "reason": "Trending, up 5.6% today, volume 2.1x normal, above VWAP",
       "timestamp": "2026-12-23T15:05:15.120Z",
       "orderId": "f5e78ca3-801a-47b3-9867-7eb24e315137"
+    },
+    {
+      "id": "buy-1798038615522-KODK-445363",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "KODK",
+      "qty": 454,
+      "price": 11.22,
+      "notional": 5093.88,
+      "stopPrice": 10.13,
+      "riskPerShare": 1.0916,
+      "atr": 0.7211,
+      "relVolume": 2.13,
+      "sector": "Technology",
+      "reason": "Trending, up 2.6% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-23T15:10:15.522Z",
+      "orderId": "86e9338b-e744-491c-bce0-8eca53ed76fb"
     }
   ]
 }
