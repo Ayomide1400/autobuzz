@@ -1,33 +1,38 @@
 {
-  "at": "2026-12-23T15:05:16.564Z",
+  "at": "2026-12-23T15:10:17.135Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 3,
-  "slotsLeft": 2,
-  "evaluated": 25,
+  "openPositions": 4,
+  "slotsLeft": 1,
+  "evaluated": 24,
   "qualified": 1,
   "actions": [],
   "decisions": [
     {
-      "symbol": "SPCX",
+      "symbol": "KODK",
       "verdict": "bought",
-      "reason": "Trending, up 5.6% today, volume 2.1x normal, above VWAP. 51 sh ≈ $8,094, stop $149.23 (risk ≈ $483)"
+      "reason": "Trending, up 2.6% today, volume 2.1x normal, above VWAP. 454 sh ≈ $5,089, stop $10.13 (risk ≈ $491)"
     },
     {
       "symbol": "NUAI",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.93)"
+      "reason": "trading below today's average price (VWAP $5.92)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "already up 17.6% today, too late to chase (max 15%)"
+      "reason": "already up 16.5% today, too late to chase (max 15%)"
     },
     {
       "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KBH",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
     },
     {
       "symbol": "XERS",
@@ -35,39 +40,39 @@
       "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "KBH",
-      "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
-    },
-    {
       "symbol": "BABA",
       "verdict": "skip",
       "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
+      "symbol": "PG",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
       "symbol": "GFS",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only -0.5% today (needs 2.0%)"
     },
     {
       "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "DIA",
+      "symbol": "AGLT",
       "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TSM",
-      "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only 2.0% today (needs 2.0%)"
     },
     {
       "symbol": "TRLV",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DIA",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
       "symbol": "VG",
@@ -75,18 +80,13 @@
       "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "AGLT",
+      "symbol": "TSM",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $17.00)"
-    },
-    {
-      "symbol": "SLV",
-      "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -0.8% today (needs 2.0%)"
     }
   ],
   "bought": [
-    "SPCX"
+    "KODK"
   ],
   "sold": [],
   "errors": []
