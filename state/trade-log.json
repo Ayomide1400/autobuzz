@@ -6023,6 +6023,19 @@
       "timestamp": "2026-12-23T15:50:17.406Z",
       "orderId": "944d3435-ac38-4edc-999d-031dc6eea8a4",
       "matchedBuyId": "buy-1798037118787-UUUU-126271"
+    },
+    {
+      "id": "sell-1798053911990-KBH-642910",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "KBH",
+      "qty": 201,
+      "price": 39.26,
+      "realizedPl": -52.51,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-23T19:25:11.990Z",
+      "orderId": "b996b01b-153a-4629-9aaf-20c8676a3a4f",
+      "matchedBuyId": "buy-1798039511375-KBH-175215"
     }
   ]
 }
