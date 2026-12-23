@@ -1,18 +1,20 @@
 {
-  "at": "2026-12-23T20:00:18.113Z",
+  "at": "2026-12-23T20:35:08.184Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
+  "gates": [
+    "too late: no new buys in the last 30 min"
+  ],
   "openPositions": 3,
   "slotsLeft": 3,
-  "evaluated": 28,
+  "evaluated": 27,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "already up 22.3% today, too late to chase (max 15%)"
+      "reason": "already up 21.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NUAI",
@@ -20,9 +22,19 @@
       "reason": "trading below today's average price (VWAP $5.74)"
     },
     {
+      "symbol": "DIS",
+      "verdict": "skip",
+      "reason": "up only 2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVAX",
+      "verdict": "skip",
+      "reason": "up only 1.4% today (needs 2.0%)"
+    },
+    {
       "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
       "symbol": "UUUU",
@@ -30,59 +42,49 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "AMTM",
-      "verdict": "skip",
-      "reason": "up only -2.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ABCL",
-      "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "WFC",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TSLA",
-      "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
-    },
-    {
       "symbol": "RGTI",
       "verdict": "skip",
-      "reason": "up only -5.9% today (needs 2.0%)"
+      "reason": "up only -6.0% today (needs 2.0%)"
     },
     {
-      "symbol": "USO",
+      "symbol": "AMTM",
       "verdict": "skip",
-      "reason": "up only -3.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LITE",
-      "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
+      "reason": "up only -2.9% today (needs 2.0%)"
     },
     {
       "symbol": "INTC",
       "verdict": "skip",
+      "reason": "up only 1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GFS",
+      "verdict": "skip",
       "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "XLE",
+      "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
+      "reason": "up only -0.5% today (needs 2.0%)"
     },
     {
-      "symbol": "AMKR",
+      "symbol": "ASML",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RBLX",
+      "verdict": "skip",
+      "reason": "up only 1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "WFC",
+      "verdict": "skip",
+      "reason": "up only 1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KODK",
+      "verdict": "skip",
+      "reason": "already traded today"
     }
   ],
   "bought": [],
