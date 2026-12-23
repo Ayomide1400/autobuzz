@@ -5928,6 +5928,23 @@
       "reason": "Trending, up 10.8% today, volume 3.4x normal, above VWAP",
       "timestamp": "2026-12-23T14:45:18.787Z",
       "orderId": "664ba0c5-4873-4817-8960-c747a86ba8cb"
+    },
+    {
+      "id": "buy-1798037711550-ALM-880513",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "ALM",
+      "qty": 593,
+      "price": 9.5,
+      "notional": 5633.5,
+      "stopPrice": 8.67,
+      "riskPerShare": 0.8338,
+      "atr": 0.5525,
+      "relVolume": 2.58,
+      "sector": "Metals & Mining",
+      "reason": "Trending, up 13.7% today, volume 2.6x normal, above VWAP",
+      "timestamp": "2026-12-23T14:55:11.550Z",
+      "orderId": "d87ce8cb-9d27-4ae4-ae75-6fea2a9038bc"
     }
   ]
 }
