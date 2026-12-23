@@ -6009,6 +6009,20 @@
       "timestamp": "2026-12-23T15:30:20.844Z",
       "orderId": "7a9dd08b-075a-470c-9808-3007153c1495",
       "matchedBuyId": "buy-1798038615522-KODK-445363"
+    },
+    {
+      "id": "sell-1798041017406-UUUU-310776",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "UUUU",
+      "qty": 743,
+      "price": 6.575,
+      "priceEstimated": true,
+      "realizedPl": -127.19,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-23T15:50:17.406Z",
+      "orderId": "944d3435-ac38-4edc-999d-031dc6eea8a4",
+      "matchedBuyId": "buy-1798037118787-UUUU-126271"
     }
   ]
 }
