@@ -1,100 +1,93 @@
 {
-  "at": "2026-12-23T14:40:16.325Z",
+  "at": "2026-12-23T14:45:20.282Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "too early: first 15 min after the open are skipped"
-  ],
+  "gates": [],
   "openPositions": 1,
-  "slotsLeft": 5,
+  "slotsLeft": 4,
   "evaluated": 27,
   "qualified": 1,
-  "actions": [
-    {
-      "symbol": "MP",
-      "action": "sell half",
-      "qty": 67,
-      "reason": "Reached +1R: sold half, trailing the rest"
-    }
-  ],
+  "actions": [],
   "decisions": [
     {
       "symbol": "UUUU",
-      "verdict": "blocked",
-      "reason": "Trending, up 8.6% today, volume 2.5x normal, above VWAP. Would buy 743 sh ≈ $4,915, stop $5.95 (risk ≈ $492), but: too early: first 15 min after the open are skipped"
+      "verdict": "bought",
+      "reason": "Trending, up 10.8% today, volume 3.4x normal, above VWAP. 743 sh ≈ $5,012, stop $6.08 (risk ≈ $492)"
     },
     {
       "symbol": "NUAI",
       "verdict": "skip",
-      "reason": "already up 16.8% today, too late to chase (max 15%)"
+      "reason": "already up 15.5% today, too late to chase (max 15%)"
     },
     {
       "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only 2.0% today (needs 2.0%)"
     },
     {
       "symbol": "BABA",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "KBH",
+      "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GFS",
-      "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "already up 15.5% today, too late to chase (max 15%)"
     },
     {
       "symbol": "XERS",
       "verdict": "skip",
-      "reason": "up only 1.3% today (needs 2.0%)"
+      "reason": "up only 1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "XBI",
+      "symbol": "GFS",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "SPY",
+      "symbol": "KBH",
       "verdict": "skip",
       "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "SPCX",
+      "symbol": "DIA",
       "verdict": "skip",
-      "reason": "up only 1.6% today (needs 2.0%)"
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SPY",
+      "verdict": "skip",
+      "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
       "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
+      "reason": "up only -1.5% today (needs 2.0%)"
     },
     {
-      "symbol": "JD",
+      "symbol": "ANET",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only 1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XBI",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only 1.5% today (needs 2.0%)"
     },
     {
       "symbol": "IWM",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TSM",
-      "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only 0.3% today (needs 2.0%)"
     }
   ],
-  "bought": [],
+  "bought": [
+    "UUUU"
+  ],
   "sold": [],
   "errors": []
 }
