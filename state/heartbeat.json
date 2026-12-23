@@ -1,28 +1,40 @@
 {
-  "at": "2026-12-23T15:25:13.136Z",
+  "at": "2026-12-23T15:30:25.052Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 5,
-  "slotsLeft": 0,
+  "slotsLeft": 1,
   "evaluated": 23,
-  "qualified": 1,
-  "actions": [],
-  "decisions": [
+  "qualified": 0,
+  "actions": [
     {
-      "symbol": "KBH",
-      "verdict": "bought",
-      "reason": "Trending, up 2.1% today, volume 4.2x normal, above VWAP. 201 sh ≈ $7,937, stop $37.07 (risk ≈ $486)"
-    },
+      "symbol": "KODK",
+      "action": "sell all",
+      "qty": 454,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
+  "decisions": [
     {
       "symbol": "NUAI",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.91)"
+      "reason": "trading below today's average price (VWAP $5.90)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $6.44)"
+      "reason": "trading below today's average price (VWAP $6.43)"
+    },
+    {
+      "symbol": "FIG",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TRLV",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
     },
     {
       "symbol": "PG",
@@ -30,34 +42,9 @@
       "reason": "up only 0.8% today (needs 2.0%)"
     },
     {
-      "symbol": "FIG",
-      "verdict": "skip",
-      "reason": "up only -2.5% today (needs 2.0%)"
-    },
-    {
       "symbol": "CMPS",
       "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "XERS",
-      "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TRLV",
-      "verdict": "skip",
-      "reason": "up only -2.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANET",
-      "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PRAX",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "LITE",
@@ -65,14 +52,29 @@
       "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "PENG",
+      "symbol": "XERS",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "ZETA",
+      "symbol": "ANET",
       "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
+      "reason": "up only 1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PRAX",
+      "verdict": "skip",
+      "reason": "up only -1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AGLT",
+      "verdict": "skip",
+      "reason": "up only -3.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AUPH",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
     },
     {
       "symbol": "RYCEY",
@@ -80,14 +82,19 @@
       "reason": "no price data"
     },
     {
+      "symbol": "PENG",
+      "verdict": "skip",
+      "reason": "up only -1.4% today (needs 2.0%)"
+    },
+    {
       "symbol": "VG",
       "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
+      "reason": "up only -1.9% today (needs 2.0%)"
     }
   ],
-  "bought": [
-    "KBH"
+  "bought": [],
+  "sold": [
+    "KODK"
   ],
-  "sold": [],
   "errors": []
 }
