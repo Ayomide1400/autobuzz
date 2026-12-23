@@ -5897,6 +5897,20 @@
       "timestamp": "2026-12-23T14:35:23.111Z",
       "orderId": "697ba798-6af4-40fb-8898-c6ab0f87cd87",
       "matchedBuyId": "buy-1797951313762-FLO-49155"
+    },
+    {
+      "id": "sell-1798036813927-MP-630139",
+      "kind": "sell",
+      "partial": true,
+      "strategy": "v2",
+      "symbol": "MP",
+      "qty": 67,
+      "price": 43.18,
+      "realizedPl": 259.63,
+      "reason": "Reached +1R: sold half, trailing the rest",
+      "timestamp": "2026-12-23T14:40:13.927Z",
+      "orderId": "f527cb92-7afd-48c4-b72c-2b40ff221d1b",
+      "matchedBuyId": "buy-1797950731464-MP-346704"
     }
   ]
 }
