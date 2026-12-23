@@ -5945,6 +5945,23 @@
       "reason": "Trending, up 13.7% today, volume 2.6x normal, above VWAP",
       "timestamp": "2026-12-23T14:55:11.550Z",
       "orderId": "d87ce8cb-9d27-4ae4-ae75-6fea2a9038bc"
+    },
+    {
+      "id": "buy-1798038315120-SPCX-400329",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "SPCX",
+      "qty": 51,
+      "price": 158.680588,
+      "notional": 8092.71,
+      "stopPrice": 149.23,
+      "riskPerShare": 9.4495,
+      "atr": 6.3193,
+      "relVolume": 2.09,
+      "sector": "Telecommunication",
+      "reason": "Trending, up 5.6% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-23T15:05:15.120Z",
+      "orderId": "f5e78ca3-801a-47b3-9867-7eb24e315137"
     }
   ]
 }
