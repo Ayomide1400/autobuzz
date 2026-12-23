@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T17:30:17.930Z",
+  "at": "2026-12-23T18:00:21.003Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -12,77 +12,77 @@
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "already up 20.6% today, too late to chase (max 15%)"
+      "reason": "already up 23.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NUAI",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.82)"
+      "reason": "trading below today's average price (VWAP $5.78)"
+    },
+    {
+      "symbol": "DIA",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
       "symbol": "AGEN",
       "verdict": "skip",
-      "reason": "up only -10.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "FIG",
-      "verdict": "skip",
-      "reason": "up only -2.5% today (needs 2.0%)"
+      "reason": "up only -9.9% today (needs 2.0%)"
     },
     {
       "symbol": "TRLV",
       "verdict": "skip",
-      "reason": "up only -5.6% today (needs 2.0%)"
+      "reason": "up only -5.3% today (needs 2.0%)"
     },
     {
-      "symbol": "ASML",
+      "symbol": "META",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "skip",
+      "reason": "up only 1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "EBAY",
+      "verdict": "skip",
+      "reason": "up only -1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FIG",
+      "verdict": "skip",
+      "reason": "up only -1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ALOY",
+      "verdict": "skip",
+      "reason": "already up 31.0% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "ENPH",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MCD",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CMCSA",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FCEL",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
     },
     {
       "symbol": "UUUU",
       "verdict": "skip",
       "reason": "already traded today"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ASTS",
-      "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AOMC",
-      "verdict": "skip",
-      "reason": "already up 19.7% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "ENPH",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SEZL",
-      "verdict": "skip",
-      "reason": "up only -7.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CGEM",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
     }
   ],
   "bought": [],
