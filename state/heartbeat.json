@@ -1,73 +1,58 @@
 {
-  "at": "2026-12-23T18:00:21.003Z",
+  "at": "2026-12-23T18:35:09.413Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 4,
   "slotsLeft": 2,
-  "evaluated": 25,
+  "evaluated": 28,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "already up 23.6% today, too late to chase (max 15%)"
+      "reason": "already up 22.6% today, too late to chase (max 15%)"
     },
     {
       "symbol": "NUAI",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.78)"
+      "reason": "trading below today's average price (VWAP $5.76)"
     },
     {
       "symbol": "DIA",
       "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AGEN",
-      "verdict": "skip",
-      "reason": "up only -9.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TRLV",
-      "verdict": "skip",
-      "reason": "up only -5.3% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
       "symbol": "META",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "EBAY",
-      "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "FIG",
-      "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
+      "reason": "up only -0.4% today (needs 2.0%)"
     },
     {
       "symbol": "ALOY",
       "verdict": "skip",
-      "reason": "already up 31.0% today, too late to chase (max 15%)"
+      "reason": "already up 29.8% today, too late to chase (max 15%)"
     },
     {
-      "symbol": "ENPH",
+      "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only -2.0% today (needs 2.0%)"
+      "reason": "already traded today"
+    },
+    {
+      "symbol": "AGEN",
+      "verdict": "skip",
+      "reason": "up only -9.3% today (needs 2.0%)"
     },
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "INTC",
+      "verdict": "skip",
+      "reason": "up only -0.5% today (needs 2.0%)"
     },
     {
       "symbol": "CMCSA",
@@ -75,14 +60,29 @@
       "reason": "up only 0.5% today (needs 2.0%)"
     },
     {
-      "symbol": "FCEL",
+      "symbol": "EBAY",
       "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
+      "reason": "up only -2.1% today (needs 2.0%)"
     },
     {
-      "symbol": "UUUU",
+      "symbol": "LRCX",
       "verdict": "skip",
-      "reason": "already traded today"
+      "reason": "up only -0.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "VOYG",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FIG",
+      "verdict": "skip",
+      "reason": "up only -1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QQQ",
+      "verdict": "skip",
+      "reason": "up only 0.8% today (needs 2.0%)"
     }
   ],
   "bought": [],
