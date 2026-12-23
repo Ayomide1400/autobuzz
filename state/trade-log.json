@@ -5979,6 +5979,23 @@
       "reason": "Trending, up 2.6% today, volume 2.1x normal, above VWAP",
       "timestamp": "2026-12-23T15:10:15.522Z",
       "orderId": "86e9338b-e744-491c-bce0-8eca53ed76fb"
+    },
+    {
+      "id": "buy-1798039511375-KBH-175215",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "KBH",
+      "qty": 201,
+      "price": 39.521244,
+      "notional": 7943.77,
+      "stopPrice": 37.07,
+      "riskPerShare": 2.4489,
+      "atr": 1.6118,
+      "relVolume": 4.17,
+      "sector": "Consumer products",
+      "reason": "Trending, up 2.1% today, volume 4.2x normal, above VWAP",
+      "timestamp": "2026-12-23T15:25:11.375Z",
+      "orderId": "dc62f0f6-9b63-47e4-94f9-4e586e7e8b76"
     }
   ]
 }
