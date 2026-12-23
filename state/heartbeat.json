@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T15:50:19.143Z",
+  "at": "2026-12-23T16:25:08.344Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -7,19 +7,17 @@
   "slotsLeft": 2,
   "evaluated": 25,
   "qualified": 0,
-  "actions": [
-    {
-      "symbol": "UUUU",
-      "action": "sell all",
-      "qty": 743,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "actions": [],
   "decisions": [
     {
       "symbol": "NUAI",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.88)"
+      "reason": "trading below today's average price (VWAP $5.85)"
+    },
+    {
+      "symbol": "USAR",
+      "verdict": "skip",
+      "reason": "already up 18.0% today, too late to chase (max 15%)"
     },
     {
       "symbol": "FIG",
@@ -27,74 +25,67 @@
       "reason": "up only -2.5% today (needs 2.0%)"
     },
     {
-      "symbol": "USAR",
-      "verdict": "skip",
-      "reason": "already up 17.7% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "PG",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
-    },
-    {
       "symbol": "TRLV",
       "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LITE",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PRAX",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANET",
-      "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AUPH",
-      "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CMPS",
-      "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BLK",
-      "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AGLT",
-      "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
+      "reason": "up only -4.5% today (needs 2.0%)"
     },
     {
       "symbol": "AGEN",
       "verdict": "skip",
-      "reason": "up only -7.6% today (needs 2.0%)"
+      "reason": "up only -12.1% today (needs 2.0%)"
     },
     {
-      "symbol": "BBWI",
+      "symbol": "LITE",
       "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "NVTS",
+      "symbol": "AUPH",
       "verdict": "skip",
-      "reason": "up only -3.2% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANET",
+      "verdict": "skip",
+      "reason": "up only 1.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RBLX",
+      "verdict": "skip",
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NDAQ",
+      "verdict": "skip",
+      "reason": "up only 0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FSLR",
+      "verdict": "skip",
+      "reason": "up only -3.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BCRX",
+      "verdict": "skip",
+      "reason": "up only -0.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PG",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HUBS",
+      "verdict": "skip",
+      "reason": "up only -1.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AMAT",
+      "verdict": "skip",
+      "reason": "up only -1.7% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [
-    "UUUU"
-  ],
+  "sold": [],
   "errors": []
 }
