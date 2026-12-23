@@ -5996,6 +5996,19 @@
       "reason": "Trending, up 2.1% today, volume 4.2x normal, above VWAP",
       "timestamp": "2026-12-23T15:25:11.375Z",
       "orderId": "dc62f0f6-9b63-47e4-94f9-4e586e7e8b76"
+    },
+    {
+      "id": "sell-1798039820844-KODK-284559",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "KODK",
+      "qty": 454,
+      "price": 10.72,
+      "realizedPl": -227,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-23T15:30:20.844Z",
+      "orderId": "7a9dd08b-075a-470c-9808-3007153c1495",
+      "matchedBuyId": "buy-1798038615522-KODK-445363"
     }
   ]
 }
