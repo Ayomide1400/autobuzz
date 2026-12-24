@@ -1,6 +1,102 @@
 {
-  "at": "2026-12-24T14:00:18.447Z",
+  "at": "2026-12-24T14:30:39.778Z",
   "trigger": "scheduler",
-  "result": "market closed",
-  "nextOpen": "2026-12-24T09:30:00-05:00"
+  "result": "ran",
+  "gates": [
+    "too early: first 15 min after the open are skipped"
+  ],
+  "openPositions": 1,
+  "slotsLeft": 5,
+  "evaluated": 26,
+  "qualified": 8,
+  "actions": [
+    {
+      "symbol": "SPCX",
+      "action": "sell all",
+      "qty": 51,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
+  "decisions": [
+    {
+      "symbol": "ABVX",
+      "verdict": "blocked",
+      "reason": "Trending, up 7.7% today, volume 7.3x normal, above VWAP. Would buy 82 sh ≈ $6,710, stop $75.96 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "ANET",
+      "verdict": "blocked",
+      "reason": "Trending, up 2.7% today, volume 6.9x normal, above VWAP. Would buy 31 sh ≈ $7,205, stop $217.09 (risk ≈ $475), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "BMNR",
+      "verdict": "blocked",
+      "reason": "Trending, up 6.7% today, volume 6.4x normal, above VWAP. Would buy 373 sh ≈ $5,069, stop $12.29 (risk ≈ $485), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "NFLX",
+      "verdict": "blocked",
+      "reason": "Trending, up 2.9% today, volume 5.5x normal, above VWAP. Would buy 149 sh ≈ $9,688, stop $62.05 (risk ≈ $442), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "HOOD",
+      "verdict": "blocked",
+      "reason": "Trending, up 3.7% today, volume 5.0x normal, above VWAP. Would buy 91 sh ≈ $7,105, stop $72.74 (risk ≈ $486), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "GBTC",
+      "verdict": "blocked",
+      "reason": "Trending, up 3.5% today, volume 4.6x normal, above VWAP. Would buy 182 sh ≈ $6,820, stop $34.80 (risk ≈ $486), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "blocked",
+      "reason": "Trending, up 13.7% today, volume 3.0x normal, above VWAP. Would buy 26 sh ≈ $4,066, stop $138.23 (risk ≈ $472), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "PENG",
+      "verdict": "blocked",
+      "reason": "Trending, up 3.1% today, volume 2.5x normal, above VWAP. Would buy 108 sh ≈ $4,373, stop $36.02 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "WYFI",
+      "verdict": "skip",
+      "reason": "up only -19.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVTS",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ZVRA",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "STRL",
+      "verdict": "skip",
+      "reason": "up only 1.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "USAR",
+      "verdict": "skip",
+      "reason": "up only -2.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UVXY",
+      "verdict": "skip",
+      "reason": "up only -5.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GPCR",
+      "verdict": "skip",
+      "reason": "up only 0.4% today (needs 2.0%)"
+    }
+  ],
+  "bought": [],
+  "sold": [
+    "SPCX"
+  ],
+  "errors": []
 }
