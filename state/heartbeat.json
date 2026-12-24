@@ -1,72 +1,28 @@
 {
-  "at": "2026-12-24T14:35:13.290Z",
+  "at": "2026-12-24T14:45:10.181Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "too early: first 15 min after the open are skipped"
-  ],
+  "gates": [],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 26,
-  "qualified": 2,
-  "actions": [
-    {
-      "symbol": "ALM",
-      "action": "closed",
-      "reason": "Stop-loss hit",
-      "realizedPl": -526.79
-    }
-  ],
+  "evaluated": 24,
+  "qualified": 0,
+  "actions": [],
   "decisions": [
-    {
-      "symbol": "ABVX",
-      "verdict": "blocked",
-      "reason": "Trending, up 7.7% today, volume 7.3x normal, above VWAP. Would buy 82 sh ≈ $6,710, stop $75.96 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "PENG",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.1% today, volume 2.5x normal, above VWAP. Would buy 108 sh ≈ $4,373, stop $36.02 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
-    },
     {
       "symbol": "NFLX",
       "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only 0.9% today (needs 2.0%)"
     },
     {
       "symbol": "WYFI",
       "verdict": "skip",
-      "reason": "up only -21.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BMNR",
-      "verdict": "skip",
-      "reason": "up only 2.0% today (needs 2.0%)"
+      "reason": "up only -20.0% today (needs 2.0%)"
     },
     {
       "symbol": "NVTS",
       "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ZVRA",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "USAR",
-      "verdict": "skip",
-      "reason": "up only -8.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "STRL",
-      "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNDX",
-      "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
+      "reason": "up only -0.4% today (needs 2.0%)"
     },
     {
       "symbol": "HOOD",
@@ -74,24 +30,59 @@
       "reason": "up only 0.9% today (needs 2.0%)"
     },
     {
+      "symbol": "USAR",
+      "verdict": "skip",
+      "reason": "up only -5.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BMNR",
+      "verdict": "skip",
+      "reason": "up only 1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ZVRA",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ABVX",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "STRL",
+      "verdict": "skip",
+      "reason": "up only 0.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TTMI",
+      "verdict": "skip",
+      "reason": "up only -0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "VG",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LRCX",
+      "verdict": "skip",
+      "reason": "up only -0.0% today (needs 2.0%)"
+    },
+    {
       "symbol": "MP",
       "verdict": "skip",
-      "reason": "up only -6.3% today (needs 2.0%)"
+      "reason": "up only -5.9% today (needs 2.0%)"
     },
     {
-      "symbol": "GPCR",
+      "symbol": "ANTZ",
       "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
+      "reason": "up only -5.5% today (needs 2.0%)"
     },
     {
-      "symbol": "SNAP",
+      "symbol": "NCLH",
       "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TGTX",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only 0.9% today (needs 2.0%)"
     }
   ],
   "bought": [],
