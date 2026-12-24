@@ -1,23 +1,23 @@
 {
-  "at": "2026-12-24T15:15:11.025Z",
+  "at": "2026-12-24T15:45:12.144Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 26,
+  "evaluated": 25,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "DIA",
+      "symbol": "HOOD",
       "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
+      "reason": "up only 1.5% today (needs 2.0%)"
     },
     {
-      "symbol": "WYFI",
+      "symbol": "AGLT",
       "verdict": "skip",
-      "reason": "up only -15.3% today (needs 2.0%)"
+      "reason": "already up 19.0% today, too late to chase (max 15%)"
     },
     {
       "symbol": "V",
@@ -25,34 +25,19 @@
       "reason": "up only 1.5% today (needs 2.0%)"
     },
     {
-      "symbol": "AGLT",
+      "symbol": "MP",
       "verdict": "skip",
-      "reason": "already up 21.4% today, too late to chase (max 15%)"
+      "reason": "up only -0.8% today (needs 2.0%)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
+      "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "MP",
+      "symbol": "CRCL",
       "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANET",
-      "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SHOP",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $182.79)"
-    },
-    {
-      "symbol": "NVTS",
-      "verdict": "skip",
-      "reason": "up only 0.7% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $48.01)"
     },
     {
       "symbol": "VZ",
@@ -60,29 +45,44 @@
       "reason": "up only 1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "ANTZ",
-      "verdict": "skip",
-      "reason": "up only -9.1% today (needs 2.0%)"
-    },
-    {
       "symbol": "ABVX",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "WYFI",
+      "verdict": "skip",
+      "reason": "up only -12.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NUAI",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $5.95)"
+    },
+    {
+      "symbol": "UNH",
+      "verdict": "skip",
+      "reason": "up only 1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CRMD",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANET",
+      "verdict": "skip",
+      "reason": "up only 1.6% today (needs 2.0%)"
     },
     {
       "symbol": "XOM",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "DECK",
+      "symbol": "AKAM",
       "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SKHY",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only 0.8% today (needs 2.0%)"
     }
   ],
   "bought": [],
