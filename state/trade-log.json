@@ -6049,6 +6049,20 @@
       "timestamp": "2026-12-23T20:51:29.749255Z",
       "orderId": "629645c3-dc8d-455b-9441-cedb1c714a5a",
       "matchedBuyId": "buy-1797950731464-MP-346704"
+    },
+    {
+      "id": "sell-1798122631932-SPCX-452059",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "SPCX",
+      "qty": 51,
+      "price": 155.84,
+      "priceEstimated": true,
+      "realizedPl": -144.87,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-24T14:30:31.932Z",
+      "orderId": "bf5c73c4-6682-4815-9c46-954ea891c6c9",
+      "matchedBuyId": "buy-1798038315120-SPCX-400329"
     }
   ]
 }
