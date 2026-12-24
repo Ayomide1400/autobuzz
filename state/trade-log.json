@@ -6063,6 +6063,19 @@
       "timestamp": "2026-12-24T14:30:31.932Z",
       "orderId": "bf5c73c4-6682-4815-9c46-954ea891c6c9",
       "matchedBuyId": "buy-1798038315120-SPCX-400329"
+    },
+    {
+      "id": "sell-1798122910040-ALM-115778",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "ALM",
+      "qty": 593,
+      "price": 8.611653,
+      "realizedPl": -526.79,
+      "reason": "Stop-loss hit",
+      "timestamp": "2026-12-24T14:34:22.516002Z",
+      "orderId": "fa612b6b-0150-4a22-bc17-2a20cb22a336",
+      "matchedBuyId": "buy-1798037711550-ALM-880513"
     }
   ]
 }
