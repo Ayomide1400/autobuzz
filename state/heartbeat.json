@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T17:45:18.557Z",
+  "at": "2026-12-28T18:20:11.584Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -7,94 +7,85 @@
   "slotsLeft": 4,
   "evaluated": 28,
   "qualified": 0,
-  "actions": [
-    {
-      "symbol": "UUUU",
-      "action": "sell all",
-      "qty": 652,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "actions": [],
   "decisions": [
-    {
-      "symbol": "SKYD",
-      "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
-    },
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BOIL",
+      "verdict": "skip",
+      "reason": "up only -14.0% today (needs 2.0%)"
     },
     {
       "symbol": "DRTS",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $13.55)"
-    },
-    {
-      "symbol": "NCLH",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SKHY",
-      "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $13.53)"
     },
     {
       "symbol": "UNG",
       "verdict": "skip",
-      "reason": "up only -11.3% today (needs 2.0%)"
+      "reason": "up only -11.6% today (needs 2.0%)"
     },
     {
-      "symbol": "WMT",
+      "symbol": "ANF",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $195.06)"
     },
     {
-      "symbol": "XLV",
-      "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GFS",
-      "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BROS",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ZVRA",
+      "symbol": "MUU",
       "verdict": "skip",
       "reason": "up only -5.4% today (needs 2.0%)"
     },
     {
-      "symbol": "TXN",
+      "symbol": "SKYD",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
+      "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
-      "symbol": "AGNC",
+      "symbol": "ZVRA",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -5.9% today (needs 2.0%)"
     },
     {
-      "symbol": "XBI",
+      "symbol": "SNAP",
       "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
+      "reason": "up only -6.2% today (needs 2.0%)"
     },
     {
       "symbol": "TTD",
       "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
+      "reason": "up only -1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XIFR",
+      "verdict": "skip",
+      "reason": "up only -0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GFS",
+      "verdict": "skip",
+      "reason": "up only 1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BLK",
+      "verdict": "skip",
+      "reason": "up only -0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NCLH",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LMT",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [
-    "UUUU"
-  ],
+  "sold": [],
   "errors": []
 }
