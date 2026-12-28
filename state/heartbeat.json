@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T16:45:13.208Z",
+  "at": "2026-12-28T17:20:11.839Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -12,12 +12,42 @@
     {
       "symbol": "DRTS",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $13.64)"
+      "reason": "trading below today's average price (VWAP $13.57)"
     },
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SKYD",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SKHY",
+      "verdict": "skip",
+      "reason": "up only -4.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NCLH",
+      "verdict": "skip",
+      "reason": "up only -3.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "WMT",
+      "verdict": "skip",
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UNG",
+      "verdict": "skip",
+      "reason": "up only -11.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AGNC",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
     },
     {
       "symbol": "BROS",
@@ -25,64 +55,34 @@
       "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "SKHY",
+      "symbol": "XBI",
       "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BA",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "OCUL",
-      "verdict": "skip",
-      "reason": "up only -5.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SBUX",
-      "verdict": "skip",
-      "reason": "up only 1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NCLH",
-      "verdict": "skip",
-      "reason": "up only -3.9% today (needs 2.0%)"
+      "reason": "up only -0.8% today (needs 2.0%)"
     },
     {
       "symbol": "UVIX",
       "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
+      "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
-      "symbol": "BOIL",
+      "symbol": "TXN",
       "verdict": "skip",
-      "reason": "up only -13.4% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "LMT",
+      "symbol": "XLV",
       "verdict": "skip",
       "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "CMCSA",
+      "symbol": "RIVN",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "JACK",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "UNG",
-      "verdict": "skip",
-      "reason": "up only -11.7% today (needs 2.0%)"
+      "reason": "up only -5.4% today (needs 2.0%)"
     },
     {
       "symbol": "GPCR",
       "verdict": "skip",
-      "reason": "up only -4.7% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
     }
   ],
   "bought": [],
