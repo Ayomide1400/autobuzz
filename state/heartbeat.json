@@ -1,38 +1,18 @@
 {
-  "at": "2026-12-28T14:45:13.956Z",
+  "at": "2026-12-28T15:05:16.880Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 0,
-  "slotsLeft": 6,
+  "slotsLeft": 5,
   "evaluated": 29,
-  "qualified": 0,
+  "qualified": 1,
   "actions": [],
   "decisions": [
     {
       "symbol": "USAR",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $6.52)"
-    },
-    {
-      "symbol": "DIS",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NCLH",
-      "verdict": "skip",
-      "reason": "up only -5.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIDU",
-      "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
+      "verdict": "bought",
+      "reason": "Trending, up 7.6% today, volume 2.2x normal, above VWAP. 617 sh ≈ $4,044, stop $5.77 (risk ≈ $485)"
     },
     {
       "symbol": "DIA",
@@ -40,52 +20,74 @@
       "reason": "up only -0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "MU",
+      "symbol": "NCLH",
       "verdict": "skip",
-      "reason": "up only -3.6% today (needs 2.0%)"
+      "reason": "up only -4.1% today (needs 2.0%)"
     },
     {
-      "symbol": "CRSP",
+      "symbol": "BIDU",
       "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LMT",
-      "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
       "symbol": "MP",
       "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
+      "reason": "up only 0.5% today (needs 2.0%)"
     },
     {
-      "symbol": "ALM",
+      "symbol": "DIS",
       "verdict": "skip",
-      "reason": "up only -2.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KTOS",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAOI",
-      "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SLS",
-      "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "SPY",
       "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LMT",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ALM",
+      "verdict": "skip",
+      "reason": "up only -1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SOXX",
+      "verdict": "skip",
+      "reason": "up only -0.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CMCSA",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KOLD",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $30.19)"
+    },
+    {
+      "symbol": "RGNX",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SLS",
+      "verdict": "skip",
+      "reason": "up only -4.2% today (needs 2.0%)"
     }
   ],
-  "bought": [],
+  "bought": [
+    "USAR"
+  ],
   "sold": [],
   "errors": []
 }
