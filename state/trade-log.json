@@ -6110,6 +6110,24 @@
       "reason": "Trending, up 6.0% today, volume 2.2x normal, above VWAP",
       "timestamp": "2026-12-28T15:20:15.466Z",
       "orderId": "8cd5e403-1869-4309-bef9-6aede9f18e35"
+    },
+    {
+      "id": "buy-1798474218320-MP-617868",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "MP",
+      "qty": 101,
+      "price": 42.55,
+      "priceEstimated": true,
+      "notional": 4297.55,
+      "stopPrice": 37.78,
+      "riskPerShare": 4.7732,
+      "atr": 3.1821,
+      "relVolume": 3.11,
+      "sector": "Metals & Mining",
+      "reason": "Trending, up 2.3% today, volume 3.1x normal, above VWAP",
+      "timestamp": "2026-12-28T16:10:18.320Z",
+      "orderId": "9643416c-0264-4939-a470-a188adc66917"
     }
   ]
 }
