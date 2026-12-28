@@ -1,88 +1,88 @@
 {
-  "at": "2026-12-28T19:25:08.812Z",
+  "at": "2026-12-28T19:55:08.799Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 2,
   "slotsLeft": 4,
-  "evaluated": 25,
+  "evaluated": 27,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
       "symbol": "MCD",
       "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only 0.7% today (needs 2.0%)"
     },
     {
       "symbol": "ANET",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIS",
-      "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only -0.0% today (needs 2.0%)"
     },
     {
       "symbol": "UNG",
       "verdict": "skip",
-      "reason": "up only -11.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DFTX",
-      "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
+      "reason": "up only -11.8% today (needs 2.0%)"
     },
     {
       "symbol": "BOIL",
       "verdict": "skip",
-      "reason": "up only -12.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "V",
-      "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AMAT",
-      "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BUG",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DRAM",
-      "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GPCR",
-      "verdict": "skip",
-      "reason": "up only -2.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MA",
-      "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNAP",
-      "verdict": "skip",
-      "reason": "up only -4.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KO",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only -12.0% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
       "verdict": "skip",
       "reason": "up only -0.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BHVN",
+      "verdict": "skip",
+      "reason": "up only -3.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GPCR",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DIS",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UVIX",
+      "verdict": "skip",
+      "reason": "up only -6.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PEP",
+      "verdict": "skip",
+      "reason": "up only -0.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "V",
+      "verdict": "skip",
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ZVRA",
+      "verdict": "skip",
+      "reason": "up only -6.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DFTX",
+      "verdict": "skip",
+      "reason": "up only -3.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TSLA",
+      "verdict": "skip",
+      "reason": "up only -2.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CIBR",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
