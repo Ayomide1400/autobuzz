@@ -1,6 +1,93 @@
 {
-  "at": "2026-12-28T14:00:21.513Z",
+  "at": "2026-12-28T14:30:26.832Z",
   "trigger": "scheduler",
-  "result": "market closed",
-  "nextOpen": "2026-12-28T09:30:00-05:00"
+  "result": "ran",
+  "gates": [
+    "too early: first 15 min after the open are skipped"
+  ],
+  "openPositions": 0,
+  "slotsLeft": 6,
+  "evaluated": 29,
+  "qualified": 3,
+  "actions": [],
+  "decisions": [
+    {
+      "symbol": "MP",
+      "verdict": "blocked",
+      "reason": "Trending, up 6.5% today, volume 11.5x normal, above VWAP. Would buy 101 sh ≈ $4,309, stop $37.89 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "ALM",
+      "verdict": "blocked",
+      "reason": "Trending, up 4.8% today, volume 6.9x normal, above VWAP. Would buy 523 sh ≈ $5,042, stop $8.71 (risk ≈ $486), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "UUUU",
+      "verdict": "blocked",
+      "reason": "Trending, up 9.3% today, volume 5.6x normal, above VWAP. Would buy 653 sh ≈ $4,653, stop $6.38 (risk ≈ $486), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "USAR",
+      "verdict": "skip",
+      "reason": "already up 17.8% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $158.81)"
+    },
+    {
+      "symbol": "AAOI",
+      "verdict": "skip",
+      "reason": "up only -4.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DIS",
+      "verdict": "skip",
+      "reason": "up only 0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LMT",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CRSP",
+      "verdict": "skip",
+      "reason": "up only 0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BIDU",
+      "verdict": "skip",
+      "reason": "up only -2.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NCLH",
+      "verdict": "skip",
+      "reason": "up only -2.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RGNX",
+      "verdict": "skip",
+      "reason": "up only 1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SNDK",
+      "verdict": "skip",
+      "reason": "up only -3.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SMCI",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MU",
+      "verdict": "skip",
+      "reason": "up only -5.4% today (needs 2.0%)"
+    }
+  ],
+  "bought": [],
+  "sold": [],
+  "errors": []
 }
