@@ -6128,6 +6128,19 @@
       "reason": "Trending, up 2.3% today, volume 3.1x normal, above VWAP",
       "timestamp": "2026-12-28T16:10:18.320Z",
       "orderId": "9643416c-0264-4939-a470-a188adc66917"
+    },
+    {
+      "id": "sell-1798479915997-UUUU-773318",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "UUUU",
+      "qty": 652,
+      "price": 7.11,
+      "realizedPl": -78.24,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-28T17:45:15.997Z",
+      "orderId": "40066e1c-7a42-46ca-afdf-cc287ecb6ece",
+      "matchedBuyId": "buy-1798471215466-UUUU-70307"
     }
   ]
 }
