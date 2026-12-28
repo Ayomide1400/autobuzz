@@ -6076,6 +6076,23 @@
       "timestamp": "2026-12-24T14:34:22.516002Z",
       "orderId": "fa612b6b-0150-4a22-bc17-2a20cb22a336",
       "matchedBuyId": "buy-1798037711550-ALM-880513"
+    },
+    {
+      "id": "buy-1798470315240-USAR-757149",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "USAR",
+      "qty": 617,
+      "price": 6.59,
+      "notional": 4066.03,
+      "stopPrice": 5.77,
+      "riskPerShare": 0.8216,
+      "atr": 0.7454,
+      "relVolume": 2.16,
+      "sector": "Metals & Mining",
+      "reason": "Trending, up 7.6% today, volume 2.2x normal, above VWAP",
+      "timestamp": "2026-12-28T15:05:15.240Z",
+      "orderId": "d18ba669-ec59-47dc-855d-1ab1cfcdf2cf"
     }
   ]
 }
