@@ -1,65 +1,63 @@
 {
-  "at": "2026-12-29T16:35:13.766Z",
+  "at": "2026-12-29T17:10:11.326Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 2,
+  "openPositions": 3,
   "slotsLeft": 3,
-  "evaluated": 26,
-  "qualified": 1,
-  "actions": [
-    {
-      "symbol": "USAR",
-      "action": "closed",
-      "reason": "Trailing stop hit (locked in gains)",
-      "realizedPl": 139.05
-    }
-  ],
+  "evaluated": 24,
+  "qualified": 0,
+  "actions": [],
   "decisions": [
-    {
-      "symbol": "BUG",
-      "verdict": "bought",
-      "reason": "Trending, up 2.3% today, volume 2.6x normal, above VWAP. 151 sh ≈ $9,513, stop $59.80 (risk ≈ $484)"
-    },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.50)"
+      "reason": "trading below today's average price (VWAP $7.45)"
     },
     {
       "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "up only -5.8% today (needs 2.0%)"
     },
     {
-      "symbol": "ALOY",
+      "symbol": "GLD",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.84)"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
       "symbol": "BIDU",
       "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
+      "reason": "up only -1.9% today (needs 2.0%)"
     },
     {
-      "symbol": "PLTR",
+      "symbol": "STRL",
       "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only -2.5% today (needs 2.0%)"
     },
     {
-      "symbol": "BCRX",
+      "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
+      "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
-      "symbol": "NLST",
+      "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $6.58)"
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DIA",
+      "verdict": "skip",
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TTD",
+      "verdict": "skip",
+      "reason": "up only -3.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RDDT",
+      "verdict": "skip",
+      "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
       "symbol": "BABA",
@@ -67,34 +65,27 @@
       "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "ONDS",
-      "verdict": "skip",
-      "reason": "already traded today"
-    },
-    {
       "symbol": "GOOG",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -1.4% today (needs 2.0%)"
+      "reason": "up only 0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "SKHY",
+      "symbol": "RDW",
       "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
+      "reason": "up only 0.8% today (needs 2.0%)"
     },
     {
-      "symbol": "ANET",
+      "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only -3.2% today (needs 2.0%)"
     }
   ],
-  "bought": [
-    "BUG"
-  ],
+  "bought": [],
   "sold": [],
   "errors": []
 }
