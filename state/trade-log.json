@@ -6155,6 +6155,24 @@
       "timestamp": "2026-12-29T14:40:15.019Z",
       "orderId": "d890a0c2-ba90-4003-854b-3b61be02dbc2",
       "matchedBuyId": "buy-1798470315240-USAR-757149"
+    },
+    {
+      "id": "buy-1798555514611-IONQ-179652",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "IONQ",
+      "qty": 128,
+      "price": 33.47,
+      "priceEstimated": true,
+      "notional": 4284.16,
+      "stopPrice": 29.66,
+      "riskPerShare": 3.8116,
+      "atr": 2.5411,
+      "relVolume": 2.14,
+      "sector": "Semiconductors",
+      "reason": "Trending, up 13.3% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-29T14:45:14.611Z",
+      "orderId": "fbe3f601-9003-4972-a26a-9a85b2e68aa5"
     }
   ]
 }
