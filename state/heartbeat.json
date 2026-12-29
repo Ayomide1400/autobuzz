@@ -1,38 +1,40 @@
 {
-  "at": "2026-12-29T16:20:10.785Z",
+  "at": "2026-12-29T16:25:12.837Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 4,
-  "slotsLeft": 2,
-  "evaluated": 23,
+  "openPositions": 3,
+  "slotsLeft": 3,
+  "evaluated": 25,
   "qualified": 0,
-  "actions": [],
+  "actions": [
+    {
+      "symbol": "ONDS",
+      "action": "sell all",
+      "qty": 858,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
-    {
-      "symbol": "SPCX",
-      "verdict": "skip",
-      "reason": "up only 1.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ALOY",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.87)"
-    },
     {
       "symbol": "UUUU",
       "verdict": "skip",
       "reason": "up only -5.0% today (needs 2.0%)"
     },
     {
+      "symbol": "ALOY",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $5.85)"
+    },
+    {
       "symbol": "BCRX",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -0.8% today (needs 2.0%)"
     },
     {
       "symbol": "NLST",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $6.59)"
+      "reason": "trading below today's average price (VWAP $6.58)"
     },
     {
       "symbol": "ANT",
@@ -40,19 +42,24 @@
       "reason": "up only 1.4% today (needs 2.0%)"
     },
     {
+      "symbol": "PLTR",
+      "verdict": "skip",
+      "reason": "up only 0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SOFI",
+      "verdict": "skip",
+      "reason": "up only -1.7% today (needs 2.0%)"
+    },
+    {
       "symbol": "ET",
       "verdict": "skip",
       "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "PLTR",
+      "symbol": "BABA",
       "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SOFI",
-      "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
+      "reason": "up only -1.5% today (needs 2.0%)"
     },
     {
       "symbol": "GOOG",
@@ -60,32 +67,34 @@
       "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "ANET",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RDDT",
-      "verdict": "skip",
-      "reason": "up only -3.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLAY",
-      "verdict": "skip",
-      "reason": "up only 1.1% today (needs 2.0%)"
-    },
-    {
       "symbol": "XPEV",
       "verdict": "skip",
       "reason": "trading below today's average price (VWAP $9.54)"
     },
     {
-      "symbol": "TLT",
+      "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -2.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANET",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GDXU",
+      "verdict": "skip",
+      "reason": "up only -4.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GOOGL",
+      "verdict": "skip",
+      "reason": "up only -1.3% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "ONDS"
+  ],
   "errors": []
 }
