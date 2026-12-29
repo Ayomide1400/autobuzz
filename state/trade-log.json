@@ -6237,6 +6237,19 @@
       "timestamp": "2026-12-29T15:35:09.809Z",
       "orderId": "ce237edd-3aed-4249-84ad-54475454be77",
       "matchedBuyId": "buy-1798557316328-QBTS-659436"
+    },
+    {
+      "id": "sell-1798559114117-MP-703109",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "MP",
+      "qty": 101,
+      "price": 43.729109,
+      "realizedPl": 119.09,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-29T15:45:14.117Z",
+      "orderId": "d624363a-4aaf-4f38-ac0d-657e91af73c6",
+      "matchedBuyId": "buy-1798474218320-MP-617868"
     }
   ]
 }
