@@ -6263,6 +6263,19 @@
       "timestamp": "2026-12-29T16:25:11.373Z",
       "orderId": "68939b59-b268-45d9-b3b5-28ad6f0cef46",
       "matchedBuyId": "buy-1798558218246-ONDS-717759"
+    },
+    {
+      "id": "sell-1798562108782-USAR-801550",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "USAR",
+      "qty": 309,
+      "price": 7.04,
+      "realizedPl": 139.05,
+      "reason": "Trailing stop hit (locked in gains)",
+      "timestamp": "2026-12-29T16:30:22.756492Z",
+      "orderId": "f4d575d4-ae90-432d-9e47-29599637a268",
+      "matchedBuyId": "buy-1798470315240-USAR-757149"
     }
   ]
 }
