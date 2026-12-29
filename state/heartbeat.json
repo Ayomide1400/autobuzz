@@ -1,23 +1,25 @@
 {
-  "at": "2026-12-29T15:30:19.854Z",
+  "at": "2026-12-29T15:35:11.940Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
   "openPositions": 5,
-  "slotsLeft": 0,
-  "evaluated": 25,
-  "qualified": 1,
-  "actions": [],
-  "decisions": [
+  "slotsLeft": 1,
+  "evaluated": 24,
+  "qualified": 0,
+  "actions": [
     {
-      "symbol": "ONDS",
-      "verdict": "bought",
-      "reason": "Trending, up 5.7% today, volume 2.3x normal, above VWAP. 858 sh ≈ $4,479, stop $4.65 (risk ≈ $489)"
-    },
+      "symbol": "QBTS",
+      "action": "sell all",
+      "qty": 436,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
+  "decisions": [
     {
       "symbol": "ALOY",
       "verdict": "skip",
-      "reason": "already up 16.5% today, too late to chase (max 15%)"
+      "reason": "already up 16.8% today, too late to chase (max 15%)"
     },
     {
       "symbol": "IBM",
@@ -27,12 +29,12 @@
     {
       "symbol": "CVX",
       "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "up only 0.9% today (needs 2.0%)"
     },
     {
       "symbol": "STRL",
       "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
+      "reason": "up only -2.1% today (needs 2.0%)"
     },
     {
       "symbol": "ET",
@@ -42,32 +44,17 @@
     {
       "symbol": "BROS",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "UUUU",
-      "verdict": "skip",
-      "reason": "up only -3.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "VOYG",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $23.49)"
+      "reason": "up only -1.4% today (needs 2.0%)"
     },
     {
       "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
+      "reason": "up only 1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "PGY",
+      "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MTN",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "up only -3.2% today (needs 2.0%)"
     },
     {
       "symbol": "GPCR",
@@ -75,19 +62,39 @@
       "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
+      "symbol": "PGY",
+      "verdict": "skip",
+      "reason": "up only -2.4% today (needs 2.0%)"
+    },
+    {
       "symbol": "FECCF",
       "verdict": "skip",
       "reason": "no price data"
     },
     {
-      "symbol": "IREN",
+      "symbol": "IWM",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $14.70)"
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TLT",
+      "verdict": "skip",
+      "reason": "up only -0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MTN",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DRTS",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
     }
   ],
-  "bought": [
-    "ONDS"
+  "bought": [],
+  "sold": [
+    "QBTS"
   ],
-  "sold": [],
   "errors": []
 }
