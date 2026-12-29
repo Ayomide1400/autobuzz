@@ -1,13 +1,20 @@
 {
-  "at": "2026-12-29T17:10:11.326Z",
+  "at": "2026-12-29T17:15:15.051Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 3,
-  "slotsLeft": 3,
-  "evaluated": 24,
+  "openPositions": 2,
+  "slotsLeft": 4,
+  "evaluated": 25,
   "qualified": 0,
-  "actions": [],
+  "actions": [
+    {
+      "symbol": "RGTI",
+      "action": "sell all",
+      "qty": 364,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
     {
       "symbol": "USAR",
@@ -17,12 +24,7 @@
     {
       "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only -5.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GLD",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
+      "reason": "up only -5.2% today (needs 2.0%)"
     },
     {
       "symbol": "BIDU",
@@ -30,19 +32,14 @@
       "reason": "up only -1.9% today (needs 2.0%)"
     },
     {
-      "symbol": "STRL",
+      "symbol": "GLD",
       "verdict": "skip",
-      "reason": "up only -2.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PENG",
-      "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
+      "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -3.3% today (needs 2.0%)"
+      "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
       "symbol": "DIA",
@@ -50,9 +47,39 @@
       "reason": "up only -0.1% today (needs 2.0%)"
     },
     {
+      "symbol": "BABA",
+      "verdict": "skip",
+      "reason": "up only -1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "STRL",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MU",
+      "verdict": "skip",
+      "reason": "up only -3.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ALOY",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $5.81)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only 0.9% today (needs 2.0%)"
+    },
+    {
       "symbol": "TTD",
       "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
+      "reason": "up only -3.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "RDW",
+      "verdict": "skip",
+      "reason": "up only 1.1% today (needs 2.0%)"
     },
     {
       "symbol": "RDDT",
@@ -60,32 +87,14 @@
       "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
-      "symbol": "BABA",
+      "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GOOG",
-      "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only 0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RDW",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MU",
-      "verdict": "skip",
-      "reason": "up only -3.2% today (needs 2.0%)"
+      "reason": "up only -2.8% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "RGTI"
+  ],
   "errors": []
 }
