@@ -6141,6 +6141,20 @@
       "timestamp": "2026-12-28T17:45:15.997Z",
       "orderId": "40066e1c-7a42-46ca-afdf-cc287ecb6ece",
       "matchedBuyId": "buy-1798471215466-UUUU-70307"
+    },
+    {
+      "id": "sell-1798555215019-USAR-598315",
+      "kind": "sell",
+      "partial": true,
+      "strategy": "v2",
+      "symbol": "USAR",
+      "qty": 308,
+      "price": 7.45,
+      "realizedPl": 264.88,
+      "reason": "Reached +1R: sold half, trailing the rest",
+      "timestamp": "2026-12-29T14:40:15.019Z",
+      "orderId": "d890a0c2-ba90-4003-854b-3b61be02dbc2",
+      "matchedBuyId": "buy-1798470315240-USAR-757149"
     }
   ]
 }
