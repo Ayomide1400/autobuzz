@@ -1,35 +1,32 @@
 {
-  "at": "2026-12-29T20:35:07.298Z",
+  "at": "2026-12-29T20:45:13.334Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
     "too late: no new buys in the last 30 min"
   ],
-  "openPositions": 1,
-  "slotsLeft": 5,
-  "evaluated": 25,
+  "openPositions": 0,
+  "slotsLeft": 6,
+  "evaluated": 28,
   "qualified": 0,
-  "actions": [],
+  "actions": [
+    {
+      "symbol": "IONQ",
+      "action": "sell all",
+      "qty": 128,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
     {
       "symbol": "RDDT",
       "verdict": "skip",
-      "reason": "up only -4.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "USAR",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.32)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
       "symbol": "SMH",
       "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
+      "reason": "up only -1.8% today (needs 2.0%)"
     },
     {
       "symbol": "BIDU",
@@ -37,14 +34,24 @@
       "reason": "up only -2.5% today (needs 2.0%)"
     },
     {
-      "symbol": "MU",
+      "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only -2.3% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -3.5% today (needs 2.0%)"
+      "reason": "up only -3.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "MU",
+      "verdict": "skip",
+      "reason": "up only -4.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AEHR",
+      "verdict": "skip",
+      "reason": "up only -6.6% today (needs 2.0%)"
     },
     {
       "symbol": "PRAX",
@@ -52,42 +59,44 @@
       "reason": "up only -2.4% today (needs 2.0%)"
     },
     {
-      "symbol": "AEHR",
+      "symbol": "APPS",
       "verdict": "skip",
-      "reason": "up only -6.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GLW",
-      "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
+      "reason": "up only -3.7% today (needs 2.0%)"
     },
     {
       "symbol": "ET",
       "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GLW",
+      "verdict": "skip",
+      "reason": "up only -1.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GOOG",
+      "verdict": "skip",
+      "reason": "up only -1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NVTS",
+      "verdict": "skip",
+      "reason": "up only -1.4% today (needs 2.0%)"
     },
     {
       "symbol": "JEPQ",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "DRAM",
+      "symbol": "STRL",
       "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "KTOS",
-      "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BSX",
-      "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
+      "reason": "up only -2.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
   "sold": [],
-  "errors": []
+  "errors": [
+    "close IONQ: Alpaca DELETE /v2/positions/IONQ failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"128\",\"held_for_orders\":\"128\",\"message\":\"insufficient qty available for order (requested: 128, available: 0)\",\"symbol\":\"IONQ\"}"
+  ]
 }
