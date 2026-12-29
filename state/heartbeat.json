@@ -1,47 +1,67 @@
 {
-  "at": "2026-12-29T14:35:11.129Z",
+  "at": "2026-12-29T14:40:16.489Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
     "too early: first 15 min after the open are skipped"
   ],
-  "openPositions": 1,
-  "slotsLeft": 5,
+  "openPositions": 2,
+  "slotsLeft": 4,
   "evaluated": 27,
   "qualified": 0,
   "actions": [
     {
       "symbol": "MP",
-      "action": "sell all",
-      "qty": 101,
-      "reason": "Lost momentum: off the trending list and below VWAP"
+      "action": "add stop",
+      "reason": "No exit order was resting"
+    },
+    {
+      "symbol": "USAR",
+      "action": "sell half",
+      "qty": 308,
+      "reason": "Reached +1R: sold half, trailing the rest"
     }
   ],
   "decisions": [
     {
-      "symbol": "XPEV",
+      "symbol": "IONQ",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $9.68)"
+      "reason": "trading below today's average price (VWAP $33.12)"
     },
     {
-      "symbol": "MTN",
+      "symbol": "RGTI",
       "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BUG",
-      "verdict": "skip",
-      "reason": "up only 0.8% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $11.01)"
     },
     {
       "symbol": "ALOY",
       "verdict": "skip",
-      "reason": "already up 16.2% today, too late to chase (max 15%)"
+      "reason": "already up 15.6% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "IREN",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $14.92)"
+    },
+    {
+      "symbol": "MTN",
+      "verdict": "skip",
+      "reason": "up only -1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XPEV",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $9.66)"
+    },
+    {
+      "symbol": "BUG",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
     },
     {
       "symbol": "INTC",
       "verdict": "skip",
-      "reason": "up only -0.7% today (needs 2.0%)"
+      "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
       "symbol": "RGNX",
@@ -49,54 +69,37 @@
       "reason": "up only -0.9% today (needs 2.0%)"
     },
     {
+      "symbol": "LSCC",
+      "verdict": "skip",
+      "reason": "up only -1.6% today (needs 2.0%)"
+    },
+    {
       "symbol": "NLST",
       "verdict": "skip",
       "reason": "trading below today's average price (VWAP $6.40)"
     },
     {
-      "symbol": "LSCC",
+      "symbol": "UEC",
       "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
+      "reason": "up only -0.2% today (needs 2.0%)"
     },
     {
       "symbol": "BOIL",
       "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QBTS",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $9.19)"
     },
     {
       "symbol": "CHTR",
       "verdict": "skip",
       "reason": "up only -0.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "EBS",
-      "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SNDK",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SBUX",
-      "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BHVN",
-      "verdict": "skip",
-      "reason": "up only 1.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DJIA",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
     }
   ],
   "bought": [],
   "sold": [],
-  "errors": [
-    "close MP: Alpaca DELETE /v2/positions/MP failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"101\",\"held_for_orders\":\"101\",\"message\":\"insufficient qty available for order (requested: 101, available: 0)\",\"symbol\":\"MP\"}"
-  ]
+  "errors": []
 }
