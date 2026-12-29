@@ -6306,6 +6306,20 @@
       "timestamp": "2026-12-29T17:15:13.369Z",
       "orderId": "fc8585a1-a507-4af2-87c7-223c0bf23c81",
       "matchedBuyId": "buy-1798557313264-RGTI-495351"
+    },
+    {
+      "id": "sell-1798571414260-BUG-688593",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "BUG",
+      "qty": 151,
+      "price": 62.68,
+      "priceEstimated": true,
+      "realizedPl": -54.36,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-29T19:10:14.260Z",
+      "orderId": "ffb45057-9015-4ced-bf95-a098fc5b612e",
+      "matchedBuyId": "buy-1798562111829-BUG-767719"
     }
   ]
 }
