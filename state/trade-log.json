@@ -6224,6 +6224,19 @@
       "reason": "Trending, up 5.7% today, volume 2.3x normal, above VWAP",
       "timestamp": "2026-12-29T15:30:18.246Z",
       "orderId": "424a81be-c8c3-4345-bc89-5b65d043aba3"
+    },
+    {
+      "id": "sell-1798558509809-QBTS-378650",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "QBTS",
+      "qty": 436,
+      "price": 9.29,
+      "realizedPl": -17.44,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-29T15:35:09.809Z",
+      "orderId": "ce237edd-3aed-4249-84ad-54475454be77",
+      "matchedBuyId": "buy-1798557316328-QBTS-659436"
     }
   ]
 }
