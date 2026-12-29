@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T19:45:09.935Z",
+  "at": "2026-12-29T20:15:11.429Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -12,27 +12,37 @@
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -1.9% today (needs 2.0%)"
+      "reason": "up only -2.6% today (needs 2.0%)"
     },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SPCX",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIDU",
-      "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
+      "reason": "up only -4.5% today (needs 2.0%)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $7.33)"
+    },
+    {
+      "symbol": "RDDT",
+      "verdict": "skip",
+      "reason": "up only -4.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SMH",
+      "verdict": "skip",
+      "reason": "up only -1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BIDU",
+      "verdict": "skip",
+      "reason": "up only -2.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SKHY",
+      "verdict": "skip",
+      "reason": "up only -3.9% today (needs 2.0%)"
     },
     {
       "symbol": "UUP",
@@ -40,19 +50,14 @@
       "reason": "up only 0.4% today (needs 2.0%)"
     },
     {
-      "symbol": "CIFR",
-      "verdict": "skip",
-      "reason": "up only -6.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CVX",
-      "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
-    },
-    {
       "symbol": "PURR",
       "verdict": "skip",
-      "reason": "up only -8.2% today (needs 2.0%)"
+      "reason": "up only -8.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CIFR",
+      "verdict": "skip",
+      "reason": "up only -6.0% today (needs 2.0%)"
     },
     {
       "symbol": "DRAM",
@@ -60,29 +65,24 @@
       "reason": "up only -2.4% today (needs 2.0%)"
     },
     {
+      "symbol": "CVX",
+      "verdict": "skip",
+      "reason": "up only 0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PRAX",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AEHR",
+      "verdict": "skip",
+      "reason": "up only -6.6% today (needs 2.0%)"
+    },
+    {
       "symbol": "APPS",
       "verdict": "skip",
-      "reason": "up only -3.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "INOD",
-      "verdict": "skip",
       "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RKLB",
-      "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RDDT",
-      "verdict": "skip",
-      "reason": "up only -4.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CDNL",
-      "verdict": "skip",
-      "reason": "up only -5.7% today (needs 2.0%)"
     }
   ],
   "bought": [],
