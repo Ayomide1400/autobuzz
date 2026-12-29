@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T18:20:10.948Z",
+  "at": "2026-12-29T18:55:07.007Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
@@ -12,67 +12,27 @@
     {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SKHY",
-      "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BIDU",
-      "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.40)"
-    },
-    {
-      "symbol": "SPCX",
-      "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
+      "reason": "up only 1.7% today (needs 2.0%)"
     },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -3.6% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
     },
     {
-      "symbol": "UPST",
+      "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only -4.9% today (needs 2.0%)"
+      "reason": "up only 1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "PENG",
+      "symbol": "BIDU",
       "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TLT",
-      "verdict": "skip",
-      "reason": "up only -0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SOFI",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DJIA",
-      "verdict": "skip",
-      "reason": "up only 0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TSM",
-      "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ALOY",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.77)"
+      "reason": "up only -2.5% today (needs 2.0%)"
     },
     {
       "symbol": "RGTI",
@@ -80,9 +40,49 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "MTN",
+      "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -3.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TLT",
+      "verdict": "skip",
+      "reason": "up only -0.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CDNL",
+      "verdict": "skip",
+      "reason": "up only -5.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "EXK",
+      "verdict": "skip",
+      "reason": "up only -2.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GDXU",
+      "verdict": "skip",
+      "reason": "up only -5.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANTZ",
+      "verdict": "skip",
+      "reason": "up only 1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SOFI",
+      "verdict": "skip",
+      "reason": "up only -2.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PURR",
+      "verdict": "skip",
+      "reason": "up only -7.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XPEV",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $9.48)"
     }
   ],
   "bought": [],
