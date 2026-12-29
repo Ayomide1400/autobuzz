@@ -6276,6 +6276,23 @@
       "timestamp": "2026-12-29T16:30:22.756492Z",
       "orderId": "f4d575d4-ae90-432d-9e47-29599637a268",
       "matchedBuyId": "buy-1798470315240-USAR-757149"
+    },
+    {
+      "id": "buy-1798562111829-BUG-767719",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "BUG",
+      "qty": 151,
+      "price": 63.04,
+      "notional": 9519.04,
+      "stopPrice": 59.8,
+      "riskPerShare": 3.2446,
+      "atr": 2.1364,
+      "relVolume": 2.58,
+      "sector": null,
+      "reason": "Trending, up 2.3% today, volume 2.6x normal, above VWAP",
+      "timestamp": "2026-12-29T16:35:11.829Z",
+      "orderId": "a39e6d1d-ffcf-4c1a-9b6f-4505c6196786"
     }
   ]
 }
