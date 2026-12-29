@@ -6173,6 +6173,40 @@
       "reason": "Trending, up 13.3% today, volume 2.1x normal, above VWAP",
       "timestamp": "2026-12-29T14:45:14.611Z",
       "orderId": "fbe3f601-9003-4972-a26a-9a85b2e68aa5"
+    },
+    {
+      "id": "buy-1798557313264-RGTI-495351",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "RGTI",
+      "qty": 364,
+      "price": 11.17,
+      "notional": 4065.88,
+      "stopPrice": 9.83,
+      "riskPerShare": 1.336,
+      "atr": 0.9993,
+      "relVolume": 2.11,
+      "sector": "Semiconductors",
+      "reason": "Trending, up 9.0% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-29T15:15:13.264Z",
+      "orderId": "cc19d52a-27ee-4f0b-b40b-e76e8da31138"
+    },
+    {
+      "id": "buy-1798557316328-QBTS-659436",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "QBTS",
+      "qty": 436,
+      "price": 9.33,
+      "notional": 4067.88,
+      "stopPrice": 8.21,
+      "riskPerShare": 1.1196,
+      "atr": 0.7782,
+      "relVolume": 2.07,
+      "sector": "Technology",
+      "reason": "Trending, up 6.9% today, volume 2.1x normal, above VWAP",
+      "timestamp": "2026-12-29T15:15:16.328Z",
+      "orderId": "75688b02-fa47-4447-a2fe-5b00ca8852bf"
     }
   ]
 }
