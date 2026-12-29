@@ -1,92 +1,93 @@
 {
-  "at": "2026-12-29T14:45:16.005Z",
+  "at": "2026-12-29T15:15:17.800Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 2,
-  "slotsLeft": 3,
-  "evaluated": 28,
-  "qualified": 1,
+  "openPositions": 3,
+  "slotsLeft": 1,
+  "evaluated": 26,
+  "qualified": 2,
   "actions": [],
   "decisions": [
     {
-      "symbol": "IONQ",
+      "symbol": "RGTI",
       "verdict": "bought",
-      "reason": "Trending, up 13.3% today, volume 2.1x normal, above VWAP. 128 sh ≈ $4,284, stop $29.66 (risk ≈ $488)"
+      "reason": "Trending, up 9.0% today, volume 2.1x normal, above VWAP. 364 sh ≈ $4,068, stop $9.83 (risk ≈ $488)"
     },
     {
-      "symbol": "ONDS",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $5.20)"
+      "symbol": "QBTS",
+      "verdict": "bought",
+      "reason": "Trending, up 6.9% today, volume 2.1x normal, above VWAP. 436 sh ≈ $4,068, stop $8.21 (risk ≈ $488)"
     },
     {
-      "symbol": "IREN",
+      "symbol": "ALOY",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $14.91)"
+      "reason": "already up 20.0% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "IBM",
+      "verdict": "skip",
+      "reason": "up only 0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CVX",
+      "verdict": "skip",
+      "reason": "up only 1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "STRL",
+      "verdict": "skip",
+      "reason": "up only -2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ET",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FECCF",
+      "verdict": "skip",
+      "reason": "no price data"
     },
     {
       "symbol": "MTN",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -1.4% today (needs 2.0%)"
     },
     {
-      "symbol": "BUG",
+      "symbol": "BROS",
       "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
+      "reason": "up only -1.3% today (needs 2.0%)"
     },
     {
-      "symbol": "XPEV",
+      "symbol": "BOIL",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $9.64)"
+      "reason": "up only -3.1% today (needs 2.0%)"
     },
     {
-      "symbol": "INTC",
+      "symbol": "IREN",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "UEC",
-      "verdict": "skip",
-      "reason": "up only 0.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NLST",
-      "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "LSCC",
-      "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NTLA",
-      "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "RIVN",
-      "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $14.73)"
     },
     {
       "symbol": "SBUX",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "up only 0.1% today (needs 2.0%)"
     },
     {
-      "symbol": "CHTR",
+      "symbol": "UUUU",
       "verdict": "skip",
-      "reason": "up only -0.2% today (needs 2.0%)"
+      "reason": "up only -2.0% today (needs 2.0%)"
     },
     {
-      "symbol": "VXX",
+      "symbol": "RIVN",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only 0.9% today (needs 2.0%)"
     }
   ],
   "bought": [
-    "IONQ"
+    "RGTI",
+    "QBTS"
   ],
   "sold": [],
   "errors": []
