@@ -6293,6 +6293,19 @@
       "reason": "Trending, up 2.3% today, volume 2.6x normal, above VWAP",
       "timestamp": "2026-12-29T16:35:11.829Z",
       "orderId": "a39e6d1d-ffcf-4c1a-9b6f-4505c6196786"
+    },
+    {
+      "id": "sell-1798564513369-RGTI-949370",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "RGTI",
+      "qty": 364,
+      "price": 10.57,
+      "realizedPl": -218.4,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-29T17:15:13.369Z",
+      "orderId": "fc8585a1-a507-4af2-87c7-223c0bf23c81",
+      "matchedBuyId": "buy-1798557313264-RGTI-495351"
     }
   ]
 }
