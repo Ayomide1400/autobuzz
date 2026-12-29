@@ -6207,6 +6207,23 @@
       "reason": "Trending, up 6.9% today, volume 2.1x normal, above VWAP",
       "timestamp": "2026-12-29T15:15:16.328Z",
       "orderId": "75688b02-fa47-4447-a2fe-5b00ca8852bf"
+    },
+    {
+      "id": "buy-1798558218246-ONDS-717759",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "ONDS",
+      "qty": 858,
+      "price": 5.21,
+      "notional": 4470.18,
+      "stopPrice": 4.65,
+      "riskPerShare": 0.56,
+      "atr": 0.38,
+      "relVolume": 2.33,
+      "sector": "Communications",
+      "reason": "Trending, up 5.7% today, volume 2.3x normal, above VWAP",
+      "timestamp": "2026-12-29T15:30:18.246Z",
+      "orderId": "424a81be-c8c3-4345-bc89-5b65d043aba3"
     }
   ]
 }
