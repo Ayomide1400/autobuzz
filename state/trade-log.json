@@ -6451,6 +6451,19 @@
       "reason": "Trending, up 6.0% today, volume 2.2x normal, above VWAP",
       "timestamp": "2026-12-30T17:10:11.925Z",
       "orderId": "353c706d-29f4-4b73-891e-644082a9cb65"
+    },
+    {
+      "id": "sell-1798652413002-AKAM-673778",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "AKAM",
+      "qty": 74,
+      "price": 128.09,
+      "realizedPl": -119.14,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-30T17:40:13.002Z",
+      "orderId": "2e43c8d3-7f5a-460f-b0f5-6c4932e8eee5",
+      "matchedBuyId": "buy-1798642510424-AKAM-232481"
     }
   ]
 }
