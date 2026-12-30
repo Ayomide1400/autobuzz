@@ -6368,6 +6368,24 @@
       "reason": "Trending, up 6.2% today, volume 2.2x normal, above VWAP",
       "timestamp": "2026-12-30T14:55:10.424Z",
       "orderId": "80c21115-04fc-4a7a-b660-25f6a5572cbb"
+    },
+    {
+      "id": "buy-1798643413345-S-859168",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "S",
+      "qty": 215,
+      "price": 39.62,
+      "priceEstimated": true,
+      "notional": 8518.3,
+      "stopPrice": 37.37,
+      "riskPerShare": 2.25,
+      "atr": 1.5,
+      "relVolume": 2.02,
+      "sector": "Technology",
+      "reason": "Trending, up 8.4% today, volume 2.0x normal, above VWAP",
+      "timestamp": "2026-12-30T15:10:13.345Z",
+      "orderId": "f1565a4e-3f27-40af-8e97-2ba2318a744f"
     }
   ]
 }
