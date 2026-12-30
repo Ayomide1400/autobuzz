@@ -1,91 +1,100 @@
 {
-  "at": "2026-12-30T18:20:09.847Z",
+  "at": "2026-12-30T18:50:15.270Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 3,
-  "slotsLeft": 3,
-  "evaluated": 26,
+  "openPositions": 2,
+  "slotsLeft": 4,
+  "evaluated": 27,
   "qualified": 0,
-  "actions": [],
-  "decisions": [
+  "actions": [
     {
-      "symbol": "ASTS",
-      "verdict": "skip",
-      "reason": "up only -7.6% today (needs 2.0%)"
-    },
+      "symbol": "BUG",
+      "action": "sell all",
+      "qty": 146,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
+  "decisions": [
     {
       "symbol": "SPCX",
       "verdict": "skip",
-      "reason": "up only -2.8% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
     },
     {
       "symbol": "JLHL",
       "verdict": "skip",
-      "reason": "already up 69.7% today, too late to chase (max 15%)"
+      "reason": "already up 63.2% today, too late to chase (max 15%)"
     },
     {
-      "symbol": "MU",
+      "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
+      "reason": "up only -8.0% today (needs 2.0%)"
     },
     {
       "symbol": "OKTA",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $260.60)"
+      "reason": "trading below today's average price (VWAP $260.61)"
     },
     {
-      "symbol": "QXO",
+      "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -5.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SES",
-      "verdict": "skip",
-      "reason": "up only -16.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PANW",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $531.40)"
+      "reason": "up only -2.0% today (needs 2.0%)"
     },
     {
       "symbol": "SHAZ",
       "verdict": "skip",
-      "reason": "up only -4.4% today (needs 2.0%)"
+      "reason": "up only -4.7% today (needs 2.0%)"
     },
     {
-      "symbol": "DIA",
+      "symbol": "IWM",
+      "verdict": "skip",
+      "reason": "up only -1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QXO",
+      "verdict": "skip",
+      "reason": "up only -5.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PLTR",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GPCR",
+      "verdict": "skip",
+      "reason": "up only -3.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QQQ",
       "verdict": "skip",
       "reason": "up only -0.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SLV",
-      "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PDD",
-      "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "NVTS",
-      "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
       "symbol": "SPY",
       "verdict": "skip",
       "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "META",
+      "verdict": "skip",
+      "reason": "up only -2.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "NLST",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $6.73)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only 0.7% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
+  "sold": [
+    "BUG"
+  ],
   "errors": []
 }
