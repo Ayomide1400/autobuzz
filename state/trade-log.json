@@ -6351,6 +6351,23 @@
       "reason": "Trending, up 5.3% today, volume 2.5x normal, above VWAP",
       "timestamp": "2026-12-30T14:50:14.098Z",
       "orderId": "5ae22649-a987-4fbe-bd85-a6d0aaaa0074"
+    },
+    {
+      "id": "buy-1798642510424-AKAM-232481",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "AKAM",
+      "qty": 74,
+      "price": 129.7,
+      "notional": 9597.8,
+      "stopPrice": 123.08,
+      "riskPerShare": 6.6241,
+      "atr": 4.3461,
+      "relVolume": 2.19,
+      "sector": "Technology",
+      "reason": "Trending, up 6.2% today, volume 2.2x normal, above VWAP",
+      "timestamp": "2026-12-30T14:55:10.424Z",
+      "orderId": "80c21115-04fc-4a7a-b660-25f6a5572cbb"
     }
   ]
 }
