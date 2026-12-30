@@ -6420,6 +6420,20 @@
       "reason": "Trending, up 5.0% today, volume 2.0x normal, above VWAP",
       "timestamp": "2026-12-30T15:25:09.500Z",
       "orderId": "77b8a2a3-6058-4442-b510-8d2944d70acd"
+    },
+    {
+      "id": "sell-1798645214188-SNAP-785104",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "SNAP",
+      "qty": 1330,
+      "price": 5.7599,
+      "priceEstimated": true,
+      "realizedPl": -119.83,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-30T15:40:14.188Z",
+      "orderId": "f988c61e-0d47-43db-b017-953ed91702ae",
+      "matchedBuyId": "buy-1798644309500-SNAP-347300"
     }
   ]
 }
