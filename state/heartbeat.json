@@ -1,90 +1,88 @@
 {
-  "at": "2026-12-30T14:30:40.739Z",
+  "at": "2026-12-30T14:45:10.505Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "too early: first 15 min after the open are skipped"
-  ],
+  "gates": [],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 28,
-  "qualified": 8,
+  "evaluated": 26,
+  "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "BUG",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.0% today, volume 9.1x normal, above VWAP. Would buy 150 sh ≈ $9,695, stop $61.63 (risk ≈ $450), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "HACK",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.8% today, volume 6.5x normal, above VWAP. Would buy 60 sh ≈ $9,559, stop $152.91 (risk ≈ $384), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "blocked",
-      "reason": "Trending, up 5.6% today, volume 6.0x normal, above VWAP. Would buy 481 sh ≈ $6,633, stop $12.78 (risk ≈ $485), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "IREN",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.9% today, volume 5.3x normal, above VWAP. Would buy 281 sh ≈ $4,039, stop $12.65 (risk ≈ $485), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "CIBR",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.0% today, volume 4.3x normal, above VWAP. Would buy 79 sh ≈ $9,687, stop $117.84 (risk ≈ $378), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "CRWD",
-      "verdict": "blocked",
-      "reason": "Trending, up 4.5% today, volume 3.4x normal, above VWAP. Would buy 30 sh ≈ $8,130, stop $255.01 (risk ≈ $479), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "PANW",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.9% today, volume 2.6x normal, above VWAP. Would buy 16 sh ≈ $8,312, stop $490.44 (risk ≈ $465), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "SHAZ",
-      "verdict": "blocked",
-      "reason": "Trending, up 3.7% today, volume 2.6x normal, above VWAP. Would buy 123 sh ≈ $4,027, stop $28.81 (risk ≈ $483), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only 1.4% today (needs 2.0%)"
-    },
-    {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $7.31)"
+      "reason": "up only -6.5% today (needs 2.0%)"
     },
     {
       "symbol": "JLHL",
       "verdict": "skip",
-      "reason": "already up 50.0% today, too late to chase (max 15%)"
+      "reason": "already up 18.3% today, too late to chase (max 15%)"
     },
     {
-      "symbol": "DECK",
+      "symbol": "IREN",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "SKHY",
+      "symbol": "SHAZ",
       "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "XLE",
-      "verdict": "skip",
-      "reason": "up only 1.0% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $31.55)"
     },
     {
       "symbol": "LU",
       "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only -3.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BHVN",
+      "verdict": "skip",
+      "reason": "up only -1.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CEG",
+      "verdict": "skip",
+      "reason": "up only -0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "XLE",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SKHY",
+      "verdict": "skip",
+      "reason": "up only 0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "WULF",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UVIX",
+      "verdict": "skip",
+      "reason": "up only -0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UPST",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CHTR",
+      "verdict": "skip",
+      "reason": "up only -0.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "GLD",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BOIL",
+      "verdict": "skip",
+      "reason": "up only -1.4% today (needs 2.0%)"
     }
   ],
   "bought": [],
