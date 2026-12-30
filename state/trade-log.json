@@ -6477,6 +6477,19 @@
       "timestamp": "2026-12-30T17:45:12.913Z",
       "orderId": "53423538-f16c-4479-95b5-6f711ee13d1f",
       "matchedBuyId": "buy-1798644011713-CIBR-365076"
+    },
+    {
+      "id": "sell-1798656613432-BUG-466382",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "BUG",
+      "qty": 146,
+      "price": 66.187945,
+      "realizedPl": -17.09,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-30T18:50:13.432Z",
+      "orderId": "4ca0d564-8ff0-44e0-b1fe-8eff4779b5d5",
+      "matchedBuyId": "buy-1798642214098-BUG-715972"
     }
   ]
 }
