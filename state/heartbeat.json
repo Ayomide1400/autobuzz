@@ -1,33 +1,38 @@
 {
-  "at": "2026-12-30T15:20:13.775Z",
+  "at": "2026-12-30T15:25:10.908Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 3,
-  "slotsLeft": 2,
+  "openPositions": 4,
+  "slotsLeft": 1,
   "evaluated": 23,
   "qualified": 1,
   "actions": [],
   "decisions": [
     {
-      "symbol": "CIBR",
+      "symbol": "SNAP",
       "verdict": "bought",
-      "reason": "Trending, up 4.2% today, volume 2.6x normal, above VWAP. 77 sh ≈ $9,682, stop $120.96 (risk ≈ $368)"
+      "reason": "Trending, up 5.0% today, volume 2.0x normal, above VWAP. 1330 sh ≈ $7,787, stop $5.49 (risk ≈ $486)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -7.4% today (needs 2.0%)"
+      "reason": "up only -7.1% today (needs 2.0%)"
     },
     {
       "symbol": "JLHL",
       "verdict": "skip",
-      "reason": "already up 26.0% today, too late to chase (max 15%)"
+      "reason": "already up 29.8% today, too late to chase (max 15%)"
     },
     {
       "symbol": "WULF",
       "verdict": "skip",
-      "reason": "up only -5.6% today (needs 2.0%)"
+      "reason": "up only -5.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SHAZ",
+      "verdict": "skip",
+      "reason": "up only -1.4% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
@@ -35,34 +40,39 @@
       "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "SHAZ",
+      "symbol": "MRNA",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $260.83)"
     },
     {
       "symbol": "BIDU",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
       "symbol": "LU",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
+      "reason": "up only -5.6% today (needs 2.0%)"
     },
     {
-      "symbol": "CEG",
+      "symbol": "SMH",
       "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DRAM",
-      "verdict": "skip",
-      "reason": "up only -2.0% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
       "symbol": "SES",
       "verdict": "skip",
-      "reason": "up only -21.7% today (needs 2.0%)"
+      "reason": "up only -22.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANET",
+      "verdict": "skip",
+      "reason": "up only 2.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DRAM",
+      "verdict": "skip",
+      "reason": "up only -1.9% today (needs 2.0%)"
     },
     {
       "symbol": "IWM",
@@ -70,23 +80,13 @@
       "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
-      "symbol": "CRWD",
+      "symbol": "CEG",
       "verdict": "skip",
-      "reason": "volume only 1.9x normal (needs 2x)"
-    },
-    {
-      "symbol": "PANW",
-      "verdict": "skip",
-      "reason": "volume only 1.0x normal (needs 2x)"
-    },
-    {
-      "symbol": "NET",
-      "verdict": "skip",
-      "reason": "volume only 1.3x normal (needs 2x)"
+      "reason": "up only -2.0% today (needs 2.0%)"
     }
   ],
   "bought": [
-    "CIBR"
+    "SNAP"
   ],
   "sold": [],
   "errors": []
