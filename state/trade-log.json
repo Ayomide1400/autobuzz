@@ -6434,6 +6434,23 @@
       "timestamp": "2026-12-30T15:40:14.188Z",
       "orderId": "f988c61e-0d47-43db-b017-953ed91702ae",
       "matchedBuyId": "buy-1798644309500-SNAP-347300"
+    },
+    {
+      "id": "buy-1798650611925-IONQ-989505",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "IONQ",
+      "qty": 121,
+      "price": 34,
+      "notional": 4114,
+      "stopPrice": 29.98,
+      "riskPerShare": 4.0223,
+      "atr": 2.6682,
+      "relVolume": 2.25,
+      "sector": "Semiconductors",
+      "reason": "Trending, up 6.0% today, volume 2.2x normal, above VWAP",
+      "timestamp": "2026-12-30T17:10:11.925Z",
+      "orderId": "353c706d-29f4-4b73-891e-644082a9cb65"
     }
   ]
 }
