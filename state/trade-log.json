@@ -6464,6 +6464,19 @@
       "timestamp": "2026-12-30T17:40:13.002Z",
       "orderId": "2e43c8d3-7f5a-460f-b0f5-6c4932e8eee5",
       "matchedBuyId": "buy-1798642510424-AKAM-232481"
+    },
+    {
+      "id": "sell-1798652712913-CIBR-973296",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "CIBR",
+      "qty": 77,
+      "price": 124.980779,
+      "realizedPl": -64.62,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-30T17:45:12.913Z",
+      "orderId": "53423538-f16c-4479-95b5-6f711ee13d1f",
+      "matchedBuyId": "buy-1798644011713-CIBR-365076"
     }
   ]
 }
