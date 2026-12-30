@@ -6490,6 +6490,19 @@
       "timestamp": "2026-12-30T18:50:13.432Z",
       "orderId": "4ca0d564-8ff0-44e0-b1fe-8eff4779b5d5",
       "matchedBuyId": "buy-1798642214098-BUG-715972"
+    },
+    {
+      "id": "sell-1798660508972-S-816420",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "S",
+      "qty": 215,
+      "price": 39.42,
+      "realizedPl": -43,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-30T19:55:08.972Z",
+      "orderId": "59756872-fb87-46d6-aa1a-43d6f7106ad8",
+      "matchedBuyId": "buy-1798643413345-S-859168"
     }
   ]
 }
