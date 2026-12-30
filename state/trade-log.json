@@ -6333,6 +6333,24 @@
       "timestamp": "2026-12-29T20:47:10.894Z",
       "orderId": "978a192f-af4e-482e-ad7a-3bc49c081dc3",
       "matchedBuyId": "buy-1798555514611-IONQ-179652"
+    },
+    {
+      "id": "buy-1798642214098-BUG-715972",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "BUG",
+      "qty": 146,
+      "price": 66.305,
+      "priceEstimated": true,
+      "notional": 9680.53,
+      "stopPrice": 63.31,
+      "riskPerShare": 2.9984,
+      "atr": 1.9989,
+      "relVolume": 2.51,
+      "sector": null,
+      "reason": "Trending, up 5.3% today, volume 2.5x normal, above VWAP",
+      "timestamp": "2026-12-30T14:50:14.098Z",
+      "orderId": "5ae22649-a987-4fbe-bd85-a6d0aaaa0074"
     }
   ]
 }
