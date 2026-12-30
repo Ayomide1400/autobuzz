@@ -6386,6 +6386,23 @@
       "reason": "Trending, up 8.4% today, volume 2.0x normal, above VWAP",
       "timestamp": "2026-12-30T15:10:13.345Z",
       "orderId": "f1565a4e-3f27-40af-8e97-2ba2318a744f"
+    },
+    {
+      "id": "buy-1798644011713-CIBR-365076",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "CIBR",
+      "qty": 77,
+      "price": 125.82,
+      "notional": 9688.14,
+      "stopPrice": 120.96,
+      "riskPerShare": 4.8602,
+      "atr": 3.1868,
+      "relVolume": 2.58,
+      "sector": null,
+      "reason": "Trending, up 4.2% today, volume 2.6x normal, above VWAP",
+      "timestamp": "2026-12-30T15:20:11.713Z",
+      "orderId": "c04fe153-dd48-4e75-b7d1-67d06f09a92a"
     }
   ]
 }
