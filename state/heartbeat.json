@@ -1,92 +1,92 @@
 {
-  "at": "2026-12-30T15:10:14.703Z",
+  "at": "2026-12-30T15:20:13.775Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [],
-  "openPositions": 2,
-  "slotsLeft": 3,
-  "evaluated": 24,
+  "openPositions": 3,
+  "slotsLeft": 2,
+  "evaluated": 23,
   "qualified": 1,
   "actions": [],
   "decisions": [
     {
-      "symbol": "S",
+      "symbol": "CIBR",
       "verdict": "bought",
-      "reason": "Trending, up 8.4% today, volume 2.0x normal, above VWAP. 215 sh ≈ $8,518, stop $37.37 (risk ≈ $484)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $214.00)"
+      "reason": "Trending, up 4.2% today, volume 2.6x normal, above VWAP. 77 sh ≈ $9,682, stop $120.96 (risk ≈ $368)"
     },
     {
       "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -6.6% today (needs 2.0%)"
+      "reason": "up only -7.4% today (needs 2.0%)"
     },
     {
       "symbol": "JLHL",
       "verdict": "skip",
-      "reason": "already up 29.2% today, too late to chase (max 15%)"
+      "reason": "already up 26.0% today, too late to chase (max 15%)"
     },
     {
       "symbol": "WULF",
       "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
+      "reason": "up only -5.6% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
+      "reason": "up only 0.3% today (needs 2.0%)"
     },
     {
       "symbol": "SHAZ",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $31.61)"
-    },
-    {
-      "symbol": "PANW",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $529.37)"
-    },
-    {
-      "symbol": "LU",
-      "verdict": "skip",
-      "reason": "up only -3.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "CEG",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "FTNT",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $214.79)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     },
     {
       "symbol": "BIDU",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "LU",
+      "verdict": "skip",
+      "reason": "up only -4.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CEG",
+      "verdict": "skip",
+      "reason": "up only -1.8% today (needs 2.0%)"
     },
     {
       "symbol": "DRAM",
       "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
+      "reason": "up only -2.0% today (needs 2.0%)"
     },
     {
-      "symbol": "OKTA",
+      "symbol": "SES",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $259.14)"
+      "reason": "up only -21.7% today (needs 2.0%)"
     },
     {
-      "symbol": "XLE",
+      "symbol": "IWM",
       "verdict": "skip",
-      "reason": "up only -0.5% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CRWD",
+      "verdict": "skip",
+      "reason": "volume only 1.9x normal (needs 2x)"
+    },
+    {
+      "symbol": "PANW",
+      "verdict": "skip",
+      "reason": "volume only 1.0x normal (needs 2x)"
+    },
+    {
+      "symbol": "NET",
+      "verdict": "skip",
+      "reason": "volume only 1.3x normal (needs 2x)"
     }
   ],
   "bought": [
-    "S"
+    "CIBR"
   ],
   "sold": [],
   "errors": []
