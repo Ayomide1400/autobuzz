@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T14:35:11.014Z",
+  "at": "2026-12-31T14:40:15.597Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
@@ -7,7 +7,7 @@
   ],
   "openPositions": 0,
   "slotsLeft": 6,
-  "evaluated": 27,
+  "evaluated": 26,
   "qualified": 2,
   "actions": [
     {
@@ -19,39 +19,39 @@
   ],
   "decisions": [
     {
-      "symbol": "FCX",
-      "verdict": "blocked",
-      "reason": "Trending, up 14.6% today, volume 2.8x normal, above VWAP. Would buy 168 sh ≈ $9,631, stop $55.09 (risk ≈ $376), but: too early: first 15 min after the open are skipped"
-    },
-    {
       "symbol": "USO",
       "verdict": "blocked",
-      "reason": "Trending, up 4.7% today, volume 2.3x normal, above VWAP. Would buy 70 sh ≈ $9,553, stop $130.85 (risk ≈ $393), but: too early: first 15 min after the open are skipped"
+      "reason": "Trending, up 4.8% today, volume 2.7x normal, above VWAP. Would buy 70 sh ≈ $9,561, stop $130.97 (risk ≈ $393), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "blocked",
+      "reason": "Trending, up 2.1% today, volume 2.4x normal, above VWAP. Would buy 427 sh ≈ $6,307, stop $13.64 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
     },
     {
       "symbol": "RBRK",
       "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
+      "reason": "up only 1.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "FCX",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $56.67)"
     },
     {
       "symbol": "UNG",
       "verdict": "skip",
-      "reason": "up only -3.5% today (needs 2.0%)"
+      "reason": "up only -3.8% today (needs 2.0%)"
     },
     {
       "symbol": "STRL",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
-    },
-    {
-      "symbol": "QXO",
-      "verdict": "skip",
-      "reason": "up only -2.1% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
       "symbol": "CRMD",
       "verdict": "skip",
-      "reason": "up only -3.3% today (needs 2.0%)"
+      "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
       "symbol": "TLT",
@@ -59,19 +59,29 @@
       "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
+      "symbol": "QXO",
+      "verdict": "skip",
+      "reason": "up only -2.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PLTR",
+      "verdict": "skip",
+      "reason": "up only 0.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only -2.9% today (needs 2.0%)"
+    },
+    {
       "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "SQQQ",
+      "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only 1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "skip",
-      "reason": "up only 0.0% today (needs 2.0%)"
+      "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
       "symbol": "HL",
@@ -81,22 +91,12 @@
     {
       "symbol": "BOIL",
       "verdict": "skip",
-      "reason": "up only -4.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "skip",
-      "reason": "up only 0.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "HACK",
-      "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only -4.3% today (needs 2.0%)"
     }
   ],
   "bought": [],
-  "sold": [],
-  "errors": [
-    "close IONQ: Alpaca DELETE /v2/positions/IONQ failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"121\",\"held_for_orders\":\"121\",\"message\":\"insufficient qty available for order (requested: 121, available: 0)\",\"symbol\":\"IONQ\"}"
-  ]
+  "sold": [
+    "IONQ"
+  ],
+  "errors": []
 }
