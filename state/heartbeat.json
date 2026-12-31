@@ -1,65 +1,52 @@
 {
-  "at": "2026-12-31T14:30:28.459Z",
+  "at": "2026-12-31T14:35:11.014Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
     "too early: first 15 min after the open are skipped"
   ],
-  "openPositions": 1,
-  "slotsLeft": 5,
+  "openPositions": 0,
+  "slotsLeft": 6,
   "evaluated": 27,
-  "qualified": 5,
-  "actions": [],
+  "qualified": 2,
+  "actions": [
+    {
+      "symbol": "IONQ",
+      "action": "sell all",
+      "qty": 121,
+      "reason": "Lost momentum: off the trending list and below VWAP"
+    }
+  ],
   "decisions": [
-    {
-      "symbol": "USO",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.3% today, volume 12.1x normal, above VWAP. Would buy 70 sh ≈ $9,531, stop $130.53 (risk ≈ $393), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "blocked",
-      "reason": "Trending, up 12.5% today, volume 9.3x normal, above VWAP. Would buy 428 sh ≈ $6,236, stop $13.44 (risk ≈ $483), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "SLV",
-      "verdict": "blocked",
-      "reason": "Trending, up 4.7% today, volume 7.4x normal, above VWAP. Would buy 248 sh ≈ $9,627, stop $36.95 (risk ≈ $463), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "PLTR",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.8% today, volume 6.5x normal, above VWAP. Would buy 45 sh ≈ $9,642, stop $203.70 (risk ≈ $475), but: too early: first 15 min after the open are skipped"
-    },
     {
       "symbol": "FCX",
       "verdict": "blocked",
-      "reason": "Trending, up 9.7% today, volume 4.2x normal, above VWAP. Would buy 173 sh ≈ $9,634, stop $53.45 (risk ≈ $387), but: too early: first 15 min after the open are skipped"
+      "reason": "Trending, up 14.6% today, volume 2.8x normal, above VWAP. Would buy 168 sh ≈ $9,631, stop $55.09 (risk ≈ $376), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "USO",
+      "verdict": "blocked",
+      "reason": "Trending, up 4.7% today, volume 2.3x normal, above VWAP. Would buy 70 sh ≈ $9,553, stop $130.85 (risk ≈ $393), but: too early: first 15 min after the open are skipped"
     },
     {
       "symbol": "RBRK",
       "verdict": "skip",
-      "reason": "already up 15.2% today, too late to chase (max 15%)"
+      "reason": "up only 0.2% today (needs 2.0%)"
     },
     {
       "symbol": "UNG",
       "verdict": "skip",
-      "reason": "up only -5.1% today (needs 2.0%)"
+      "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
       "symbol": "STRL",
       "verdict": "skip",
-      "reason": "up only -0.0% today (needs 2.0%)"
+      "reason": "up only -0.9% today (needs 2.0%)"
     },
     {
       "symbol": "QXO",
       "verdict": "skip",
-      "reason": "up only -5.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TLT",
-      "verdict": "skip",
-      "reason": "up only -1.5% today (needs 2.0%)"
+      "reason": "up only -2.1% today (needs 2.0%)"
     },
     {
       "symbol": "CRMD",
@@ -67,27 +54,49 @@
       "reason": "up only -3.3% today (needs 2.0%)"
     },
     {
-      "symbol": "BOIL",
+      "symbol": "TLT",
       "verdict": "skip",
-      "reason": "up only -7.4% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
       "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -4.0% today (needs 2.0%)"
+      "reason": "up only -0.9% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SQQQ",
+      "verdict": "skip",
+      "reason": "up only 1.8% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "skip",
+      "reason": "up only 0.0% today (needs 2.0%)"
     },
     {
       "symbol": "HL",
       "verdict": "skip",
-      "reason": "up only 1.6% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $11.52)"
     },
     {
-      "symbol": "CVX",
+      "symbol": "BOIL",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -4.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PLTR",
+      "verdict": "skip",
+      "reason": "up only 0.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HACK",
+      "verdict": "skip",
+      "reason": "up only -0.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
   "sold": [],
-  "errors": []
+  "errors": [
+    "close IONQ: Alpaca DELETE /v2/positions/IONQ failed: 403 {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"121\",\"held_for_orders\":\"121\",\"message\":\"insufficient qty available for order (requested: 121, available: 0)\",\"symbol\":\"IONQ\"}"
+  ]
 }
