@@ -1,38 +1,45 @@
 {
-  "at": "2026-12-31T20:20:09.743Z",
+  "at": "2026-12-31T20:35:06.912Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [],
+  "gates": [
+    "too late: no new buys in the last 30 min"
+  ],
   "openPositions": 1,
   "slotsLeft": 5,
-  "evaluated": 27,
+  "evaluated": 29,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
       "symbol": "HOOD",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "up only -0.0% today (needs 2.0%)"
     },
     {
-      "symbol": "QXO",
+      "symbol": "TQQQ",
       "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DDOG",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
+      "reason": "up only -3.5% today (needs 2.0%)"
     },
     {
       "symbol": "TSLA",
       "verdict": "skip",
-      "reason": "up only 0.9% today (needs 2.0%)"
+      "reason": "up only 1.5% today (needs 2.0%)"
     },
     {
-      "symbol": "FIG",
+      "symbol": "QXO",
       "verdict": "skip",
-      "reason": "up only -1.7% today (needs 2.0%)"
+      "reason": "up only -2.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DDOG",
+      "verdict": "skip",
+      "reason": "up only -0.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SOXX",
+      "verdict": "skip",
+      "reason": "up only -1.8% today (needs 2.0%)"
     },
     {
       "symbol": "USO",
@@ -40,49 +47,44 @@
       "reason": "already traded today"
     },
     {
-      "symbol": "SOXX",
-      "verdict": "skip",
-      "reason": "up only -1.6% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAOI",
-      "verdict": "skip",
-      "reason": "up only -2.5% today (needs 2.0%)"
-    },
-    {
-      "symbol": "UNG",
-      "verdict": "skip",
-      "reason": "up only -2.6% today (needs 2.0%)"
-    },
-    {
       "symbol": "UNH",
       "verdict": "skip",
-      "reason": "up only -0.3% today (needs 2.0%)"
+      "reason": "up only -0.2% today (needs 2.0%)"
     },
     {
-      "symbol": "RGNX",
+      "symbol": "ASTS",
       "verdict": "skip",
-      "reason": "up only -6.2% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only -1.0% today (needs 2.0%)"
-    },
-    {
-      "symbol": "TQQQ",
-      "verdict": "skip",
-      "reason": "up only -3.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "MU",
-      "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
+      "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -0.6% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UNG",
+      "verdict": "skip",
+      "reason": "up only -2.7% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "skip",
+      "reason": "already traded today"
+    },
+    {
+      "symbol": "FIG",
+      "verdict": "skip",
+      "reason": "up only -1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SOXL",
+      "verdict": "skip",
+      "reason": "up only -5.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DAL",
+      "verdict": "skip",
+      "reason": "up only -3.2% today (needs 2.0%)"
     }
   ],
   "bought": [],
