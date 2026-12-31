@@ -1,20 +1,50 @@
 {
-  "at": "2026-12-31T16:05:07.758Z",
+  "at": "2026-12-31T16:40:09.502Z",
   "trigger": "scheduler",
   "result": "ran",
   "gates": [
-    "market check: S&P 500 (SPY 722.61) is below its 20-day average (722.63)"
+    "market check: S&P 500 (SPY 721.45) is below its 20-day average (722.63)"
   ],
   "openPositions": 4,
   "slotsLeft": 2,
-  "evaluated": 25,
+  "evaluated": 26,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
+      "symbol": "DIA",
+      "verdict": "skip",
+      "reason": "up only -1.1% today (needs 2.0%)"
+    },
+    {
       "symbol": "TLT",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -1.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QQQ",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "JLHL",
+      "verdict": "skip",
+      "reason": "already up 52.1% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "WEN",
+      "verdict": "skip",
+      "reason": "up only 1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SPY",
+      "verdict": "skip",
+      "reason": "up only -1.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QXO",
+      "verdict": "skip",
+      "reason": "up only -2.5% today (needs 2.0%)"
     },
     {
       "symbol": "IWM",
@@ -22,69 +52,39 @@
       "reason": "up only -1.2% today (needs 2.0%)"
     },
     {
-      "symbol": "QXO",
-      "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIA",
-      "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
-    },
-    {
       "symbol": "ANT",
       "verdict": "skip",
-      "reason": "up only -6.0% today (needs 2.0%)"
+      "reason": "up only -6.9% today (needs 2.0%)"
     },
     {
-      "symbol": "QQQ",
+      "symbol": "PLTR",
       "verdict": "skip",
-      "reason": "up only -1.3% today (needs 2.0%)"
+      "reason": "up only -1.9% today (needs 2.0%)"
     },
     {
-      "symbol": "USAR",
+      "symbol": "RDW",
       "verdict": "skip",
-      "reason": "up only -5.7% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
     },
     {
-      "symbol": "NCLH",
+      "symbol": "HUT",
       "verdict": "skip",
-      "reason": "up only -4.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "SES",
-      "verdict": "skip",
-      "reason": "up only -17.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "JLHL",
-      "verdict": "skip",
-      "reason": "already up 41.4% today, too late to chase (max 15%)"
-    },
-    {
-      "symbol": "UNG",
-      "verdict": "skip",
-      "reason": "up only -3.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DIS",
-      "verdict": "skip",
-      "reason": "up only -1.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "OMER",
-      "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
+      "reason": "up only -2.2% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -0.9% today (needs 2.0%)"
+      "reason": "up only -0.7% today (needs 2.0%)"
     },
     {
-      "symbol": "BROS",
+      "symbol": "USAR",
       "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "up only -4.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "SES",
+      "verdict": "skip",
+      "reason": "up only -16.0% today (needs 2.0%)"
     }
   ],
   "bought": [],
