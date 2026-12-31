@@ -6503,6 +6503,20 @@
       "timestamp": "2026-12-30T19:55:08.972Z",
       "orderId": "59756872-fb87-46d6-aa1a-43d6f7106ad8",
       "matchedBuyId": "buy-1798643413345-S-859168"
+    },
+    {
+      "id": "sell-1798728013403-IONQ-297209",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "IONQ",
+      "qty": 121,
+      "price": 34.0067,
+      "priceEstimated": true,
+      "realizedPl": 0.81,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-31T14:40:13.403Z",
+      "orderId": "933d71b0-8606-4242-96e2-05514a1d7828",
+      "matchedBuyId": "buy-1798650611925-IONQ-989505"
     }
   ]
 }
