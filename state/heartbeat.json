@@ -1,52 +1,33 @@
 {
-  "at": "2026-12-31T14:40:15.597Z",
+  "at": "2026-12-31T14:45:20.888Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "too early: first 15 min after the open are skipped"
-  ],
+  "gates": [],
   "openPositions": 0,
-  "slotsLeft": 6,
-  "evaluated": 26,
+  "slotsLeft": 4,
+  "evaluated": 25,
   "qualified": 2,
-  "actions": [
-    {
-      "symbol": "IONQ",
-      "action": "sell all",
-      "qty": 121,
-      "reason": "Lost momentum: off the trending list and below VWAP"
-    }
-  ],
+  "actions": [],
   "decisions": [
     {
-      "symbol": "USO",
-      "verdict": "blocked",
-      "reason": "Trending, up 4.8% today, volume 2.7x normal, above VWAP. Would buy 70 sh ≈ $9,561, stop $130.97 (risk ≈ $393), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "BB",
-      "verdict": "blocked",
-      "reason": "Trending, up 2.1% today, volume 2.4x normal, above VWAP. Would buy 427 sh ≈ $6,307, stop $13.64 (risk ≈ $482), but: too early: first 15 min after the open are skipped"
-    },
-    {
-      "symbol": "RBRK",
-      "verdict": "skip",
-      "reason": "up only 1.9% today (needs 2.0%)"
-    },
-    {
       "symbol": "FCX",
+      "verdict": "bought",
+      "reason": "Trending, up 13.9% today, volume 4.6x normal, above VWAP. 169 sh ≈ $9,631, stop $54.75 (risk ≈ $378)"
+    },
+    {
+      "symbol": "USO",
+      "verdict": "bought",
+      "reason": "Trending, up 4.9% today, volume 3.8x normal, above VWAP. 70 sh ≈ $9,571, stop $131.11 (risk ≈ $393)"
+    },
+    {
+      "symbol": "QXO",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $56.67)"
+      "reason": "up only -2.8% today (needs 2.0%)"
     },
     {
       "symbol": "UNG",
       "verdict": "skip",
-      "reason": "up only -3.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "STRL",
-      "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -3.7% today (needs 2.0%)"
     },
     {
       "symbol": "CRMD",
@@ -54,29 +35,24 @@
       "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "TLT",
+      "symbol": "SLV",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $38.87)"
     },
     {
-      "symbol": "QXO",
+      "symbol": "STRL",
       "verdict": "skip",
-      "reason": "up only -2.2% today (needs 2.0%)"
+      "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "PLTR",
+      "symbol": "HL",
       "verdict": "skip",
-      "reason": "up only 0.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "ANT",
-      "verdict": "skip",
-      "reason": "up only -2.9% today (needs 2.0%)"
+      "reason": "trading below today's average price (VWAP $11.50)"
     },
     {
       "symbol": "PENG",
       "verdict": "skip",
-      "reason": "up only -1.2% today (needs 2.0%)"
+      "reason": "up only -1.5% today (needs 2.0%)"
     },
     {
       "symbol": "SKHY",
@@ -84,19 +60,35 @@
       "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "HL",
+      "symbol": "BB",
       "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $11.52)"
+      "reason": "up only 1.4% today (needs 2.0%)"
     },
     {
-      "symbol": "BOIL",
+      "symbol": "NCLH",
       "verdict": "skip",
-      "reason": "up only -4.3% today (needs 2.0%)"
+      "reason": "up only -3.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TLT",
+      "verdict": "skip",
+      "reason": "up only -1.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "ANT",
+      "verdict": "skip",
+      "reason": "up only -4.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "KOLD",
+      "verdict": "skip",
+      "reason": "trading below today's average price (VWAP $33.64)"
     }
   ],
-  "bought": [],
-  "sold": [
-    "IONQ"
+  "bought": [
+    "FCX",
+    "USO"
   ],
+  "sold": [],
   "errors": []
 }
