@@ -6587,6 +6587,19 @@
       "reason": "Trending, up 6.6% today, volume 2.4x normal, above VWAP",
       "timestamp": "2026-12-31T15:05:10.335Z",
       "orderId": "5c101dc5-8808-4c04-9a67-8703429384b5"
+    },
+    {
+      "id": "sell-1798735512902-USO-105444",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "USO",
+      "qty": 70,
+      "price": 136.542286,
+      "realizedPl": -13.14,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-31T16:45:12.902Z",
+      "orderId": "3e7edbfe-f341-48d8-85b8-4455d2e77c85",
+      "matchedBuyId": "buy-1798728319341-USO-420145"
     }
   ]
 }
