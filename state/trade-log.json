@@ -6600,6 +6600,19 @@
       "timestamp": "2026-12-31T16:45:12.902Z",
       "orderId": "3e7edbfe-f341-48d8-85b8-4455d2e77c85",
       "matchedBuyId": "buy-1798728319341-USO-420145"
+    },
+    {
+      "id": "sell-1798735812721-SLV-117701",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "SLV",
+      "qty": 248,
+      "price": 38.13,
+      "realizedPl": -176.08,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-31T16:50:12.721Z",
+      "orderId": "9caeea63-f6b7-4562-893e-f0ffad626e62",
+      "matchedBuyId": "buy-1798729510335-SLV-897624"
     }
   ]
 }
