@@ -6517,6 +6517,42 @@
       "timestamp": "2026-12-31T14:40:13.403Z",
       "orderId": "933d71b0-8606-4242-96e2-05514a1d7828",
       "matchedBuyId": "buy-1798650611925-IONQ-989505"
+    },
+    {
+      "id": "buy-1798728315221-FCX-787138",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "FCX",
+      "qty": 169,
+      "price": 56.99,
+      "priceEstimated": true,
+      "notional": 9631.31,
+      "stopPrice": 54.75,
+      "riskPerShare": 2.2366,
+      "atr": 1.4911,
+      "relVolume": 4.58,
+      "sector": "Metals & Mining",
+      "reason": "Trending, up 13.9% today, volume 4.6x normal, above VWAP",
+      "timestamp": "2026-12-31T14:45:15.221Z",
+      "orderId": "dda80e02-44fa-4dc4-8936-d1e086516e1f"
+    },
+    {
+      "id": "buy-1798728319341-USO-420145",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "USO",
+      "qty": 70,
+      "price": 136.73,
+      "priceEstimated": true,
+      "notional": 9571.1,
+      "stopPrice": 131.11,
+      "riskPerShare": 5.6175,
+      "atr": 3.745,
+      "relVolume": 3.83,
+      "sector": null,
+      "reason": "Trending, up 4.9% today, volume 3.8x normal, above VWAP",
+      "timestamp": "2026-12-31T14:45:19.341Z",
+      "orderId": "d5fc132d-f832-4d8b-8a12-a7bc2b653e44"
     }
   ]
 }
