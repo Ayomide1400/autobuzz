@@ -6553,6 +6553,23 @@
       "reason": "Trending, up 4.9% today, volume 3.8x normal, above VWAP",
       "timestamp": "2026-12-31T14:45:19.341Z",
       "orderId": "d5fc132d-f832-4d8b-8a12-a7bc2b653e44"
+    },
+    {
+      "id": "buy-1798728610799-BB-818920",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "BB",
+      "qty": 427,
+      "price": 14.79,
+      "notional": 6315.33,
+      "stopPrice": 13.66,
+      "riskPerShare": 1.1288,
+      "atr": 0.7525,
+      "relVolume": 3.57,
+      "sector": "Technology",
+      "reason": "Trending, up 2.2% today, volume 3.6x normal, above VWAP",
+      "timestamp": "2026-12-31T14:50:10.799Z",
+      "orderId": "2de3f346-4587-4ed1-a0e7-0452ad81ed96"
     }
   ]
 }
