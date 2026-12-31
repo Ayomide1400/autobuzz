@@ -6613,6 +6613,20 @@
       "timestamp": "2026-12-31T16:50:12.721Z",
       "orderId": "9caeea63-f6b7-4562-893e-f0ffad626e62",
       "matchedBuyId": "buy-1798729510335-SLV-897624"
+    },
+    {
+      "id": "sell-1798740311797-BB-872528",
+      "kind": "sell",
+      "strategy": "v2",
+      "symbol": "BB",
+      "qty": 427,
+      "price": 14.335,
+      "priceEstimated": true,
+      "realizedPl": -194.28,
+      "reason": "Lost momentum: off the trending list and below VWAP",
+      "timestamp": "2026-12-31T18:05:11.797Z",
+      "orderId": "791c896d-bc38-48ef-865a-ca05b74ef967",
+      "matchedBuyId": "buy-1798728610799-BB-818920"
     }
   ]
 }
