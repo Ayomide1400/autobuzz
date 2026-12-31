@@ -1,6 +1,93 @@
 {
-  "at": "2026-12-31T14:00:16.573Z",
+  "at": "2026-12-31T14:30:28.459Z",
   "trigger": "scheduler",
-  "result": "market closed",
-  "nextOpen": "2026-12-31T09:30:00-05:00"
+  "result": "ran",
+  "gates": [
+    "too early: first 15 min after the open are skipped"
+  ],
+  "openPositions": 1,
+  "slotsLeft": 5,
+  "evaluated": 27,
+  "qualified": 5,
+  "actions": [],
+  "decisions": [
+    {
+      "symbol": "USO",
+      "verdict": "blocked",
+      "reason": "Trending, up 2.3% today, volume 12.1x normal, above VWAP. Would buy 70 sh ≈ $9,531, stop $130.53 (risk ≈ $393), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "BB",
+      "verdict": "blocked",
+      "reason": "Trending, up 12.5% today, volume 9.3x normal, above VWAP. Would buy 428 sh ≈ $6,236, stop $13.44 (risk ≈ $483), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "SLV",
+      "verdict": "blocked",
+      "reason": "Trending, up 4.7% today, volume 7.4x normal, above VWAP. Would buy 248 sh ≈ $9,627, stop $36.95 (risk ≈ $463), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "PLTR",
+      "verdict": "blocked",
+      "reason": "Trending, up 2.8% today, volume 6.5x normal, above VWAP. Would buy 45 sh ≈ $9,642, stop $203.70 (risk ≈ $475), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "FCX",
+      "verdict": "blocked",
+      "reason": "Trending, up 9.7% today, volume 4.2x normal, above VWAP. Would buy 173 sh ≈ $9,634, stop $53.45 (risk ≈ $387), but: too early: first 15 min after the open are skipped"
+    },
+    {
+      "symbol": "RBRK",
+      "verdict": "skip",
+      "reason": "already up 15.2% today, too late to chase (max 15%)"
+    },
+    {
+      "symbol": "UNG",
+      "verdict": "skip",
+      "reason": "up only -5.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "STRL",
+      "verdict": "skip",
+      "reason": "up only -0.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "QXO",
+      "verdict": "skip",
+      "reason": "up only -5.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TLT",
+      "verdict": "skip",
+      "reason": "up only -1.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CRMD",
+      "verdict": "skip",
+      "reason": "up only -3.3% today (needs 2.0%)"
+    },
+    {
+      "symbol": "BOIL",
+      "verdict": "skip",
+      "reason": "up only -7.4% today (needs 2.0%)"
+    },
+    {
+      "symbol": "PENG",
+      "verdict": "skip",
+      "reason": "up only -4.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "HL",
+      "verdict": "skip",
+      "reason": "up only 1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "CVX",
+      "verdict": "skip",
+      "reason": "up only -0.9% today (needs 2.0%)"
+    }
+  ],
+  "bought": [],
+  "sold": [],
+  "errors": []
 }
