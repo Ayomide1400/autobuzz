@@ -6570,6 +6570,23 @@
       "reason": "Trending, up 2.2% today, volume 3.6x normal, above VWAP",
       "timestamp": "2026-12-31T14:50:10.799Z",
       "orderId": "2de3f346-4587-4ed1-a0e7-0452ad81ed96"
+    },
+    {
+      "id": "buy-1798729510335-SLV-897624",
+      "kind": "buy",
+      "strategy": "v2",
+      "symbol": "SLV",
+      "qty": 248,
+      "price": 38.84,
+      "notional": 9632.32,
+      "stopPrice": 36.96,
+      "riskPerShare": 1.8825,
+      "atr": 1.245,
+      "relVolume": 2.37,
+      "sector": null,
+      "reason": "Trending, up 6.6% today, volume 2.4x normal, above VWAP",
+      "timestamp": "2026-12-31T15:05:10.335Z",
+      "orderId": "5c101dc5-8808-4c04-9a67-8703429384b5"
     }
   ]
 }
