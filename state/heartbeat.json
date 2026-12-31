@@ -1,45 +1,58 @@
 {
-  "at": "2026-12-31T19:50:09.565Z",
+  "at": "2026-12-31T20:20:09.743Z",
   "trigger": "scheduler",
   "result": "ran",
-  "gates": [
-    "market check: S&P 500 (SPY 721.12) is below its 20-day average (722.63)"
-  ],
+  "gates": [],
   "openPositions": 1,
   "slotsLeft": 5,
-  "evaluated": 29,
+  "evaluated": 27,
   "qualified": 0,
   "actions": [],
   "decisions": [
     {
-      "symbol": "WEN",
-      "verdict": "skip",
-      "reason": "up only 0.5% today (needs 2.0%)"
-    },
-    {
       "symbol": "HOOD",
       "verdict": "skip",
-      "reason": "up only -0.8% today (needs 2.0%)"
-    },
-    {
-      "symbol": "DDOG",
-      "verdict": "skip",
-      "reason": "up only -1.1% today (needs 2.0%)"
+      "reason": "up only -0.1% today (needs 2.0%)"
     },
     {
       "symbol": "QXO",
       "verdict": "skip",
-      "reason": "up only -3.2% today (needs 2.0%)"
+      "reason": "up only -3.1% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DDOG",
+      "verdict": "skip",
+      "reason": "up only -1.0% today (needs 2.0%)"
+    },
+    {
+      "symbol": "TSLA",
+      "verdict": "skip",
+      "reason": "up only 0.9% today (needs 2.0%)"
     },
     {
       "symbol": "FIG",
       "verdict": "skip",
-      "reason": "up only -2.4% today (needs 2.0%)"
+      "reason": "up only -1.7% today (needs 2.0%)"
     },
     {
-      "symbol": "TQQQ",
+      "symbol": "USO",
       "verdict": "skip",
-      "reason": "up only -4.5% today (needs 2.0%)"
+      "reason": "already traded today"
+    },
+    {
+      "symbol": "SOXX",
+      "verdict": "skip",
+      "reason": "up only -1.6% today (needs 2.0%)"
+    },
+    {
+      "symbol": "AAOI",
+      "verdict": "skip",
+      "reason": "up only -2.5% today (needs 2.0%)"
+    },
+    {
+      "symbol": "UNG",
+      "verdict": "skip",
+      "reason": "up only -2.6% today (needs 2.0%)"
     },
     {
       "symbol": "UNH",
@@ -47,44 +60,29 @@
       "reason": "up only -0.3% today (needs 2.0%)"
     },
     {
-      "symbol": "FTNT",
+      "symbol": "RGNX",
+      "verdict": "skip",
+      "reason": "up only -6.2% today (needs 2.0%)"
+    },
+    {
+      "symbol": "DIA",
       "verdict": "skip",
       "reason": "up only -1.0% today (needs 2.0%)"
     },
     {
-      "symbol": "EBAY",
+      "symbol": "TQQQ",
       "verdict": "skip",
-      "reason": "up only -0.1% today (needs 2.0%)"
-    },
-    {
-      "symbol": "GLW",
-      "verdict": "skip",
-      "reason": "up only -2.7% today (needs 2.0%)"
-    },
-    {
-      "symbol": "JLHL",
-      "verdict": "skip",
-      "reason": "trading below today's average price (VWAP $25.37)"
-    },
-    {
-      "symbol": "SOXX",
-      "verdict": "skip",
-      "reason": "up only -2.3% today (needs 2.0%)"
-    },
-    {
-      "symbol": "AAOI",
-      "verdict": "skip",
-      "reason": "up only -3.6% today (needs 2.0%)"
+      "reason": "up only -3.4% today (needs 2.0%)"
     },
     {
       "symbol": "MU",
       "verdict": "skip",
-      "reason": "up only -3.0% today (needs 2.0%)"
+      "reason": "up only -2.2% today (needs 2.0%)"
     },
     {
-      "symbol": "SYM",
+      "symbol": "SKHY",
       "verdict": "skip",
-      "reason": "up only -5.0% today (needs 2.0%)"
+      "reason": "up only -0.6% today (needs 2.0%)"
     }
   ],
   "bought": [],
